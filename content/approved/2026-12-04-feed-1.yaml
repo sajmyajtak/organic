@@ -1,0 +1,489 @@
+id: 2026-12-04-feed-1
+lang: en
+sponsored: false
+inspired_by: '@organic__101_ this isn''t / this is carousel (structure and technique)'
+ai_generated: true
+format: this_not_that
+kind: carousel
+pillar: This, not that
+caption: 'Same holiday, two ways to spend it 🎁
+
+  Which one is yours this year?'
+hashtags:
+- slowchristmas
+- simpleliving
+alt_text: 'This isn''t Christmas, this is: malls, delivery boxes and screens next to baking, handmade
+  gifts and snowy walks.'
+music_moods:
+- winter
+- calm
+slides:
+- layout: pair
+  title: This isn't Christmas
+  body: This is
+  items:
+  - label: Crowded mall
+    queries:
+    - crowded shopping mall
+    - shopping mall
+  - label: Delivery boxes
+    queries:
+    - cardboard boxes
+    - delivery packages
+  - label: Baking cookies
+    queries:
+    - christmas baking
+    - baking cookies
+  - label: Family by the tree
+    queries:
+    - opening christmas presents
+    - christmas tree presents
+  vintage: false
+- layout: pair
+  title: This isn't a gift
+  body: This is a gift
+  items:
+  - label: Gift cards
+    queries:
+    - __vynecháno__
+  - label: Plastic gadgets
+    queries:
+    - plastic toys
+    - plastic toy
+  - label: Knitted scarf
+    queries:
+    - wool scarf
+    - knitted scarf
+  - label: Homemade jam
+    queries:
+    - jam jar
+    - homemade jam
+  vintage: false
+- layout: pair
+  title: This isn't winter
+  body: This is winter
+  items:
+  - label: Stuck indoors
+    queries:
+    - watching tv on couch
+    - couch potato
+  - label: Traffic
+    queries:
+    - traffic jam
+    - cars in traffic
+  - label: Snowy walk
+    queries:
+    - snowy walk
+    - winter walk
+  - label: Sledding
+    queries:
+    - sledding
+    - kids sledding
+  vintage: false
+- layout: pair
+  title: This isn't an evening
+  body: This is an evening
+  items:
+  - label: TV on
+    queries:
+    - tv screen living room
+    - watching tv
+  - label: Scrolling
+    queries:
+    - smartphone in hand
+    - phone hand
+  - label: Board games
+    queries:
+    - board game family
+    - board game
+  - label: Candlelight
+    queries:
+    - candles burning table
+    - candlelit table
+  vintage: false
+- layout: pair
+  title: This isn't decorating
+  body: This is decorating
+  items:
+  - label: Plastic decorations
+    queries:
+    - inflatable christmas
+    - christmas inflatable
+  - label: Store shelves
+    queries:
+    - christmas decorations store
+    - store shelves
+  - label: Dried oranges
+    queries:
+    - dried orange slices
+    - orange garland
+  - label: Pine and candles
+    queries:
+    - pine branches candles
+    - christmas candles
+  vintage: false
+- title: Follow for a slower Christmas
+  body: Which one is yours this year?
+photo_credits:
+- label: Crowded mall
+  query: crowded shopping mall
+  provider: openverse
+  id: 92aeac80-f746-4775-af5d-2edea8fa88fe
+  preview_url: https://api.openverse.org/v1/images/92aeac80-f746-4775-af5d-2edea8fa88fe/thumb/
+  full_url: https://cdn.stocksnap.io/img-thumbs/960w/3ZOI4EUQ8J.jpg
+  license: cc0
+  source: https://stocksnap.io/photo/architecture-building-3ZOI4EUQ8J
+  creator: Matthew Henry
+  title: Architecture Building
+  keywords: Architecture Building architecture building crowd escalator indoor infrastructure inside mall
+    people shopping stores travel
+  width: 1024
+  score: 0.987
+  size:
+  - 960
+  - 640
+  match: 0.302
+  modern: 0.47
+- label: Delivery boxes
+  query: cardboard boxes
+  provider: commons
+  id: '61740139'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Ships_out_today_%28Unsplash%29.jpg/960px-Ships_out_today_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Ships_out_today_%28Unsplash%29.jpg/960px-Ships_out_today_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Ships_out_today_(Unsplash).jpg
+  creator: Bench Accounting benchaccounting
+  title: Ships out today (Unsplash)
+  keywords: Ships out today (Unsplash) Cardboard boxes CC-Zero Images uploaded by Fæ Images from Unsplash
+    Images from Unsplash (review needed) Bench Accounting 2015-12-04
+  width: 1800
+  score: 0.65
+  size:
+  - 960
+  - 641
+  match: 0.251
+- label: Baking cookies
+  query: christmas baking
+  provider: openverse
+  id: 82db5e51-1ce5-4014-8bc7-cbeb7ba956df
+  preview_url: https://api.openverse.org/v1/images/82db5e51-1ce5-4014-8bc7-cbeb7ba956df/thumb/
+  full_url: https://cdn.stocksnap.io/img-thumbs/960w/NQIHYFZ2EU.jpg
+  license: cc0
+  source: https://stocksnap.io/photo/christmas-baking-NQIHYFZ2EU
+  creator: Holiday Scenes
+  title: Christmas Baking
+  keywords: Christmas Baking baking celebrate christmas cookies cooking family festive food granddaughter
+    grandma happiness holiday home indoors joy kitchen love santa vacation
+  width: 1024
+  score: 0.997
+  size:
+  - 960
+  - 640
+  match: 0.299
+  modern: 0.636
+- label: Family by the tree
+  query: opening christmas presents
+  provider: commons
+  id: '134660832'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Opening_Presents_-_DPLA_-_153e7df7d19693bfca5be7bd8f6da3c4.jpg/960px-Opening_Presents_-_DPLA_-_153e7df7d19693bfca5be7bd8f6da3c4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Opening_Presents_-_DPLA_-_153e7df7d19693bfca5be7bd8f6da3c4.jpg/960px-Opening_Presents_-_DPLA_-_153e7df7d19693bfca5be7bd8f6da3c4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: Public domain
+  source: https://commons.wikimedia.org/wiki/File:Opening_Presents_-_DPLA_-_153e7df7d19693bfca5be7bd8f6da3c4.jpg
+  creator: ''
+  title: Opening Presents - DPLA - 153e7df7d19693bfca5be7bd8f6da3c4
+  keywords: Opening Presents - DPLA - 153e7df7d19693bfca5be7bd8f6da3c4 PD US Files with no machine-readable
+    author Media contributed by the Ohio Digital Network Media contributed by the Digital Public Library
+    of America Artworks without Wikidata item Media contributed by Columbus Metropolitan Library Institution
+    templates with redirected Wikidata link Mosbacher family opening Christmas presents on Christmas Eve
+    at the Mosbacher family home.
+  width: 1800
+  score: 0.8
+  size:
+  - 800
+  - 552
+  match: 0.272
+  modern: 0.267
+- label: Plastic gadgets
+  query: plastic toys
+  provider: commons
+  id: '62297076'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Toy_vending_machines_%28Unsplash%29.jpg/960px-Toy_vending_machines_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Toy_vending_machines_%28Unsplash%29.jpg/960px-Toy_vending_machines_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Toy_vending_machines_(Unsplash).jpg
+  creator: Jackson Jost jacksonjost
+  title: Toy vending machines (Unsplash)
+  keywords: Toy vending machines (Unsplash) CC-Zero Images uploaded by Fæ Images from Unsplash Images
+    from Unsplash (review needed) Capsule toys vending machines Jackson Jost 2016
+  width: 1800
+  score: 0.708
+  size:
+  - 800
+  - 533
+  match: 0.26
+- label: Homemade jam
+  query: jam jar
+  provider: commons
+  id: '61665950'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Homemade_Jams_%28Unsplash%29.jpg/960px-Homemade_Jams_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Homemade_Jams_%28Unsplash%29.jpg/960px-Homemade_Jams_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Homemade_Jams_(Unsplash).jpg
+  creator: Olia Gozha olia
+  title: Homemade Jams (Unsplash)
+  keywords: Homemade Jams (Unsplash) CC-Zero Images uploaded by Fæ Images from Unsplash Images from Unsplash
+    (review needed) Food in Rivne 2015 in Rivne Files with coordinates missing SDC location of creation
+    Homemade jam Jam making Rivne, Ukraine
+  width: 1800
+  score: 0.75
+  size:
+  - 800
+  - 532
+  match: 0.266
+- label: Traffic
+  query: traffic jam
+  provider: commons
+  id: '61879176'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Traffic_jam_in_Bangkok_%28Unsplash%29.jpg/960px-Traffic_jam_in_Bangkok_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Traffic_jam_in_Bangkok_%28Unsplash%29.jpg/960px-Traffic_jam_in_Bangkok_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Traffic_jam_in_Bangkok_(Unsplash).jpg
+  creator: Peter Hershey peterhershey
+  title: Traffic jam in Bangkok (Unsplash)
+  keywords: Traffic jam in Bangkok (Unsplash) Streets in Bangkok CC-Zero Images uploaded by Fæ Images
+    from Unsplash Images from Unsplash (review needed) Traffic congestion in Thailand Files with coordinates
+    missing SDC location of creation Traffic in Bangkok Bangkok, Thailand
+  width: 1800
+  score: 0.915
+  size:
+  - 800
+  - 533
+  match: 0.29
+- label: Snowy walk
+  query: snowy walk
+  provider: commons
+  id: '62238622'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Walk_in_a_thawing_forest_%28Unsplash%29.jpg/960px-Walk_in_a_thawing_forest_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Walk_in_a_thawing_forest_%28Unsplash%29.jpg/960px-Walk_in_a_thawing_forest_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Walk_in_a_thawing_forest_(Unsplash).jpg
+  creator: Hannah Donze hannahdonze
+  title: Walk in a thawing forest (Unsplash)
+  keywords: Walk in a thawing forest (Unsplash) CC-Zero Images uploaded by Fæ Trees in snow Images from
+    Unsplash Images from Unsplash (review needed) Hannah Donze 2014
+  width: 1800
+  score: 0.748
+  size:
+  - 800
+  - 533
+  match: 0.263
+- label: Sledding
+  query: sledding
+  provider: commons
+  id: '62175567'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Dog_sledding_in_Rovaniemi_%28Unsplash%29.jpg/960px-Dog_sledding_in_Rovaniemi_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Dog_sledding_in_Rovaniemi_%28Unsplash%29.jpg/960px-Dog_sledding_in_Rovaniemi_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Dog_sledding_in_Rovaniemi_(Unsplash).jpg
+  creator: 🔮🌊💜✨ darkroomsg
+  title: Dog sledding in Rovaniemi (Unsplash)
+  keywords: Dog sledding in Rovaniemi (Unsplash) Taken with Nikon D810 CC-Zero Images uploaded by Fæ Images
+    from Unsplash 2017 in Rovaniemi Dogsleds in Finland Winter in Rovaniemi January 2017 in Lapland, Finland
+    Rovaniemi, Finland
+  width: 1800
+  score: 0.694
+  size:
+  - 534
+  - 800
+  match: 0.259
+- label: TV on
+  query: tv screen living room
+  provider: commons
+  id: '180480002'
+  preview_url: https://upload.wikimedia.org/wikipedia/commons/3/33/EFTA00002142_-_Modern_living_room_with_a_large_flat-screen_TV_on_a_wooden_media_console_set_against_white_walls_and_tiled_flooring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  full_url: https://upload.wikimedia.org/wikipedia/commons/3/33/EFTA00002142_-_Modern_living_room_with_a_large_flat-screen_TV_on_a_wooden_media_console_set_against_white_walls_and_tiled_flooring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  license: Public domain
+  source: https://commons.wikimedia.org/wiki/File:EFTA00002142_-_Modern_living_room_with_a_large_flat-screen_TV_on_a_wooden_media_console_set_against_white_walls_and_tiled_flooring.jpg
+  creator: Federal Bureau of Investigation
+  title: EFTA00002142 - Modern living room with a large flat-screen TV on a wooden media console set against
+    white walls and tiled flooring
+  keywords: EFTA00002142 - Modern living room with a large flat-screen TV on a wooden media console set
+    against white walls and tiled flooring PD US Government Uploaded with pattypan PD US DOJ CC-PD-Mark
+    2019 FBI raid on Epstein's private island Part of Epstein Files released by the DOJ on December 19
+    2025
+  width: 768
+  score: 1.036
+  size:
+  - 768
+  - 1152
+  match: 0.307
+  modern: 0.22
+- label: Scrolling
+  query: smartphone in hand
+  provider: commons
+  id: '61875571'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Sweden_%28Unsplash_ZVsPI1s2w0U%29.jpg/960px-Sweden_%28Unsplash_ZVsPI1s2w0U%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Sweden_%28Unsplash_ZVsPI1s2w0U%29.jpg/960px-Sweden_%28Unsplash_ZVsPI1s2w0U%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Sweden_(Unsplash_ZVsPI1s2w0U).jpg
+  creator: Christian Widell christianwidell
+  title: Sweden (Unsplash ZVsPI1s2w0U)
+  keywords: Sweden (Unsplash ZVsPI1s2w0U) Norrtälje Municipality CC-Zero Smartphones Sunrises Images uploaded
+    by Fæ Images from Unsplash Images from Unsplash (review needed) Human hands holding objects Files
+    with coordinates missing SDC location of creation Sweden
+  width: 1800
+  score: 0.897
+  size:
+  - 800
+  - 532
+  match: 0.284
+- label: Board games
+  query: board game family
+  provider: commons
+  id: '24029786'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Family_playing_board_game.jpg/960px-Family_playing_board_game.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Family_playing_board_game.jpg/960px-Family_playing_board_game.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: Public domain
+  source: https://commons.wikimedia.org/wiki/File:Family_playing_board_game.jpg
+  creator: Bill Branson (Photographer)
+  title: Family playing board game
+  keywords: Family playing board game National Institutes of Health images PD-author African American
+    families Images uploaded by Fæ PD US NIH CC-PD-Mark Media from National Cancer Institute Visuals Online
+    Media from National Cancer Institute Visuals Online with known IDs Title Family Playing Board Game
+    Description An African-American family (adult male and female and two male children) sit around a
+    coffee table playing a board game. Topics/Categories People -- Adult People -- Child People -- Family/Friends
+    People -- Recreation Type Color, Photo Source National Cance
+  width: 1800
+  score: 1.006
+  size:
+  - 800
+  - 532
+  match: 0.301
+  modern: 0.21
+- label: Candlelight
+  query: candles burning table
+  provider: openverse
+  id: a59d4aaa-9f4b-455d-8923-cc3f4e7316b3
+  preview_url: https://api.openverse.org/v1/images/a59d4aaa-9f4b-455d-8923-cc3f4e7316b3/thumb/
+  full_url: https://cdn.stocksnap.io/img-thumbs/960w/DYFPZ3PKAY.jpg
+  license: cc0
+  source: https://stocksnap.io/photo/burning-candle-DYFPZ3PKAY
+  creator: Burst
+  title: Burning Candle
+  keywords: Burning Candle burning candle fire flame hot jar lid lit minimal table white wood
+  width: 1024
+  score: 1.024
+  size:
+  - 960
+  - 1440
+  match: 0.305
+  modern: 0.27
+- label: Plastic decorations
+  query: inflatable christmas
+  provider: commons
+  id: '179959570'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Coppel_inflatable_holiday_decorations.jpg/960px-Coppel_inflatable_holiday_decorations.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Coppel_inflatable_holiday_decorations.jpg/960px-Coppel_inflatable_holiday_decorations.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Coppel_inflatable_holiday_decorations.jpg
+  creator: Sour Patch Fernada
+  title: Coppel inflatable holiday decorations
+  keywords: Coppel inflatable holiday decorations Inflatable objects CC-Zero Christmas decorations Inflatable
+    animals Artificial Christmas trees Inflatable dogs Coppel Self-published work Photographs taken on
+    2024-11-29 Artificial snowmen Christmas gifts in art Directional signposts in art Taken with Samsung
+    Galaxy A04e Dinosaurs in decorative and applied arts Best to use it for Christmas
+  width: 1800
+  score: 0.835
+  size:
+  - 800
+  - 600
+  match: 0.278
+  modern: 0.331
+- label: Store shelves
+  query: christmas decorations store
+  provider: commons
+  id: '22997753'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Christmas_decorations_in_a_store_assorted_9.jpg/960px-Christmas_decorations_in_a_store_assorted_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://upload.wikimedia.org/wikipedia/commons/3/3e/Christmas_decorations_in_a_store_assorted_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Christmas_decorations_in_a_store_assorted_9.jpg
+  creator: Tomwsulcer
+  title: Christmas decorations in a store assorted 9
+  keywords: Christmas decorations in a store assorted 9 Taken with Sony DSC-W530 CC-Zero Christmas baubles
+    Self-published work Christmas decorations in New Jersey Christmas decorations on display in a store
+    in New Jersey.
+  width: 1734
+  score: 1.113
+  size:
+  - 1600
+  - 1027
+  match: 0.326
+  modern: 0.354
+- label: Dried oranges
+  query: dried orange slices
+  provider: commons
+  id: '151023233'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Freeze-dried_orange_slices.jpg/960px-Freeze-dried_orange_slices.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Freeze-dried_orange_slices.jpg/960px-Freeze-dried_orange_slices.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Freeze-dried_orange_slices.jpg
+  creator: Fumikas Sagisavas
+  title: Freeze-dried orange slices
+  keywords: Freeze-dried orange slices CC-Zero Self-published work Files with coordinates missing SDC
+    location of creation Orange textures (fruit) Dried fruit textures Freeze-dried fruits Freeze-dried
+    orange slices
+  width: 1800
+  score: 1.136
+  size:
+  - 960
+  - 960
+  match: 0.322
+  modern: 0.391
+- label: Pine and candles
+  query: christmas candles
+  provider: commons
+  id: '61882456'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Joanna_Kosinska_2015-12-18_%28Unsplash_FhpTqzGpBX8%29.jpg/960px-Joanna_Kosinska_2015-12-18_%28Unsplash_FhpTqzGpBX8%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Joanna_Kosinska_2015-12-18_%28Unsplash_FhpTqzGpBX8%29.jpg/960px-Joanna_Kosinska_2015-12-18_%28Unsplash_FhpTqzGpBX8%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Joanna_Kosinska_2015-12-18_(Unsplash_FhpTqzGpBX8).jpg
+  creator: Joanna Kosinska joannakosinska
+  title: Joanna Kosinska 2015-12-18 (Unsplash FhpTqzGpBX8)
+  keywords: Joanna Kosinska 2015-12-18 (Unsplash FhpTqzGpBX8) CC-Zero Images uploaded by Fæ Images from
+    Unsplash Images from Unsplash (review needed) Purple candles 4 candles Transport of Christmas trees
+    Joanna Kosinska 2015-12-18
+  width: 1800
+  score: 0.746
+  size:
+  - 800
+  - 534
+  match: 0.267
+media:
+- https://raw.githubusercontent.com/sajmyajtak/organic/main/media/2026-12-04-feed-1-1.jpg?v=6c42ff4a
+- https://raw.githubusercontent.com/sajmyajtak/organic/main/media/2026-12-04-feed-1-2.jpg?v=0b79ac4b
+- https://raw.githubusercontent.com/sajmyajtak/organic/main/media/2026-12-04-feed-1-3.jpg?v=bf3daa13
+- https://raw.githubusercontent.com/sajmyajtak/organic/main/media/2026-12-04-feed-1-4.jpg?v=639d9167
+- https://raw.githubusercontent.com/sajmyajtak/organic/main/media/2026-12-04-feed-1-5.jpg?v=1997d1de
+- https://raw.githubusercontent.com/sajmyajtak/organic/main/media/2026-12-04-feed-1-6.jpg?v=77ef8901
+media_from_slides: true
+music:
+  audio_id: '767943276737913'
+  title: Snow (Hey Oh)
+  artist: Red Hot Chili Peppers
+  trending: true
+  moods:
+  - winter
+  - calm
+  alternatives:
+  - audio_id: '431803750912946'
+    title: Yellow
+    artist: Coldplay
+    trending: false
+  - audio_id: '1115857888092269'
+    title: November
+    artist: Onoychenko
+    trending: false
+  - audio_id: '504545510323499'
+    title: What A Wonderful World
+    artist: Louis Armstrong
+    trending: false

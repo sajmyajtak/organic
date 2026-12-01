@@ -166,3 +166,54 @@ commons:62258323  # „Gift cards“: pouzdro na karty
 commons:16602032  # „Paper garlands“: národní vánoční strom, archiv
 commons:146575707  # „Packages at the door“: Parcel locker NP 26152 (nápis)
 commons:202355357  # „By the fire“: chátrající místnost (Living Room Fireplace (55614693639))
+# 1. 12. 2026, kontrola prosincové várky
+commons:142603735  # „Mulled cider“ (2026-12-01-feed-1): Butler's Orchard Farm Market in Germantown, Maryla
+commons:75875174  # „Nutmeg“ (2026-12-01-feed-1): NutmegGrenada17
+commons:14345126  # „Flour on the table“ (2026-12-01-feed-1): US Navy 110301-N-1401J-017 ulinary Specialist 2nd 
+commons:146707535  # „Wooden ornaments“ (2026-12-01-feed-1): Wooden doors of Spanish Hall (Ambras Castle)
+commons:61842457  # „Mistletoe“ (2026-12-01-feed-1): Outdoor mistletoe kiss (Unsplash)
+commons:156120539  # „Ribbon“ (2026-12-01-feed-1): World AIDS Day Red Ribbon (52536043249)
+commons:31581429  # „Paper stars“ (2026-12-01-feed-1): Women Watching Stars by Chou Ota, 1936, color on p
+commons:61851428  # „Window lights“ (2026-12-01-feed-1): Neon tinted windows (Unsplash)
+commons:17838220  # „Christmas stockings“ (2026-12-01-feed-1): Image-of-Christmas-onboard-the-ISS
+commons:158903896  # „Late night talks“ (2026-12-01-feed-1): U S Army Band “Pershing's Own” performs at Preside
+commons:20912009  # „Wool hat“ (2026-12-01-feed-1): 1976 campaign hat f
+commons:61825033  # „Sunset over snow“ (2026-12-01-feed-1): Winter Fashion (Unsplash)
+commons:54421584  # „Italian town“ (2026-12-02-feed-1): Marines, sailors bring Christmas joy to Sicilian t
+openverse:e649c655-6665-407b-8fc4-ecc1fe16b5d2  # „Stollen“ (2026-12-02-feed-1): Loaf raisin bread
+openverse:21d7977b-ee08-4978-b5a2-b5004d8bd850  # „Nutcracker“ (2026-12-02-feed-1): Male Figure by Mexican
+commons:154847970  # „Italian town“ (2026-12-02-feed-1): ISS018-E-34185 - View of Italy - Calabria in winte
+commons:17748441  # „Lemons“ (2026-12-02-feed-1): Expedition 9 receives fresh fruit
+commons:156572112  # „Lit piazzas“ (2026-12-02-feed-1): Natale Cuglieri 2024 11
+commons:138679814  # „Clay mugs“ (2026-12-02-feed-1): 02023 Clay cup of the Oksywie culture founf in Kon
+commons:120313875  # „Tablets“ (2026-12-03-feed-1): Nabi SE and American Girl tablets
+commons:80819055  # „Knitted mittens“ (2026-12-03-feed-1): Meadow Restoration (e9eaa734-e148-41d2-8cf2-0081ac
+commons:201582408  # „Soup on the stove“ (2026-12-03-feed-1): SZ 深圳 Shenzhen 羅湖 Luohu 東門 Dongmen 太陽廣場 Sun Plaza 
+commons:153865015  # „Energy drinks“ (2026-12-03-feed-1): HK soft drink 芬達 Fanta Orange Flavoured Soda n met
+commons:62234328  # „Card games“ (2026-12-03-feed-1): Gdańsk, Poland (Unsplash GikVY KS9vQ)
+commons:62258312  # „Gift cards“ (2026-12-04-feed-1): Black vertical credit card holder with 10 pockets 
+commons:61730415  # „Stuck indoors“ (2026-12-04-feed-1): Furnished living room. (Unsplash)
+commons:158903896  # „Candlelight“ (2026-12-04-feed-1): U S Army Band “Pershing's Own” performs at Preside
+commons:180480130  # „Cozy living room“ (2026-12-05-feed-1): EFTA00002183 - Cozy living room with wicker furnit
+commons:62311322  # „Candle“ (2026-12-05-feed-1): Candle (Unsplash)
+commons:180479792  # „Cozy living room“ (2026-12-05-feed-1): EFTA00002087 - Cozy living room with wicker furnit
+commons:36743287  # „Sheepskin“ (2026-12-05-feed-1): Teheran, Iran. Little Polish girl in a big sheepsk
+commons:114246768  # „Warm kitchen“ (2026-12-05-feed-1): The dining table can seat up to 8 people and is ri
+commons:17748441  # „Lemons“ (2026-12-05-feed-1): Expedition 9 receives fresh fruit
+commons:28491354  # „Bread rising“ (2026-12-05-feed-1): Typical Pupuseria setup in El Salvador
+commons:180479488  # „Cozy bedroom“ (2026-12-05-feed-1): EFTA00002017 - Cozy bedroom with a blue vaulted ce
+commons:193027236  # „Hot water bottle“ (2026-12-05-feed-1): Put Out Your Old Hot Water Bottle for Salvage - DP
+commons:132402140  # „Lazy mornings“ (2026-12-05-feed-1): Morning Chang devil kneeling on the bed (508913537
+commons:61739834  # „Phone on the couch“ (2026-12-03-feed-1): Work from home (Unsplash)
+commons:157396328  # „Family by the tree“ (2026-12-04-feed-1): Holy Family Church (Columbus, Ohio) - nave with Ch
+commons:12636459  # „Stuck indoors“ (2026-12-04-feed-1): Osila-Rex2
+commons:61738608  # „Candlelight“ (2026-12-04-feed-1): Wood table in front of white wall (Unsplash)
+commons:146291791  # „Warm kitchen“ (2026-12-05-feed-1): Stewed apple & ginger crumb pancake - Green Kitche
+commons:88961165  # „Soup simmering“ (2026-12-05-feed-1): 873Home cooking of ginisang upo with Campbells Cre
+commons:114259409  # „Hot water bottle“ (2026-12-05-feed-1): Green-tinged glass bottle for spring water. Cylind
+commons:38890317  # „Family by the tree“ (2026-12-04-feed-1): Christmas Ship 2011 111130-G-JL323-003
+commons:62258316  # „Gift cards“ (2026-12-04-feed-1): Black vertical credit card holder with 10 pockets 
+commons:61850928  # „Knitted mittens“ (2026-12-03-feed-1): Surreal Sunrise in Oljato-Monument Valley (Unsplas
+commons:33786009  # „Warm kitchen“ (2026-12-05-feed-1): INTERIOR OF KITCHEN SHOWING DOORWAY TO DINING ROOM
+commons:180426189  # „Warm kitchen“ (2026-12-05-feed-1): EFTA00001247 - Modern kitchen with stainless steel
+commons:201582411  # „Soup simmering“ (2026-12-05-feed-1): SZ 深圳 Shenzhen 羅湖 Luohu 東門 Dongmen 太陽廣場 Sun Plaza 

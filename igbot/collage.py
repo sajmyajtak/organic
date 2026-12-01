@@ -522,6 +522,9 @@ def _things(items: list) -> list[tuple[str, Image.Image, bool, bool]]:
     """(label, image, photo, hero) from (label, path) or (label, path, {"photo":.., "hero":..})."""
     out = []
     for it in items:
+        if it is None:          # a pair slot whose photo wasn't found keeps its place
+            out.append(None)
+            continue
         label, path, flags = (it if len(it) == 3 else (*it, {}))
         img = Image.open(path)
         photo = bool(flags.get("photo"))
@@ -659,11 +662,20 @@ def _pair(things: list, title: str, body: str, kicker: str, style: Style, out: P
     W, H = SIZE
     slide = Image.new("RGB", SIZE, style.board)
     cw, ch = W // 2, H // 2
-    for k, (_, img, _, _) in enumerate(things[:4]):
-        tile = _crop_to(img.convert("RGB"), cw / ch).resize((cw, ch), Image.LANCZOS)
-        if k < 2 and vintage:   # "then": an old print's warm, faded tones, so it reads at a glance
-            tile = _vintage(tile, seed=k)
-        slide.paste(tile, ((k % 2) * cw, (k // 2) * ch))
+    # Each photo keeps its place (things[0:2] top, things[2:4] bottom, None = not found);
+    # a row with one photo shows it across the whole width rather than shifting the rest.
+    rows = [list(things[0:2]), list(things[2:4])]
+    for r, row in enumerate(rows):
+        present = [t for t in row if t is not None]
+        if not present:
+            print(f"  dřív/dnes: řádek {r + 1} nemá žádnou fotku")
+            continue
+        width = W // len(present)
+        for k, (_, img, _, _) in enumerate(present):
+            tile = _crop_to(img.convert("RGB"), width / ch).resize((width, ch), Image.LANCZOS)
+            if r == 0 and vintage:   # "then": an old print's warm, faded tones, so it reads at a glance
+                tile = _vintage(tile, seed=k)
+            slide.paste(tile, (k * width, r * ch))
     slide = slide.convert("RGBA")
 
     def caption(text: str, cy: float, size: int, font_name: str = "Inter-Bold.otf") -> None:
@@ -910,6 +922,8 @@ def render_slides(slides: list[dict], out_dir: Path, handle: str = "", style: St
             label = spec.get("label") or queries[0]
             if not best or best["score"] < 0.15:
                 print(f"  bez fotky: {label}")
+                if pair:
+                    got.append(None)   # keep the grid's positions
                 continue
             used.add(best["id"])
             credits.append({"label": label, **{k: v for k, v in best.items() if k != "path"}})

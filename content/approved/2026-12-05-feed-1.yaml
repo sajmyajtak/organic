@@ -1,0 +1,1082 @@
+id: 2026-12-05-feed-1
+lang: en
+sponsored: false
+inspired_by: '@organic__101_ list image (toxin free kitchen) (structure and technique)'
+ai_generated: true
+format: list
+kind: carousel
+pillar: Natural essentials lists
+caption: 'Everything that makes the cold months soft 🧦
+
+  Save this before the first snow.'
+hashtags:
+- cozyhome
+- slowliving
+alt_text: 'A cozy winter home: the living room, the kitchen and the bedroom, each with the things that
+  keep it warm and calm.'
+music_moods:
+- winter
+- home
+- calm
+slides:
+- title: Everything a cozy winter home needs
+  items:
+  - label: Cozy living room
+    queries: &id001
+    - cozy living room fireplace
+    - cozy living room
+    photo: true
+  - label: Fireplace
+    queries:
+    - fireplace
+    - fireplace fire
+    photo: true
+  - label: Snowy window
+    queries:
+    - snowy window
+    - snow window
+    photo: true
+  - label: Candlelight
+    queries:
+    - candlelight
+    - candles
+    photo: true
+  - label: Knitted blanket
+    queries:
+    - knitted blanket sofa
+    - blanket
+    photo: true
+  - label: Hot drink
+    queries:
+    - hot chocolate mug
+    - hot cocoa
+    photo: true
+  - label: Bookshelf
+    queries:
+    - bookshelf
+    - books shelf
+    photo: true
+  - label: Kitchen
+    queries:
+    - cozy kitchen
+    - rustic kitchen
+    photo: true
+  - label: Pine cones
+    queries:
+    - pine cones
+    - pine cone
+  - label: Wool socks
+    queries:
+    - wool socks
+    - knitted socks
+  - label: Clementines
+    queries:
+    - clementines
+    - tangerines
+  - label: Candle
+    queries:
+    - candle flame
+    - lit candle
+- title: The living room
+  items:
+  - label: Cozy living room
+    queries: *id001
+    hero: true
+    photo: true
+  - label: Wool throw
+    queries:
+    - wool throw
+    - plaid blanket
+  - label: Floor cushions
+    queries:
+    - floor cushion
+    - pillows
+  - label: Firewood
+    queries:
+    - firewood
+    - split logs
+  - label: Taper candles
+    queries:
+    - taper candles
+    - candlesticks
+  - label: Houseplants
+    queries:
+    - houseplant
+    - potted plant
+  - label: Books
+    queries:
+    - stack of books
+    - books
+  - label: Sheepskin
+    queries:
+    - sheepskin throw
+    - sheepskin rug
+  - label: Record player
+    queries:
+    - record player
+    - turntable
+  - label: Table lamp
+    queries:
+    - table lamp
+    - lamp
+  - label: Jigsaw puzzle
+    queries:
+    - jigsaw puzzle
+    - puzzle
+  - label: Reading nook
+    queries:
+    - reading nook
+    - reading corner
+    photo: true
+  - label: Fire going
+    queries:
+    - fireplace fire
+    - fire in fireplace
+    photo: true
+- title: The kitchen
+  items:
+  - label: Warm kitchen
+    queries:
+    - rustic kitchen shelves
+    - cozy kitchen interior
+    - kitchen breakfast table
+    hero: true
+    photo: true
+  - label: Soup pot
+    queries:
+    - soup pot
+    - dutch oven
+  - label: Tea kettle
+    queries:
+    - tea kettle
+    - kettle
+  - label: Honey
+    queries:
+    - honey jar
+    - honey
+  - label: Oats
+    queries:
+    - rolled oats
+    - oatmeal
+  - label: Cinnamon
+    queries:
+    - cinnamon sticks
+    - cinnamon
+  - label: Fresh ginger
+    queries:
+    - ginger root
+    - ginger
+  - label: Lemons
+    queries:
+    - lemons
+    - fresh lemons
+  - label: Bread loaf
+    queries:
+    - bread loaf
+    - sourdough bread
+  - label: Wooden spoons
+    queries:
+    - wooden spoons
+    - wooden spoon
+  - label: Mugs
+    queries:
+    - ceramic mugs
+    - mug
+  - label: Bread rising
+    queries:
+    - bread dough
+    - dough rising bowl
+    photo: true
+- title: The bedroom
+  items:
+  - label: Cozy bedroom
+    queries:
+    - bedroom bed blanket
+    - cozy bedroom
+    hero: true
+    photo: true
+  - label: Flannel sheets
+    queries:
+    - flannel bedding
+    - plaid bedding
+  - label: Wool slippers
+    queries:
+    - wool slippers
+    - slippers
+  - label: Knitted cardigan
+    queries:
+    - knitted cardigan
+    - cardigan
+  - label: Bedside books
+    queries:
+    - bedside table books
+    - book
+  - label: Linen pillows
+    queries:
+    - linen pillows
+    - pillows
+  - label: Herbal tea
+    queries:
+    - herbal tea
+    - tea cup
+  - label: Lavender
+    queries:
+    - dried lavender
+    - lavender
+  - label: Alarm clock
+    queries:
+    - vintage alarm clock
+    - alarm clock
+  - label: Lazy mornings
+    queries:
+    - breakfast in bed
+    - morning coffee in bed
+    photo: true
+  - label: Snow outside
+    queries:
+    - snow falling window
+    - snowy window
+    photo: true
+- title: Follow for a softer winter
+  body: Save this before the first snow
+photo_credits:
+- label: Cozy living room
+  query: cozy living room fireplace
+  provider: openverse
+  id: 4ab1fe98-cf05-4f20-9993-48ff9bb668a9
+  preview_url: https://api.openverse.org/v1/images/4ab1fe98-cf05-4f20-9993-48ff9bb668a9/thumb/
+  full_url: https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvZmw0MDQyOTA3MjY5NS1pbWFnZS1reWJlazZxZy5qcGc.jpg
+  license: cc0
+  source: https://www.rawpixel.com/image/6042875/cozy-living-room-free-public-domain-cc0-photo
+  creator: ''
+  title: Cozy living room
+  keywords: Cozy living room chair couch interior cozy cozy living cozy living room fireplace living room
+    room
+  width: 1024
+  score: 1.028
+  size:
+  - 1024
+  - 768
+  match: 0.308
+  modern: 0.212
+- label: Fireplace
+  query: fireplace
+  provider: commons
+  id: '128942322'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Shee_Fireplace_69_High_Street.png/960px-Shee_Fireplace_69_High_Street.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Shee_Fireplace_69_High_Street.png/960px-Shee_Fireplace_69_High_Street.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Shee_Fireplace_69_High_Street.png
+  creator: A.-K. D.
+  title: Shee Fireplace 69 High Street
+  keywords: 'Shee Fireplace 69 High Street CC-Zero Kilkenny Self-published work Files with coordinates
+    missing SDC location of creation Objects of County Kilkenny recorded in the National Inventory of
+    Architecture of Ireland with known IDs Fireplaces in Kilkenny This object is indexed in the National
+    Inventory of Architectural Heritage of Ireland under the registration number 12000117 Geographic information
+    system of the National Monuments Service: Historic Environment Viewer – Main record .'
+  width: 1800
+  score: 0.936
+  size:
+  - 705
+  - 800
+  match: 0.295
+  modern: 0.203
+- label: Snowy window
+  query: snowy window
+  provider: commons
+  id: '162483369'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Snowy_view_from_inside_a_public_use_cabin_%2851079660303%29.jpg/960px-Snowy_view_from_inside_a_public_use_cabin_%2851079660303%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Snowy_view_from_inside_a_public_use_cabin_%2851079660303%29.jpg/960px-Snowy_view_from_inside_a_public_use_cabin_%2851079660303%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: Public domain
+  source: https://commons.wikimedia.org/wiki/File:Snowy_view_from_inside_a_public_use_cabin_(51079660303).jpg
+  creator: USFWSAlaska
+  title: Snowy view from inside a public use cabin (51079660303)
+  keywords: 'Snowy view from inside a public use cabin (51079660303) Cabins in Alaska Kenai National Wildlife
+    Refuge PD US FWS Snow in Alaska Flickr images missing SDC creator Windows in Alaska Flickr images
+    reviewed by FlickreviewR 2 United States photographs taken on 2021-03-15 Views from windows in the
+    United States Photographs by Lisa Hupp Files from the U.S. Fish and Wildlife Service Alaska Region
+    Flickr stream U.S. Fish and Wildlife Service Flickr files uploaded by OptimusPrimeBot Flickr images
+    missing SDC published in Look out at the snowy landscape from inside a warm log cabin, available for
+    reservation at www.recreation.gov . Credit: Lisa Hupp/USFWS'
+  width: 1800
+  score: 1.066
+  size:
+  - 800
+  - 533
+  match: 0.314
+  modern: 0.15
+- label: Candlelight
+  query: candlelight
+  provider: commons
+  id: '62156465'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/My_little_Candlelight_%28Unsplash%29.jpg/960px-My_little_Candlelight_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/My_little_Candlelight_%28Unsplash%29.jpg/960px-My_little_Candlelight_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:My_little_Candlelight_(Unsplash).jpg
+  creator: Davidson Luna davidsonluna
+  title: My little Candlelight (Unsplash)
+  keywords: My little Candlelight (Unsplash) CC-Zero Sé (São Paulo) Images uploaded by Fæ Images from
+    Unsplash Images from Unsplash (review needed) Files with coordinates missing SDC location of creation
+    São Paulo, Brazil
+  width: 1800
+  score: 0.906
+  size:
+  - 800
+  - 533
+  match: 0.294
+- label: Knitted blanket
+  query: blanket
+  provider: commons
+  id: '62069276'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Guitar_on_patterned_blankets_%28Unsplash%29.jpg/960px-Guitar_on_patterned_blankets_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Guitar_on_patterned_blankets_%28Unsplash%29.jpg/960px-Guitar_on_patterned_blankets_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Guitar_on_patterned_blankets_(Unsplash).jpg
+  creator: Junior Pereira juniorpereira
+  title: Guitar on patterned blankets (Unsplash)
+  keywords: Guitar on patterned blankets (Unsplash) Classical guitars CC-Zero Images uploaded by Fæ Images
+    from Unsplash Images from Unsplash (review needed) Junior Pereira 2016
+  width: 1800
+  score: 0.641
+  size:
+  - 600
+  - 800
+  match: 0.248
+- label: Hot drink
+  query: hot chocolate mug
+  provider: openverse
+  id: cdd3ddaf-8e73-4827-bb80-f4d87aa18bbc
+  preview_url: https://api.openverse.org/v1/images/cdd3ddaf-8e73-4827-bb80-f4d87aa18bbc/thumb/
+  full_url: https://cdn.stocksnap.io/img-thumbs/960w/WV0MPMAYEO.jpg
+  license: cc0
+  source: https://stocksnap.io/photo/cup-mug-WV0MPMAYEO
+  creator: Ahmed Aqtai
+  title: Cup Mug
+  keywords: Cup Mug chocolate cup day drink hot morning mug sunny window
+  width: 1024
+  score: 0.9
+  size:
+  - 960
+  - 590
+  match: 0.288
+  modern: 0.605
+- label: Bookshelf
+  query: bookshelf
+  provider: commons
+  id: '61715382'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Bookshelf_and_blue_couch_%28Unsplash%29.jpg/960px-Bookshelf_and_blue_couch_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Bookshelf_and_blue_couch_%28Unsplash%29.jpg/960px-Bookshelf_and_blue_couch_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Bookshelf_and_blue_couch_(Unsplash).jpg
+  creator: Ben Garratt wstn
+  title: Bookshelf and blue couch (Unsplash)
+  keywords: Bookshelf and blue couch (Unsplash) CC-Zero Unsplash Images uploaded by Fæ Images from Unsplash
+    Images from Unsplash (review needed) Ben Garratt 2016-09-09
+  width: 1800
+  score: 0.947
+  size:
+  - 800
+  - 534
+  match: 0.292
+- label: Kitchen
+  query: cozy kitchen
+  provider: commons
+  id: '180479779'
+  preview_url: https://upload.wikimedia.org/wikipedia/commons/6/68/EFTA00002083_-_Modern_kitchen_island_with_granite_countertop_white_bar_stools_and_fresh_fruit_bowl_leading_into_a_cozy_living_area_with_TV_and_wicker_furniture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  full_url: https://upload.wikimedia.org/wikipedia/commons/6/68/EFTA00002083_-_Modern_kitchen_island_with_granite_countertop_white_bar_stools_and_fresh_fruit_bowl_leading_into_a_cozy_living_area_with_TV_and_wicker_furniture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  license: Public domain
+  source: https://commons.wikimedia.org/wiki/File:EFTA00002083_-_Modern_kitchen_island_with_granite_countertop_white_bar_stools_and_fresh_fruit_bowl_leading_into_a_cozy_living_area_with_TV_and_wicker_furniture.jpg
+  creator: Federal Bureau of Investigation
+  title: EFTA00002083 - Modern kitchen island with granite countertop white bar stools and fresh fruit
+    bowl leading into a cozy living area with TV and wicker furniture
+  keywords: EFTA00002083 - Modern kitchen island with granite countertop white bar stools and fresh fruit
+    bowl leading into a cozy living area with TV and wicker furniture PD US Government Uploaded with pattypan
+    PD US DOJ CC-PD-Mark Home kitchens in the United States 2019 FBI raid on Epstein's private island
+    Part of Epstein Files released by the DOJ on December 19 2025
+  width: 768
+  score: 0.788
+  size:
+  - 768
+  - 1152
+  match: 0.272
+  modern: 0.398
+- label: Pine cones
+  query: pine cones
+  provider: commons
+  id: '61898419'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Pine_cone_in_winter_%28Unsplash%29.jpg/960px-Pine_cone_in_winter_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Pine_cone_in_winter_%28Unsplash%29.jpg/960px-Pine_cone_in_winter_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Pine_cone_in_winter_(Unsplash).jpg
+  creator: Jeremiah Brashaw bradshawjg
+  title: Pine cone in winter (Unsplash)
+  keywords: Pine cone in winter (Unsplash) CC-Zero Images uploaded by Fæ Images from Unsplash Images from
+    Unsplash (review needed) Files with coordinates missing SDC location of creation Nature of Boone,
+    North Carolina Boone, United States
+  width: 1800
+  score: 0.768
+  size:
+  - 190
+  - 239
+  match: 0.921
+- label: Wool socks
+  query: wool socks
+  provider: openverse
+  id: 2be373f1-e26f-466f-9ab3-2ea5a8d61115
+  preview_url: https://api.openverse.org/v1/images/2be373f1-e26f-466f-9ab3-2ea5a8d61115/thumb/
+  full_url: https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIzLTExL2xyL21ldDE1ODM1MS1pbWFnZS5qcGc.jpg
+  license: cc0
+  source: https://www.rawpixel.com/image/12850627/stockings
+  creator: themet
+  title: Stockings
+  keywords: Stockings american indian pattern art hungarian pattern philosophy wool socks
+  width: 1024
+  score: 0.84
+  size:
+  - 652
+  - 879
+  match: 1.0
+- label: Clementines
+  query: tangerines
+  provider: commons
+  id: '62051969'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Jonathan_Pielmayer_2016-12-17_%28Unsplash%29.jpg/960px-Jonathan_Pielmayer_2016-12-17_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Jonathan_Pielmayer_2016-12-17_%28Unsplash%29.jpg/960px-Jonathan_Pielmayer_2016-12-17_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Jonathan_Pielmayer_2016-12-17_(Unsplash).jpg
+  creator: Jonathan Pielmayer jonathanpielmayer
+  title: Jonathan Pielmayer 2016-12-17 (Unsplash)
+  keywords: Jonathan Pielmayer 2016-12-17 (Unsplash) Tangerines CC-Zero Images uploaded by Fæ Images from
+    Unsplash Images from Unsplash (review needed) Jonathan Pielmayer 2016-12-17
+  width: 1800
+  score: 0.878
+  size:
+  - 749
+  - 577
+  match: 0.667
+- label: Candle
+  query: candle flame
+  provider: commons
+  id: '62159962'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Inner_Flame_%28Unsplash%29.jpg/960px-Inner_Flame_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Inner_Flame_%28Unsplash%29.jpg/960px-Inner_Flame_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Inner_Flame_(Unsplash).jpg
+  creator: Hans Vivek rickyzden
+  title: Inner Flame (Unsplash)
+  keywords: Inner Flame (Unsplash) CC-Zero Images uploaded by Fæ Images from Unsplash Images from Unsplash
+    (review needed) Burning candles 2017 in New Delhi Files with coordinates missing SDC location of creation
+    New Delhi, India
+  width: 1800
+  score: 0.717
+  size:
+  - 338
+  - 448
+  match: 0.993
+- label: Cozy living room
+  query: cozy living room
+  provider: commons
+  id: '180479759'
+  preview_url: https://upload.wikimedia.org/wikipedia/commons/3/3c/EFTA00002078_-_Cozy_living_room_with_wicker_furniture_light_wood_flooring_and_large_windows_opening_to_lush_greenery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  full_url: https://upload.wikimedia.org/wikipedia/commons/3/3c/EFTA00002078_-_Cozy_living_room_with_wicker_furniture_light_wood_flooring_and_large_windows_opening_to_lush_greenery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  license: Public domain
+  source: https://commons.wikimedia.org/wiki/File:EFTA00002078_-_Cozy_living_room_with_wicker_furniture_light_wood_flooring_and_large_windows_opening_to_lush_greenery.jpg
+  creator: Federal Bureau of Investigation
+  title: EFTA00002078 - Cozy living room with wicker furniture light wood flooring and large windows opening
+    to lush greenery
+  keywords: EFTA00002078 - Cozy living room with wicker furniture light wood flooring and large windows
+    opening to lush greenery PD US Government Uploaded with pattypan PD US DOJ Wicker chairs CC-PD-Mark
+    PD-USGov missing SDC copyright status 2019 FBI raid on Epstein's private island Part of Epstein Files
+    released by the DOJ on December 19 2025
+  width: 768
+  score: 0.799
+  size:
+  - 768
+  - 1152
+  match: 0.273
+  modern: 0.185
+- label: Wool throw
+  query: wool throw
+  provider: openverse
+  id: d2ffc49a-13c0-43a9-841c-d726d5f90d1d
+  preview_url: https://api.openverse.org/v1/images/d2ffc49a-13c0-43a9-841c-d726d5f90d1d/thumb/
+  full_url: https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA2L3Vwd2s2MTg0NDcwNi13aWtpbWVkaWEtaW1hZ2Uta293cG9ibmMuanBn.jpg
+  license: cc0
+  source: https://www.rawpixel.com/image/3301353/free-photo-image-animal-apparel-blanket
+  creator: ''
+  title: Sweater table
+  keywords: Sweater table cable knit knit knitted blanket knitting wool sweater throw blanket warm blanket
+    wool
+  width: 1024
+  score: 0.79
+  size:
+  - 942
+  - 506
+  match: 0.901
+- label: Taper candles
+  query: taper candles
+  provider: commons
+  id: '58872878'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Bangkok_Vesak_-_2017-05-07_%28013%29.jpg/960px-Bangkok_Vesak_-_2017-05-07_%28013%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Bangkok_Vesak_-_2017-05-07_%28013%29.jpg/960px-Bangkok_Vesak_-_2017-05-07_%28013%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Bangkok_Vesak_-_2017-05-07_(013).jpg
+  creator: Iudexvivorum
+  title: Bangkok Vesak - 2017-05-07 (013)
+  keywords: Bangkok Vesak - 2017-05-07 (013) CC-Zero Self-published work White candles Yellow candles
+    2 kinds Candles at Buddhist temples in Thailand Tapers (candles) Vesak Day in Bangkok 2017 Annual
+    Vesak Event at Indoor Stadium Huamark in Bangkok , Thailand
+  width: 1800
+  score: 0.849
+  size:
+  - 902
+  - 577
+  match: 0.966
+- label: Houseplants
+  query: houseplant
+  provider: commons
+  id: '62053246'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Green_living_room_corner_%28Unsplash%29.jpg/960px-Green_living_room_corner_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Green_living_room_corner_%28Unsplash%29.jpg/960px-Green_living_room_corner_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Green_living_room_corner_(Unsplash).jpg
+  creator: Brina Blum brina_blum
+  title: Green living room corner (Unsplash)
+  keywords: Green living room corner (Unsplash) CC-Zero Houseplants Images uploaded by Fæ Images from
+    Unsplash Images from Unsplash (review needed) Files with coordinates missing SDC location of creation
+    (49° N, 8° E) Mainz, Germany
+  width: 1800
+  score: 0.843
+  size:
+  - 646
+  - 969
+  match: 0.859
+- label: Books
+  query: books
+  provider: commons
+  id: '62295544'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Leather_bound_books_%28Unsplash%29.jpg/960px-Leather_bound_books_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Leather_bound_books_%28Unsplash%29.jpg/960px-Leather_bound_books_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Leather_bound_books_(Unsplash).jpg
+  creator: Chris Lawton chrislawton
+  title: Leather bound books (Unsplash)
+  keywords: Leather bound books (Unsplash) CC-Zero Images uploaded by Fæ Images from Unsplash Images from
+    Unsplash (review needed) Stacks of books Stock photographs Chris Lawton 2017-04-10
+  width: 1800
+  score: 0.99
+  size:
+  - 581
+  - 573
+  match: 0.976
+- label: Record player
+  query: record player
+  provider: commons
+  id: '154823033'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Record_Player_33RPM.jpg/960px-Record_Player_33RPM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Record_Player_33RPM.jpg/960px-Record_Player_33RPM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Record_Player_33RPM.jpg
+  creator: The People's Internet
+  title: Record Player 33RPM
+  keywords: Record Player 33RPM CC-Zero Record players Self-published work A record player spinning at
+    33RPM while playing a record
+  width: 1800
+  score: 0.789
+  size:
+  - 758
+  - 277
+  match: 0.987
+- label: Table lamp
+  query: table lamp
+  provider: commons
+  id: '61911990'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Stained_glass_lamp_over_table_%28Unsplash%29.jpg/960px-Stained_glass_lamp_over_table_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Stained_glass_lamp_over_table_%28Unsplash%29.jpg/960px-Stained_glass_lamp_over_table_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Stained_glass_lamp_over_table_(Unsplash).jpg
+  creator: Ehud Neuhaus paramir
+  title: Stained glass lamp over table (Unsplash)
+  keywords: Stained glass lamp over table (Unsplash) CC-Zero Images uploaded by Fæ Images from Unsplash
+    Images from Unsplash (review needed) Netherlands photographs taken on 2016-07-05 July 2016 in Amsterdam
+    Amsterdam, Netherlands
+  width: 1800
+  score: 0.859
+  size:
+  - 312
+  - 179
+  match: 0.953
+- label: Reading nook
+  query: reading nook
+  provider: commons
+  id: '180683987'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/GX-230_-_Cozy_library_with_bookshelves_wooden_desk_striped_armchairs_and_warm_lighting_creating_a_serene_reading_nook.jpg/960px-GX-230_-_Cozy_library_with_bookshelves_wooden_desk_striped_armchairs_and_warm_lighting_creating_a_serene_reading_nook.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/GX-230_-_Cozy_library_with_bookshelves_wooden_desk_striped_armchairs_and_warm_lighting_creating_a_serene_reading_nook.jpg/960px-GX-230_-_Cozy_library_with_bookshelves_wooden_desk_striped_armchairs_and_warm_lighting_creating_a_serene_reading_nook.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: Public domain
+  source: https://commons.wikimedia.org/wiki/File:GX-230_-_Cozy_library_with_bookshelves_wooden_desk_striped_armchairs_and_warm_lighting_creating_a_serene_reading_nook.jpg
+  creator: Palm Beach Police Department
+  title: GX-230 - Cozy library with bookshelves wooden desk striped armchairs and warm lighting creating
+    a serene reading nook
+  keywords: GX-230 - Cozy library with bookshelves wooden desk striped armchairs and warm lighting creating
+    a serene reading nook PD Florida Uploaded with pattypan Home offices in the United States 2005 Palm
+    Beach Police raid on Epstein's mansion Bookshelves in Florida Palm Beach Police Department search
+    at Jeffrey Epstein's mansion in 2005 on El Brillo Way in Palm Beach
+  width: 1800
+  score: 0.86
+  size:
+  - 800
+  - 529
+  match: 0.28
+  modern: 0.211
+- label: Fire going
+  query: fireplace fire
+  provider: commons
+  id: '103540201'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Fire_in_a_brick_fireplace_2.jpg/960px-Fire_in_a_brick_fireplace_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Fire_in_a_brick_fireplace_2.jpg/960px-Fire_in_a_brick_fireplace_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Fire_in_a_brick_fireplace_2.jpg
+  creator: Kurt Kaiser
+  title: Fire in a brick fireplace 2
+  keywords: Fire in a brick fireplace 2 CC-Zero Fire Self-published work Uploaded with Mobile/Android
+    Files with coordinates missing SDC location of creation Photographs taken on 2019-11-29 inside a home
+  width: 1800
+  score: 1.043
+  size:
+  - 800
+  - 600
+  match: 0.314
+  modern: 0.359
+- label: Warm kitchen
+  query: kitchen breakfast table
+  provider: openverse
+  id: 07772eac-e78b-4bff-bc44-0e8e9b14fe64
+  preview_url: https://api.openverse.org/v1/images/07772eac-e78b-4bff-bc44-0e8e9b14fe64/thumb/
+  full_url: https://cdn.stocksnap.io/img-thumbs/960w/LSPZTLDLOS.jpg
+  license: cc0
+  source: https://stocksnap.io/photo/family-breakfast-LSPZTLDLOS
+  creator: Direct Media
+  title: Family Breakfast
+  keywords: Family Breakfast bowl breakfast child daughter eating family father female food happy infant
+    kitchen lifestyle male man mom morning mother parenthood people sitting smiling table woman
+  width: 1024
+  score: 0.857
+  size:
+  - 960
+  - 640
+  match: 0.278
+  modern: 0.645
+- label: Soup pot
+  query: soup pot
+  provider: openverse
+  id: ba883269-89de-40f4-8df5-4341c313bfa9
+  preview_url: https://api.openverse.org/v1/images/ba883269-89de-40f4-8df5-4341c313bfa9/thumb/
+  full_url: https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvaXMxMDMwNC1pbWFnZS1rd3lzaDh1eC5qcGc.jpg
+  license: cc0
+  source: https://www.rawpixel.com/image/5970739/tomato-soup-bread
+  creator: ''
+  title: Tomato Soup & Bread
+  keywords: Tomato Soup & Bread bread dish food photo plant potted plant soup
+  width: 1024
+  score: 0.976
+  size:
+  - 598
+  - 616
+  match: 0.996
+- label: Tea kettle
+  query: tea kettle
+  provider: commons
+  id: '167527603'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/HK_TKO_%E5%B0%87%E8%BB%8D%E6%BE%B3_Tseung_Kwan_O_%E5%9D%91%E5%8F%A3_Hang_Hau_%E5%8D%97%E8%B1%90%E5%BB%A3%E5%A0%B4_Nan_Fung_Plaza_shop_%E7%A8%BB%E9%A6%99%E8%8C%B6%E5%B1%85_Tao_Heung_Chinese_Restaurant_glass_tea_pot_kettle_June_2025_R12S_02.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/HK_TKO_%E5%B0%87%E8%BB%8D%E6%BE%B3_Tseung_Kwan_O_%E5%9D%91%E5%8F%A3_Hang_Hau_%E5%8D%97%E8%B1%90%E5%BB%A3%E5%A0%B4_Nan_Fung_Plaza_shop_%E7%A8%BB%E9%A6%99%E8%8C%B6%E5%B1%85_Tao_Heung_Chinese_Restaurant_glass_tea_pot_kettle_June_2025_R12S_02.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:HK_TKO_%E5%B0%87%E8%BB%8D%E6%BE%B3_Tseung_Kwan_O_%E5%9D%91%E5%8F%A3_Hang_Hau_%E5%8D%97%E8%B1%90%E5%BB%A3%E5%A0%B4_Nan_Fung_Plaza_shop_%E7%A8%BB%E9%A6%99%E8%8C%B6%E5%B1%85_Tao_Heung_Chinese_Restaurant_glass_tea_pot_kettle_June_2025_R12S_02.jpg
+  creator: Littootze 622 Miammoel
+  title: HK TKO 將軍澳 Tseung Kwan O 坑口 Hang Hau 南豐廣場 Nan Fung Plaza shop 稻香茶居 Tao Heung Chinese Restaurant
+    glass tea pot kettle June 2025 R12S 02
+  keywords: HK TKO 將軍澳 Tseung Kwan O 坑口 Hang Hau 南豐廣場 Nan Fung Plaza shop 稻香茶居 Tao Heung Chinese Restaurant
+    glass tea pot kettle June 2025 R12S 02 CC-Zero Glass containers Kettles in China Self-published work
+    Glass tableware Files with coordinates missing SDC location of creation Tea pots in Hong Kong June
+    2025 in Hang Hau Glass tea pots Chinese restaurants in Tseung Kwan O Restaurants in Nan Fung Plaza,
+    Hong Kong Tao Heung Restaurants - Hang Hau 2025 in Nan Fung Plaza, Hong Kong Tao Heung Group in 2025
+    Glass containers in China Glass kettles in China HK TKO 將軍澳 Tseung Kwan O 坑口 Hang Hau 南豐廣場 Nan Fung
+    Plaza shop 稻香茶居 Tao Heung Chinese Restaurant glass tea pot kettle in June 2025
+  width: 1800
+  score: 0.97
+  size:
+  - 678
+  - 769
+  match: 0.998
+- label: Honey
+  query: honey jar
+  provider: commons
+  id: '128153879'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Small_Honey_Jar_with_Honeycomb_-_51331363379.jpg/960px-Small_Honey_Jar_with_Honeycomb_-_51331363379.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Small_Honey_Jar_with_Honeycomb_-_51331363379.jpg/960px-Small_Honey_Jar_with_Honeycomb_-_51331363379.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Small_Honey_Jar_with_Honeycomb_-_51331363379.jpg
+  creator: Alabama Extension
+  title: Small Honey Jar with Honeycomb - 51331363379
+  keywords: Small Honey Jar with Honeycomb - 51331363379 CC-Zero Beekeeping in the United States Flickr
+    images reviewed by FlickreviewR 2 ACES | Devontae Lindsey
+  width: 1800
+  score: 0.742
+  size:
+  - 414
+  - 500
+  match: 0.993
+- label: Oats
+  query: oatmeal
+  provider: commons
+  id: '54627650'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Quaker_apples_%26_cinnamon_instant_oatmeal_2.jpg/960px-Quaker_apples_%26_cinnamon_instant_oatmeal_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Quaker_apples_%26_cinnamon_instant_oatmeal_2.jpg/960px-Quaker_apples_%26_cinnamon_instant_oatmeal_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Quaker_apples_%26_cinnamon_instant_oatmeal_2.jpg
+  creator: Mx. Granger
+  title: Quaker apples & cinnamon instant oatmeal 2
+  keywords: Quaker apples & cinnamon instant oatmeal 2 CC-Zero Quaker Instant Oatmeal Self-published work
+    Uploaded with Mobile/Android Uploaded with Mobile/Android (Jul 2016 - Jun 2017) Photographs taken
+    on 2016-12-30 Quaker Instant Oatmeal , apples &amp; cinnamon flavor. One packet, dry, on the left,
+    a packet made in a microwave with water in the center, and an unopened packet on the right.
+  width: 1800
+  score: 0.954
+  size:
+  - 900
+  - 496
+  match: 0.934
+- label: Cinnamon
+  query: cinnamon
+  provider: commons
+  id: '173594973'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Cinnamon_bark.jpg/960px-Cinnamon_bark.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Cinnamon_bark.jpg/960px-Cinnamon_bark.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Cinnamon_bark.jpg
+  creator: Prof Ranga Sai
+  title: Cinnamon bark
+  keywords: Cinnamon bark Spices of India CC-Zero Self-published work Inner bark of cinnamon tree. Cinnamon
+    is a spice commonly used in cooking and medicine in Asia. Refː https://en.wikipedia.org/wiki/Cinnamomum
+  width: 1800
+  score: 0.825
+  size:
+  - 650
+  - 463
+  match: 0.63
+- label: Fresh ginger
+  query: ginger root
+  provider: commons
+  id: '181764212'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Ginger_Root_%28Zingiber_officinale%29.jpg/960px-Ginger_Root_%28Zingiber_officinale%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Ginger_Root_%28Zingiber_officinale%29.jpg/960px-Ginger_Root_%28Zingiber_officinale%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Ginger_Root_(Zingiber_officinale).jpg
+  creator: Rubel Das
+  title: Ginger Root (Zingiber officinale)
+  keywords: Ginger Root (Zingiber officinale) CC-Zero Self-published work Zingiber officinale (root) Image
+    of ginger root
+  width: 1800
+  score: 0.812
+  size:
+  - 762
+  - 915
+  match: 0.999
+- label: Bread loaf
+  query: bread loaf
+  provider: commons
+  id: '61665611'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Loaf_of_Bread_%28Unsplash_tm3Diid694Y%29.jpg/960px-Loaf_of_Bread_%28Unsplash_tm3Diid694Y%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Loaf_of_Bread_%28Unsplash_tm3Diid694Y%29.jpg/960px-Loaf_of_Bread_%28Unsplash_tm3Diid694Y%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Loaf_of_Bread_(Unsplash_tm3Diid694Y).jpg
+  creator: fireskystudios.com asthetik
+  title: Loaf of Bread (Unsplash tm3Diid694Y)
+  keywords: Loaf of Bread (Unsplash tm3Diid694Y) CC-Zero Images uploaded by Fæ Images from Unsplash Images
+    from Unsplash (review needed) Files with coordinates missing SDC location of creation Poppy seed breads
+    Ireland
+  width: 1800
+  score: 0.99
+  size:
+  - 739
+  - 407
+  match: 0.992
+- label: Wooden spoons
+  query: wooden spoons
+  provider: commons
+  id: '10582034'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Wooden_Spoons.015.JPG/960px-Wooden_Spoons.015.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Wooden_Spoons.015.JPG/960px-Wooden_Spoons.015.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Wooden_Spoons.015.JPG
+  creator: Mflan1977
+  title: Wooden Spoons.015
+  keywords: Wooden Spoons.015 Taken with Canon PowerShot A590 IS CC-Zero Wooden spoons German stoneware
+    wooden spoon collection in a creamware pot
+  width: 1800
+  score: 0.974
+  size:
+  - 634
+  - 841
+  match: 0.995
+- label: Mugs
+  query: ceramic mugs
+  provider: commons
+  id: '139150782'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Mug_with_banded_oak_tree_design_-_Marie_de_Hoa_LeBlanc_1907_%28Newcomb_Art_Mus_1973.49-C%29.jpg/960px-Mug_with_banded_oak_tree_design_-_Marie_de_Hoa_LeBlanc_1907_%28Newcomb_Art_Mus_1973.49-C%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Mug_with_banded_oak_tree_design_-_Marie_de_Hoa_LeBlanc_1907_%28Newcomb_Art_Mus_1973.49-C%29.jpg/960px-Mug_with_banded_oak_tree_design_-_Marie_de_Hoa_LeBlanc_1907_%28Newcomb_Art_Mus_1973.49-C%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: Public domain
+  source: https://commons.wikimedia.org/wiki/File:Mug_with_banded_oak_tree_design_-_Marie_de_Hoa_LeBlanc_1907_(Newcomb_Art_Mus_1973.49-C).jpg
+  creator: Crawdad Blues
+  title: Mug with banded oak tree design - Marie de Hoa LeBlanc 1907 (Newcomb Art Mus 1973.49-C)
+  keywords: 'Mug with banded oak tree design - Marie de Hoa LeBlanc 1907 (Newcomb Art Mus 1973.49-C) CC-Zero
+    Newcomb Art Gallery Newcomb Pottery Artworks without Wikidata item Self-published work Artworks with
+    known accession number PD US expired Trees in decorative and applied arts Ceramic mugs Marie de Hoa
+    LeBlanc '
+  width: 1800
+  score: 0.968
+  size:
+  - 744
+  - 805
+  match: 0.992
+- label: Bread rising
+  query: bread dough
+  provider: commons
+  id: '108164988'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Risen_bread_dough.jpg/960px-Risen_bread_dough.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Risen_bread_dough.jpg/960px-Risen_bread_dough.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Risen_bread_dough.jpg
+  creator: Gageills
+  title: Risen bread dough
+  keywords: Risen bread dough CC-Zero Bread Baking Dough Self-published work Uploaded with Mobile/Android
+    An image of bread dough on a floured wooden surface. The dough is partially covered with a plaid white
+    and gray towel.
+  width: 1800
+  score: 0.944
+  size:
+  - 800
+  - 617
+  match: 0.292
+  modern: 0.48
+- label: Cozy bedroom
+  query: bedroom bed blanket
+  provider: openverse
+  id: 002abe42-35a8-4c24-a10b-9e15a2fb9357
+  preview_url: https://api.openverse.org/v1/images/002abe42-35a8-4c24-a10b-9e15a2fb9357/thumb/
+  full_url: https://cdn.stocksnap.io/img-thumbs/960w/XWI13131WH.jpg
+  license: cc0
+  source: https://stocksnap.io/photo/bedroom-bed-XWI13131WH
+  creator: Mary Whitney
+  title: Bedroom Bed
+  keywords: Bedroom Bed bed bedroom blanket carpet comfort comforter curtain floor pillow relax sleep
+    sofa window
+  width: 1024
+  score: 0.877
+  size:
+  - 960
+  - 634
+  match: 0.284
+  modern: 0.594
+- label: Flannel sheets
+  query: flannel bedding
+  provider: commons
+  id: '158246831'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Ecru_Wool_Flannel_Doll_Blanket_-_DPLA_-_ec0a91d566a5d5fdc632951f0bd6ec06_%28page_4%29.jpg/960px-Ecru_Wool_Flannel_Doll_Blanket_-_DPLA_-_ec0a91d566a5d5fdc632951f0bd6ec06_%28page_4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Ecru_Wool_Flannel_Doll_Blanket_-_DPLA_-_ec0a91d566a5d5fdc632951f0bd6ec06_%28page_4%29.jpg/960px-Ecru_Wool_Flannel_Doll_Blanket_-_DPLA_-_ec0a91d566a5d5fdc632951f0bd6ec06_%28page_4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: Public domain
+  source: https://commons.wikimedia.org/wiki/File:Ecru_Wool_Flannel_Doll_Blanket_-_DPLA_-_ec0a91d566a5d5fdc632951f0bd6ec06_(page_4).jpg
+  creator: ''
+  title: Ecru Wool Flannel Doll Blanket - DPLA - ec0a91d566a5d5fdc632951f0bd6ec06 (page 4)
+  keywords: Ecru Wool Flannel Doll Blanket - DPLA - ec0a91d566a5d5fdc632951f0bd6ec06 (page 4) PD US Files
+    with no machine-readable author Media contributed by the Digital Public Library of America Artworks
+    without Wikidata item Digital Public Library of America files missing creator Media contributed by
+    Heartland Hub Media contributed by Missouri Historical Society Doll bedding from the Missouri Historical
+    Society Ecru wool flannel doll blanket.
+  width: 1800
+  score: 0.792
+  size:
+  - 931
+  - 477
+  match: 0.705
+- label: Wool slippers
+  query: slippers
+  provider: commons
+  id: '59663499'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Slippers_MET_32.473.11a-b_CP4.jpg/960px-Slippers_MET_32.473.11a-b_CP4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Slippers_MET_32.473.11a-b_CP4.jpg/960px-Slippers_MET_32.473.11a-b_CP4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Slippers_MET_32.473.11a-b_CP4.jpg
+  creator: ''
+  title: Slippers MET 32.473.11a-b CP4
+  keywords: Slippers MET 32.473.11a-b CP4 CC-Zero Files with no machine-readable author Artworks without
+    Wikidata item Artworks with known accession number Images from Metropolitan Museum of Art GWToolset
+    Batch Upload Red leather shoes Pairs of red shoes Leather shoes in museums Brooklyn Museum Costume
+    Collection at The Metropolitan Museum of Art Gift of the Brooklyn Museum 19th-century footwear in
+    the Metropolitan Museum of Art American; Slippers;
+  width: 1800
+  score: 0.996
+  size:
+  - 789
+  - 376
+  match: 0.988
+- label: Bedside books
+  query: book
+  provider: commons
+  id: '61709961'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/The_Book_of_Happy_%28Unsplash%29.jpg/960px-The_Book_of_Happy_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/The_Book_of_Happy_%28Unsplash%29.jpg/960px-The_Book_of_Happy_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:The_Book_of_Happy_(Unsplash).jpg
+  creator: Josh Felise jfelise
+  title: The Book of Happy (Unsplash)
+  keywords: The Book of Happy (Unsplash) CC-Zero Berkeley Public Library Images uploaded by Fæ Images
+    from Unsplash Composite images Images from Unsplash (review needed) Files with coordinates missing
+    SDC location of creation English-language book covers Yellow book covers Berkeley Public Library -
+    West Branch, Berkeley, United States
+  width: 1800
+  score: 0.658
+  size:
+  - 233
+  - 364
+  match: 0.929
+- label: Linen pillows
+  query: linen pillows
+  provider: openverse
+  id: 34299287-aea6-41d8-be13-b4e9483bfb7e
+  preview_url: https://api.openverse.org/v1/images/34299287-aea6-41d8-be13-b4e9483bfb7e/thumb/
+  full_url: https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvaXMxNjA5OC1pbWFnZS1rd3lzYzR6ci5qcGc.jpg
+  license: cc0
+  source: https://www.rawpixel.com/image/5969574/sofa-couch
+  creator: ''
+  title: Sofa Couch
+  keywords: Sofa Couch furniture linen photo pillow sofa sofa linen
+  width: 1024
+  score: 0.838
+  size:
+  - 771
+  - 487
+  match: 0.992
+- label: Herbal tea
+  query: herbal tea
+  provider: commons
+  id: '186575473'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Herbal-tea-for-daily-support.jpg/960px-Herbal-tea-for-daily-support.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Herbal-tea-for-daily-support.jpg/960px-Herbal-tea-for-daily-support.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Herbal-tea-for-daily-support.jpg
+  creator: EDWIN010
+  title: Herbal-tea-for-daily-support
+  keywords: Herbal-tea-for-daily-support Tea CC-Zero Self-published work Herbal tea
+  width: 1800
+  score: 0.879
+  size:
+  - 351
+  - 344
+  match: 0.887
+- label: Lavender
+  query: dried lavender
+  provider: commons
+  id: '151971315'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Lavender_Buds.jpg/960px-Lavender_Buds.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Lavender_Buds.jpg/960px-Lavender_Buds.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Lavender_Buds.jpg
+  creator: Misterneedlemouse
+  title: Lavender Buds
+  keywords: Lavender Buds CC-Zero Herbs Self-published work Whole, dried lavender buds from California,
+    USA in a bowl.
+  width: 1800
+  score: 0.849
+  size:
+  - 915
+  - 916
+  match: 0.923
+- label: Alarm clock
+  query: vintage alarm clock
+  provider: openverse
+  id: 31351d6e-3f91-4ebb-a666-f43cb0fc0491
+  preview_url: https://api.openverse.org/v1/images/31351d6e-3f91-4ebb-a666-f43cb0fc0491/thumb/
+  full_url: https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdXB3azU4OTAxNzExLXdpa2ltZWRpYS1pbWFnZS1rb3dybWdtOS5qcGc.jpg
+  license: cc0
+  source: https://www.rawpixel.com/image/3304780/free-photo-image-vintage-photos-antique-clock-alarm-time
+  creator: ''
+  title: silver alarm clock Roman numerals
+  keywords: silver alarm clock Roman numerals alarm clock clock old clock roman numerals time timer vintage
+    clock vintage photos
+  width: 1024
+  score: 0.938
+  size:
+  - 398
+  - 613
+  match: 0.989
+- label: Lazy mornings
+  query: breakfast in bed
+  provider: commons
+  id: '61663950'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Barcelona%2C_Spain_%28Unsplash_cVAEJL4rq8Y%29.jpg/960px-Barcelona%2C_Spain_%28Unsplash_cVAEJL4rq8Y%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Barcelona%2C_Spain_%28Unsplash_cVAEJL4rq8Y%29.jpg/960px-Barcelona%2C_Spain_%28Unsplash_cVAEJL4rq8Y%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Barcelona,_Spain_(Unsplash_cVAEJL4rq8Y).jpg
+  creator: Toa Heftiba heftiba
+  title: Barcelona, Spain (Unsplash cVAEJL4rq8Y)
+  keywords: Barcelona, Spain (Unsplash cVAEJL4rq8Y) CC-Zero Images uploaded by Fæ Images from Unsplash
+    Images from Unsplash (review needed) 2017 in Barcelona Bedrooms in Catalonia Files with coordinates
+    missing SDC location of creation Kiwifruit-based food Square waffles Food with juice Breakfast in
+    bed Kiwifruit in Spain Barcelona, Spain
+  width: 1800
+  score: 1.077
+  size:
+  - 800
+  - 533
+  match: 0.309
+- label: Snow outside
+  query: snow falling window
+  provider: commons
+  id: '65229877'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Snow_falling_on_cedars_4.jpg/960px-Snow_falling_on_cedars_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Snow_falling_on_cedars_4.jpg/960px-Snow_falling_on_cedars_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Snow_falling_on_cedars_4.jpg
+  creator: W.carter
+  title: Snow falling on cedars 4
+  keywords: Snow falling on cedars 4 CC-Zero Self-published work Trees in snow in Sweden Snowing in Sweden
+    Images by W.carter Files with coordinates missing SDC location of creation Thuja occidentalis (cultivated)
+    in Sweden Gåseberg, Lysekil Municipality Snow in Lysekil Municipality Snow falling on white cedar
+    ( Thuja occidentalis ) in Gåseberg, Lysekil Municipality, Sweden. Scene photographed through the slush
+    on a window pane.
+  width: 1800
+  score: 0.913
+  size:
+  - 800
+  - 533
+  match: 0.292
+  modern: 0.461
+media:
+- https://raw.githubusercontent.com/sajmyajtak/organic/main/media/2026-12-05-feed-1-1.jpg?v=a929dc3d
+- https://raw.githubusercontent.com/sajmyajtak/organic/main/media/2026-12-05-feed-1-2.jpg?v=f158d4ab
+- https://raw.githubusercontent.com/sajmyajtak/organic/main/media/2026-12-05-feed-1-3.jpg?v=214e3605
+- https://raw.githubusercontent.com/sajmyajtak/organic/main/media/2026-12-05-feed-1-4.jpg?v=3affbdc7
+- https://raw.githubusercontent.com/sajmyajtak/organic/main/media/2026-12-05-feed-1-5.jpg?v=6ff3bdf2
+media_from_slides: true
+music:
+  audio_id: '431803750912946'
+  title: Yellow
+  artist: Coldplay
+  trending: false
+  moods:
+  - winter
+  - home
+  - calm
+  alternatives:
+  - audio_id: '504545510323499'
+    title: What A Wonderful World
+    artist: Louis Armstrong
+    trending: false
+  - audio_id: '1115857888092269'
+    title: November
+    artist: Onoychenko
+    trending: false
+  - audio_id: '1549201939908190'
+    title: Orange Trees
+    artist: Jesse Robitaille
+    trending: false

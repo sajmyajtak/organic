@@ -31,6 +31,17 @@ STD = np.array([0.26862954, 0.26130258, 0.27577711], dtype=np.float32)
 SCALE = 100.0  # CLIP's logit scale
 
 # What a cut-out sticker must not be. The object prompt competes with these.
+# Never on @naturizz, whatever the label says (found in Dec 2026 picks: a family
+# posing with rifles by the tree, a woman in lingerie, a Fanta can, phone screenshots).
+UNSAFE = ["a photo of people holding guns", "a photo of a gun", "a photo of weapons",
+          "a photo of a woman in lingerie", "a sexy photo of a woman", "a photo of a naked person",
+          "a photo of a product with a big brand logo", "a photo of a soda can", "a photo of a branded package",
+          "a screenshot of a phone screen with text", "a photo of a sign with text", "a photo of a politician"]
+SAFE = ["a photo of a family at home", "a photo of food", "a photo of a cozy room", "a photo of nature",
+        "a photo of people outdoors", "a photo of a kitchen", "a photo of christmas decorations",
+        "a photo of a winter landscape", "a photo of an object on a table"]
+UNSAFE_MAX = 0.7
+
 MODERN = ["a modern color photograph", "a recent smartphone photo", "a stock photo"]
 OLD_OR_ART = ["a painting", "an oil painting", "a drawing", "a watercolor", "a woodblock print", "an engraving",
               "an old black and white photograph", "a sepia vintage photograph", "a faded old photo", "a postcard",
@@ -124,6 +135,18 @@ class Clip:
         p = np.exp(logits - logits.max())
         return float(p[:len(MODERN)].sum() / p.sum())
 
+    def unsafe(self, img: Image.Image) -> tuple[float, str]:
+        """(0-1, what) how much `img` looks like something that must never be posted:
+        weapons, sexualised people, a brand, a screen or sign full of text. Calibrated on
+        the photos picked for Dec 2026: the bad ones scored 0.73-0.99, a typical one 0.23."""
+        emb = self.image(img)
+        prompts = UNSAFE + SAFE
+        logits = SCALE * np.array([emb @ self.text(p) for p in prompts])
+        p = np.exp(logits - logits.max())
+        p /= p.sum()
+        worst = int(np.argmax(p[:len(UNSAFE)]))
+        return float(p[:len(UNSAFE)].sum()), UNSAFE[worst]
+
     def similarity(self, img: Image.Image, what: str) -> float:
         """Cosine similarity of `img` and "a photo of <what>" (matches ~0.27-0.35, misses ~0.15-0.22).
         For scenes and activities, where people and landscapes are the point."""
@@ -171,3 +194,15 @@ def modern_photo(img: Image.Image) -> float | None:
     """See Clip.modern_photo; None when the check is off or the model can't load."""
     model = _model()
     return None if model is None else model.modern_photo(img)
+
+
+def unsafe(img: Image.Image) -> tuple[float, str] | None:
+    """See Clip.unsafe; None when the check is off or the model can't load."""
+    model = _model()
+    return None if model is None else model.unsafe(img)
+
+
+def is_unsafe(img: Image.Image, limit: float = UNSAFE_MAX) -> str | None:
+    """Why `img` must not be used, or None."""
+    verdict = unsafe(img)
+    return verdict[1] if verdict and verdict[0] >= limit else None

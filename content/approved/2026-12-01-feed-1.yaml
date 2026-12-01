@@ -1,0 +1,1489 @@
+id: 2026-12-01-feed-1
+lang: en
+sponsored: false
+inspired_by: '@organic__101_ season carousel (structure and technique)'
+ai_generated: true
+format: moodboard
+kind: carousel
+pillar: The art of ___ living (moodboards)
+caption: 'Less rushing, more candlelight 🕯️
+
+  Save this for the slowest month of the year.'
+hashtags:
+- slowchristmas
+- slowliving
+alt_text: 'A slow Christmas: the Christmas kitchen, decorating by hand, Christmas Eve at home and winter
+  walks.'
+music_moods:
+- winter
+- cozy
+slides:
+- title: The art of a slow Christmas
+  items:
+  - label: Christmas tree
+    queries:
+    - christmas tree living room
+    - christmas tree
+    photo: true
+  - label: Snowy village
+    queries:
+    - snowy village
+    - winter village
+    photo: true
+  - label: Christmas lights
+    queries:
+    - christmas lights window
+    - fairy lights
+    photo: true
+  - label: Gingerbread house
+    queries:
+    - gingerbread house
+    - gingerbread
+    photo: true
+  - label: Fireplace
+    queries:
+    - christmas fireplace
+    - fireplace stockings
+    photo: true
+  - label: Wrapped gifts
+    queries:
+    - wrapped christmas gifts
+    - christmas presents
+    photo: true
+  - label: Snowy forest
+    queries:
+    - snowy forest
+    - winter forest
+    photo: true
+  - label: Candles
+    queries:
+    - christmas candles
+    - candlelight
+    photo: true
+  - label: Pine cones
+    queries:
+    - pine cones
+    - pine cone
+  - label: Cinnamon sticks
+    queries:
+    - cinnamon sticks
+    - cinnamon
+  - label: Clementines
+    queries:
+    - clementines
+    - tangerines
+  - label: Star anise
+    queries:
+    - star anise
+    - anise
+  - label: Red ornament
+    queries:
+    - red christmas ornament
+    - christmas bauble
+- title: The Christmas kitchen
+  items:
+  - label: Baking together
+    queries:
+    - christmas baking
+    - baking cookies
+    hero: true
+    photo: true
+  - label: Gingerbread cookies
+    queries:
+    - gingerbread cookies
+    - gingerbread men
+  - label: Mulled cider
+    queries:
+    - hot cider mug
+    - mulled wine mug
+  - label: Roast chicken
+    queries:
+    - roast chicken
+    - roasted chicken
+  - label: Cranberries
+    queries:
+    - cranberries
+    - fresh cranberries
+  - label: Chestnuts
+    queries:
+    - roasted chestnuts
+    - chestnuts
+  - label: Hot cocoa
+    queries:
+    - hot chocolate mug
+    - hot cocoa
+  - label: Christmas pudding
+    queries:
+    - christmas pudding
+    - fruit cake
+  - label: Sugar cookies
+    queries:
+    - sugar cookies
+    - christmas cookies
+  - label: Oranges
+    queries:
+    - oranges
+    - orange fruit
+  - label: Flour on the table
+    queries:
+    - flour on wooden table
+    - baking flour
+    photo: true
+  - label: Cookies cooling
+    queries:
+    - cookies on cooling rack
+    - christmas cookies tray
+    photo: true
+  - label: Set for dinner
+    queries:
+    - christmas dinner table
+    - festive table
+    photo: true
+- title: Decorating by hand
+  items:
+  - label: The tree
+    queries:
+    - decorating christmas tree
+    - christmas tree decorating
+    hero: true
+    photo: true
+  - label: Dried orange slices
+    queries:
+    - dried orange slices
+    - orange slices
+  - label: Pine garland
+    queries:
+    - pine garland
+    - evergreen garland
+  - label: Brown paper
+    queries:
+    - kraft paper
+    - brown paper roll
+  - label: Twine
+    queries:
+    - twine
+    - jute twine
+  - label: Wreath
+    queries:
+    - christmas wreath
+    - wreath
+  - label: Wooden ornaments
+    queries:
+    - wooden christmas ornaments
+    - wooden star ornament
+  - label: Candles
+    queries:
+    - taper candles
+    - candles
+  - label: Holly
+    queries:
+    - holly
+    - holly berries
+  - label: Mistletoe
+    queries:
+    - mistletoe berries
+    - mistletoe branch
+  - label: Ribbon
+    queries:
+    - christmas ribbon bow
+    - red velvet ribbon
+  - label: Paper stars
+    queries:
+    - origami star
+    - paper star
+    photo: true
+  - label: Wrapping gifts
+    queries:
+    - wrapping gifts
+    - gift wrapping
+    photo: true
+  - label: Window lights
+    queries:
+    - string lights window
+    - christmas window lights
+    photo: true
+- title: Christmas Eve
+  items:
+  - label: By the fire
+    queries:
+    - christmas fireplace living room
+    - cozy christmas living room
+    hero: true
+    photo: true
+  - label: Wool blanket
+    queries:
+    - wool blanket
+    - plaid blanket
+  - label: Christmas stockings
+    queries:
+    - red christmas stocking
+    - christmas stocking hanging
+  - label: Board games
+    queries:
+    - board game
+    - board games
+  - label: Books
+    queries:
+    - stack of books
+    - books
+  - label: Slippers
+    queries:
+    - slippers
+    - house slippers
+  - label: Tea
+    queries:
+    - cup of tea
+    - tea cup
+  - label: Milk and cookies
+    queries:
+    - milk and cookies
+    - cookies and milk
+  - label: Pajamas
+    queries:
+    - christmas pajamas
+    - pajamas
+  - label: Record player
+    queries:
+    - record player
+    - vinyl record
+  - label: Carols at home
+    queries:
+    - family singing
+    - people singing
+    photo: true
+  - label: Snow outside
+    queries:
+    - snow falling window
+    - snowy window
+    photo: true
+  - label: Late night talks
+    queries:
+    - friends talking by candlelight
+    - candles on table evening
+    photo: true
+- title: Winter walks
+  items:
+  - label: Snowy path
+    queries:
+    - snowy path
+    - winter path
+    hero: true
+    photo: true
+  - label: Wool hat
+    queries:
+    - knitted beanie
+    - wool hat
+  - label: Mittens
+    queries:
+    - wool mittens
+    - mittens
+  - label: Thermos
+    queries:
+    - thermos
+    - thermos flask
+  - label: Scarf
+    queries:
+    - wool scarf
+    - scarf
+  - label: Winter boots
+    queries:
+    - winter boots
+    - snow boots
+  - label: Sled
+    queries:
+    - wooden sled
+    - sled
+  - label: Roasted nuts
+    queries:
+    - roasted nuts
+    - nuts
+  - label: Lantern
+    queries:
+    - lantern
+    - camping lantern
+  - label: Christmas market
+    queries:
+    - christmas market
+    - holiday market
+    photo: true
+  - label: Ice skating
+    queries:
+    - ice skating outdoor
+    - ice skating
+    photo: true
+  - label: Building a snowman
+    queries:
+    - snowman
+    - building snowman
+    photo: true
+  - label: Sunset over snow
+    queries:
+    - winter sunset snow
+    - snowy sunset landscape
+    photo: true
+- title: Follow for a slower Christmas
+  body: Save this for the slowest month of the year
+photo_credits:
+- label: Christmas tree
+  query: christmas tree living room
+  provider: commons
+  id: '134660418'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Christmas_Tree_-_DPLA_-_b69eb1c21ae9ba03830c9372a1662b6e.jpg/960px-Christmas_Tree_-_DPLA_-_b69eb1c21ae9ba03830c9372a1662b6e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Christmas_Tree_-_DPLA_-_b69eb1c21ae9ba03830c9372a1662b6e.jpg/960px-Christmas_Tree_-_DPLA_-_b69eb1c21ae9ba03830c9372a1662b6e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: Public domain
+  source: https://commons.wikimedia.org/wiki/File:Christmas_Tree_-_DPLA_-_b69eb1c21ae9ba03830c9372a1662b6e.jpg
+  creator: ''
+  title: Christmas Tree - DPLA - b69eb1c21ae9ba03830c9372a1662b6e
+  keywords: Christmas Tree - DPLA - b69eb1c21ae9ba03830c9372a1662b6e PD US Files with no machine-readable
+    author Media contributed by the Ohio Digital Network Media contributed by the Digital Public Library
+    of America Artworks without Wikidata item Media contributed by Columbus Metropolitan Library Institution
+    templates with redirected Wikidata link Decorated Christmas tree in the living room of the Mosbacher
+    family home.
+  width: 1800
+  score: 1.036
+  size:
+  - 800
+  - 548
+  match: 0.308
+  modern: 0.233
+- label: Snowy village
+  query: snowy village
+  provider: commons
+  id: '61671753'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Snowy_village_and_mountains_%28Unsplash%29.jpg/960px-Snowy_village_and_mountains_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Snowy_village_and_mountains_%28Unsplash%29.jpg/960px-Snowy_village_and_mountains_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Snowy_village_and_mountains_(Unsplash).jpg
+  creator: Toa Heftiba heftiba
+  title: Snowy village and mountains (Unsplash)
+  keywords: Snowy village and mountains (Unsplash) CC-Zero Images uploaded by Fæ Images from Unsplash
+    Images from Unsplash (review needed) Files with coordinates missing SDC location of creation Nature
+    of Entrevaux Les 2 Alpes, Entrevaux, France
+  width: 1800
+  score: 0.875
+  size:
+  - 800
+  - 533
+  match: 0.285
+- label: Christmas lights
+  query: christmas lights window
+  provider: openverse
+  id: 2fc63e88-b629-4045-a160-f0d5906e4241
+  preview_url: https://api.openverse.org/v1/images/2fc63e88-b629-4045-a160-f0d5906e4241/thumb/
+  full_url: https://pd.w.org/2022/12/269639731dc92e8b1.84779836-2048x1536.jpeg
+  license: cc0
+  source: https://wordpress.org/photos/photo/269639731d/
+  creator: Mr Tibbs
+  title: 70 year old Candles Christmas window decoration
+  keywords: 70 year old Candles Christmas window decoration antique candle christmas faux light lighting
+  width: 1024
+  score: 1.017
+  size:
+  - 1600
+  - 1200
+  match: 0.305
+  modern: 0.589
+- label: Gingerbread house
+  query: gingerbread house
+  provider: commons
+  id: '57948487'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Gingerbread_house_3_%2820264271786%29.jpg/960px-Gingerbread_house_3_%2820264271786%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Gingerbread_house_3_%2820264271786%29.jpg/960px-Gingerbread_house_3_%2820264271786%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Gingerbread_house_3_(20264271786).jpg
+  creator: terri_bateman
+  title: Gingerbread house 3 (20264271786)
+  keywords: Gingerbread house 3 (20264271786) CC-Zero Gingerbread houses Photos uploaded from Flickr by
+    Fæ using a script Flickr images reviewed by FlickreviewR Taken with Samsung SGH-I317 Photographs by
+    Terri Bateman Food
+  width: 1800
+  score: 1.115
+  size:
+  - 600
+  - 800
+  match: 0.331
+  modern: 0.23
+- label: Wrapped gifts
+  query: wrapped christmas gifts
+  provider: commons
+  id: '61850750'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Holiday_Paper_Gift_Wrapping_%28Unsplash%29.jpg/960px-Holiday_Paper_Gift_Wrapping_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Holiday_Paper_Gift_Wrapping_%28Unsplash%29.jpg/960px-Holiday_Paper_Gift_Wrapping_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Holiday_Paper_Gift_Wrapping_(Unsplash).jpg
+  creator: Nathan Lemon processrepeat
+  title: Holiday Paper Gift Wrapping (Unsplash)
+  keywords: Holiday Paper Gift Wrapping (Unsplash) CC-Zero Images uploaded by Fæ Images from Unsplash
+    Images from Unsplash (review needed) Stock photographs Nathan Lemon 2016
+  width: 1800
+  score: 0.979
+  size:
+  - 800
+  - 533
+  match: 0.302
+- label: Snowy forest
+  query: snowy forest
+  provider: commons
+  id: '61891056'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Path_into_the_snowy_forest_%28Unsplash%29.jpg/960px-Path_into_the_snowy_forest_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Path_into_the_snowy_forest_%28Unsplash%29.jpg/960px-Path_into_the_snowy_forest_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Path_into_the_snowy_forest_(Unsplash).jpg
+  creator: Artem Kulikov kul_art
+  title: Path into the snowy forest (Unsplash)
+  keywords: Path into the snowy forest (Unsplash) Taken with Lenovo Vibe X CC-Zero Images uploaded by
+    Fæ Trees in snow Images from Unsplash Images from Unsplash (review needed) Artem Kulikov 2017
+  width: 1800
+  score: 0.952
+  size:
+  - 800
+  - 450
+  match: 0.298
+  modern: 0.212
+- label: Candles
+  query: christmas candles
+  provider: commons
+  id: '61882456'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Joanna_Kosinska_2015-12-18_%28Unsplash_FhpTqzGpBX8%29.jpg/960px-Joanna_Kosinska_2015-12-18_%28Unsplash_FhpTqzGpBX8%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Joanna_Kosinska_2015-12-18_%28Unsplash_FhpTqzGpBX8%29.jpg/960px-Joanna_Kosinska_2015-12-18_%28Unsplash_FhpTqzGpBX8%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Joanna_Kosinska_2015-12-18_(Unsplash_FhpTqzGpBX8).jpg
+  creator: Joanna Kosinska joannakosinska
+  title: Joanna Kosinska 2015-12-18 (Unsplash FhpTqzGpBX8)
+  keywords: Joanna Kosinska 2015-12-18 (Unsplash FhpTqzGpBX8) CC-Zero Images uploaded by Fæ Images from
+    Unsplash Images from Unsplash (review needed) Purple candles 4 candles Transport of Christmas trees
+    Joanna Kosinska 2015-12-18
+  width: 1800
+  score: 0.746
+  size:
+  - 800
+  - 534
+  match: 0.267
+- label: Pine cones
+  query: pine cones
+  provider: commons
+  id: '61898419'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Pine_cone_in_winter_%28Unsplash%29.jpg/960px-Pine_cone_in_winter_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Pine_cone_in_winter_%28Unsplash%29.jpg/960px-Pine_cone_in_winter_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Pine_cone_in_winter_(Unsplash).jpg
+  creator: Jeremiah Brashaw bradshawjg
+  title: Pine cone in winter (Unsplash)
+  keywords: Pine cone in winter (Unsplash) CC-Zero Images uploaded by Fæ Images from Unsplash Images from
+    Unsplash (review needed) Files with coordinates missing SDC location of creation Nature of Boone,
+    North Carolina Boone, United States
+  width: 1800
+  score: 0.768
+  size:
+  - 190
+  - 239
+  match: 0.921
+- label: Cinnamon sticks
+  query: cinnamon
+  provider: commons
+  id: '173594973'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Cinnamon_bark.jpg/960px-Cinnamon_bark.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Cinnamon_bark.jpg/960px-Cinnamon_bark.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Cinnamon_bark.jpg
+  creator: Prof Ranga Sai
+  title: Cinnamon bark
+  keywords: Cinnamon bark Spices of India CC-Zero Self-published work Inner bark of cinnamon tree. Cinnamon
+    is a spice commonly used in cooking and medicine in Asia. Refː https://en.wikipedia.org/wiki/Cinnamomum
+  width: 1800
+  score: 0.825
+  size:
+  - 650
+  - 463
+  match: 0.63
+- label: Clementines
+  query: tangerines
+  provider: commons
+  id: '62051969'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Jonathan_Pielmayer_2016-12-17_%28Unsplash%29.jpg/960px-Jonathan_Pielmayer_2016-12-17_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Jonathan_Pielmayer_2016-12-17_%28Unsplash%29.jpg/960px-Jonathan_Pielmayer_2016-12-17_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Jonathan_Pielmayer_2016-12-17_(Unsplash).jpg
+  creator: Jonathan Pielmayer jonathanpielmayer
+  title: Jonathan Pielmayer 2016-12-17 (Unsplash)
+  keywords: Jonathan Pielmayer 2016-12-17 (Unsplash) Tangerines CC-Zero Images uploaded by Fæ Images from
+    Unsplash Images from Unsplash (review needed) Jonathan Pielmayer 2016-12-17
+  width: 1800
+  score: 0.878
+  size:
+  - 749
+  - 577
+  match: 0.667
+- label: Red ornament
+  query: red christmas ornament
+  provider: commons
+  id: '17766140'
+  preview_url: https://upload.wikimedia.org/wikipedia/commons/e/e3/Christmas-bauble-on-gold-11289575412UeK.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  full_url: https://upload.wikimedia.org/wikipedia/commons/e/e3/Christmas-bauble-on-gold-11289575412UeK.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Christmas-bauble-on-gold-11289575412UeK.jpg
+  creator: Petr Kratochvil
+  title: Christmas-bauble-on-gold-11289575412UeK
+  keywords: Christmas-bauble-on-gold-11289575412UeK CC-Zero Christmas baubles Spiral ornaments Files from
+    external sources with reviewed licenses Red and gold Bokeh with blur disks Bokeh photographs of objects
+    Red Christmas bauble on blurred golden background
+  width: 853
+  score: 0.931
+  size:
+  - 584
+  - 1165
+  match: 1.0
+- label: Baking together
+  query: christmas baking
+  provider: openverse
+  id: 82db5e51-1ce5-4014-8bc7-cbeb7ba956df
+  preview_url: https://api.openverse.org/v1/images/82db5e51-1ce5-4014-8bc7-cbeb7ba956df/thumb/
+  full_url: https://cdn.stocksnap.io/img-thumbs/960w/NQIHYFZ2EU.jpg
+  license: cc0
+  source: https://stocksnap.io/photo/christmas-baking-NQIHYFZ2EU
+  creator: Holiday Scenes
+  title: Christmas Baking
+  keywords: Christmas Baking baking celebrate christmas cookies cooking family festive food granddaughter
+    grandma happiness holiday home indoors joy kitchen love santa vacation
+  width: 1024
+  score: 0.997
+  size:
+  - 960
+  - 640
+  match: 0.299
+  modern: 0.636
+- label: Gingerbread cookies
+  query: gingerbread cookies
+  provider: commons
+  id: '131377200'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Gingerbread_cookies_and_milk_%2831502263902%29.jpg/960px-Gingerbread_cookies_and_milk_%2831502263902%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Gingerbread_cookies_and_milk_%2831502263902%29.jpg/960px-Gingerbread_cookies_and_milk_%2831502263902%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Gingerbread_cookies_and_milk_(31502263902).jpg
+  creator: freestocks.org from Olsztyn, Poland
+  title: Gingerbread cookies and milk (31502263902)
+  keywords: Gingerbread cookies and milk (31502263902) CC-Zero Flickr images reviewed by FlickreviewR
+    2 Stock photographs Gingerbread cookies and milk (31502263902).jpg
+  width: 1800
+  score: 0.889
+  size:
+  - 589
+  - 281
+  match: 0.85
+- label: Roast chicken
+  query: roast chicken
+  provider: commons
+  id: '114970697'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Roast_Chicken_Hot_Plate.jpg/960px-Roast_Chicken_Hot_Plate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Roast_Chicken_Hot_Plate.jpg/960px-Roast_Chicken_Hot_Plate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Roast_Chicken_Hot_Plate.jpg
+  creator: safaritravelplus
+  title: Roast Chicken Hot Plate
+  keywords: Roast Chicken Hot Plate CC-Zero Files from external sources with reviewed licenses Chicken
+    meat A meal of Roast Chicken served on a hot plate.
+  width: 1800
+  score: 0.992
+  size:
+  - 735
+  - 450
+  match: 0.986
+- label: Cranberries
+  query: cranberries
+  provider: commons
+  id: '110227225'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Cranberries_in_hands_20170929-OSEC-LSC-2123_%2836687305094%29.jpg/960px-Cranberries_in_hands_20170929-OSEC-LSC-2123_%2836687305094%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Cranberries_in_hands_20170929-OSEC-LSC-2123_%2836687305094%29.jpg/960px-Cranberries_in_hands_20170929-OSEC-LSC-2123_%2836687305094%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: Public domain
+  source: https://commons.wikimedia.org/wiki/File:Cranberries_in_hands_20170929-OSEC-LSC-2123_(36687305094).jpg
+  creator: U.S. Department of Agriculture Lance Cheung/Photojournalist/USDA photo by Lance Cheung
+  title: Cranberries in hands 20170929-OSEC-LSC-2123 (36687305094)
+  keywords: Cranberries in hands 20170929-OSEC-LSC-2123 (36687305094) September 2017 in Washington, D.C.
+    Taken with iPhone 7 Plus PD USDA Files with coordinates missing SDC location of creation Flickr images
+    reviewed by FlickreviewR 2 Cranberry bogs in the United States Human hands holding fruits A demonstration
+    cranberry bog near Washington, D.C.
+  width: 1800
+  score: 0.853
+  size:
+  - 675
+  - 643
+  match: 0.988
+- label: Chestnuts
+  query: roasted chestnuts
+  provider: commons
+  id: '153238579'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Sugar-roasted_chestnuts_%281%29.jpg/960px-Sugar-roasted_chestnuts_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Sugar-roasted_chestnuts_%281%29.jpg/960px-Sugar-roasted_chestnuts_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Sugar-roasted_chestnuts_(1).jpg
+  creator: Fumikas Sagisavas
+  title: Sugar-roasted chestnuts (1)
+  keywords: Sugar-roasted chestnuts (1) CC-Zero Chestnuts as food Self-published work Files with coordinates
+    missing SDC location of creation Sugar-roasted chestnuts
+  width: 1800
+  score: 0.877
+  size:
+  - 855
+  - 557
+  match: 0.755
+- label: Hot cocoa
+  query: hot chocolate mug
+  provider: openverse
+  id: a02c14a3-5fb8-4981-b3c5-d21f91358bed
+  preview_url: https://api.openverse.org/v1/images/a02c14a3-5fb8-4981-b3c5-d21f91358bed/thumb/
+  full_url: https://cdn.stocksnap.io/img-thumbs/960w/NOXXUWUBGJ.jpg
+  license: cc0
+  source: https://stocksnap.io/photo/hot-chocolate-NOXXUWUBGJ
+  creator: Tim Sullivan
+  title: Hot Chocolate
+  keywords: Hot Chocolate beverage cafe cappuccino chocolate cocoa counter cozy cream creamy cup dessert
+    drink glass granite hot light mug natural warm whipped
+  width: 1024
+  score: 0.912
+  size:
+  - 462
+  - 630
+  match: 0.999
+- label: Christmas pudding
+  query: fruit cake
+  provider: commons
+  id: '41829018'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Wax-_cake_model_Japan1550.jpg/960px-Wax-_cake_model_Japan1550.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Wax-_cake_model_Japan1550.jpg/960px-Wax-_cake_model_Japan1550.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Wax-_cake_model_Japan1550.jpg
+  creator: Ermell
+  title: Wax- cake model Japan1550
+  keywords: Wax- cake model Japan1550 CC-Zero Self-published work Cakes of Japan Replicas of food Strawberry
+    tarts Wax objects Fruit desserts in Japan Wax model of a strawberry cake offered in Tokyo
+  width: 1800
+  score: 0.891
+  size:
+  - 916
+  - 658
+  match: 0.994
+- label: Sugar cookies
+  query: sugar cookies
+  provider: openverse
+  id: 2801e917-1ab9-4f3e-81c2-c780c043295f
+  preview_url: https://api.openverse.org/v1/images/2801e917-1ab9-4f3e-81c2-c780c043295f/thumb/
+  full_url: https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdXB3azYxNjYyNDIwLXdpa2ltZWRpYS1pbWFnZS1rb3diNGliMi5qcGc.jpg
+  license: cc0
+  source: https://www.rawpixel.com/image/3282865/free-photo-image-cookie-biscuit-cc0
+  creator: ''
+  title: Freshly baked snickerdoodle sugar cookies
+  keywords: Freshly baked snickerdoodle sugar cookies biscuit cookie dessert gingerbread gingerbread cookie
+    snickerdoodle cookie sugar cookie
+  width: 1024
+  score: 0.863
+  size:
+  - 642
+  - 602
+  match: 0.99
+- label: Oranges
+  query: oranges
+  provider: commons
+  id: '61665491'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Orange_Fruit_%28Unsplash%29.jpg/960px-Orange_Fruit_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Orange_Fruit_%28Unsplash%29.jpg/960px-Orange_Fruit_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Orange_Fruit_(Unsplash).jpg
+  creator: Keilidh Ewan keilidhewan
+  title: Orange Fruit (Unsplash)
+  keywords: Orange Fruit (Unsplash) CC-Zero Oranges Images uploaded by Fæ Images from Unsplash Images
+    from Unsplash (review needed) Keilidh Ewan 2017
+  width: 1800
+  score: 0.818
+  size:
+  - 260
+  - 228
+  match: 0.997
+- label: Flour on the table
+  query: baking flour
+  provider: openverse
+  id: c87282c7-cab3-462d-ae03-84690067f771
+  preview_url: https://api.openverse.org/v1/images/c87282c7-cab3-462d-ae03-84690067f771/thumb/
+  full_url: https://cdn.stocksnap.io/img-thumbs/960w/LT7TVOQWP2.jpg
+  license: cc0
+  source: https://stocksnap.io/photo/homemade-bread-LT7TVOQWP2
+  creator: Matt Bango
+  title: Homemade Bread
+  keywords: Homemade Bread baking bread cooking cuisine dough flour food gourmet hands homemade house
+    kitchen knead kneading
+  width: 1024
+  score: 0.915
+  size:
+  - 960
+  - 640
+  match: 0.291
+  modern: 0.367
+- label: Cookies cooling
+  query: christmas cookies tray
+  provider: openverse
+  id: 465d6369-6d91-4a50-9bbf-3bb1e2ffa807
+  preview_url: https://api.openverse.org/v1/images/465d6369-6d91-4a50-9bbf-3bb1e2ffa807/thumb/
+  full_url: https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL2JzNzQ2LWltYWdlLWt3dng1ajRzLmpwZw.jpg
+  license: cc0
+  source: https://www.rawpixel.com/image/5919487/image-christmas-public-domain-food
+  creator: ''
+  title: Christmas cookies tray decorated red
+  keywords: Christmas cookies tray decorated red christmas christmas bakery christmas cookie christmas
+    meal recipe seasonal baked goods
+  width: 1024
+  score: 1.132
+  size:
+  - 1024
+  - 683
+  match: 0.332
+  modern: 0.478
+- label: Set for dinner
+  query: christmas dinner table
+  provider: commons
+  id: '133466881'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Eisenhower_Christmas_Dinner_Table_Setting_%287f64a52c-8eb2-42e9-9344-157cd9c68e48%29.jpg/960px-Eisenhower_Christmas_Dinner_Table_Setting_%287f64a52c-8eb2-42e9-9344-157cd9c68e48%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Eisenhower_Christmas_Dinner_Table_Setting_%287f64a52c-8eb2-42e9-9344-157cd9c68e48%29.jpg/960px-Eisenhower_Christmas_Dinner_Table_Setting_%287f64a52c-8eb2-42e9-9344-157cd9c68e48%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: Public domain
+  source: https://commons.wikimedia.org/wiki/File:Eisenhower_Christmas_Dinner_Table_Setting_(7f64a52c-8eb2-42e9-9344-157cd9c68e48).jpg
+  creator: NPS Photo
+  title: Eisenhower Christmas Dinner Table Setting (7f64a52c-8eb2-42e9-9344-157cd9c68e48)
+  keywords: 'Eisenhower Christmas Dinner Table Setting (7f64a52c-8eb2-42e9-9344-157cd9c68e48) Christmas
+    in Pennsylvania PD US NPS Photographs taken on 2015-11-30 Images from NPGallery Heritage preservation
+    in the United States Eisenhower house (Eisenhower National Historic Site) A large dining room table
+    set for eight people with red and white china. Christmas was a very important time for Mamie Eisenhower
+    and the park is fortunate to have three original decorations and Mamie''s favorite Christmas china
+    for the dining room table. Keywords: Christmas; Virtual Experience; Holi'
+  width: 1800
+  score: 0.999
+  size:
+  - 800
+  - 541
+  match: 0.303
+  modern: 0.304
+- label: The tree
+  query: decorating christmas tree
+  provider: commons
+  id: '61881395'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Red_and_gold_ornaments_on_Christmas_tree_%28Unsplash%29.jpg/960px-Red_and_gold_ornaments_on_Christmas_tree_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Red_and_gold_ornaments_on_Christmas_tree_%28Unsplash%29.jpg/960px-Red_and_gold_ornaments_on_Christmas_tree_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Red_and_gold_ornaments_on_Christmas_tree_(Unsplash).jpg
+  creator: Tj Holowaychuk tjholowaychuk
+  title: Red and gold ornaments on Christmas tree (Unsplash)
+  keywords: Red and gold ornaments on Christmas tree (Unsplash) CC-Zero Christmas baubles Images uploaded
+    by Fæ Gold and red Images from Unsplash Images from Unsplash (review needed) Green in nature Tj Holowaychuk
+    2016
+  width: 1800
+  score: 0.899
+  size:
+  - 960
+  - 540
+  match: 0.292
+- label: Brown paper
+  query: kraft paper
+  provider: commons
+  id: '53248812'
+  preview_url: https://upload.wikimedia.org/wikipedia/commons/d/d9/Papelparamolde.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  full_url: https://upload.wikimedia.org/wikipedia/commons/d/d9/Papelparamolde.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Papelparamolde.jpg
+  creator: Marian Gutierrez
+  title: Papelparamolde
+  keywords: Papelparamolde CC-Zero Kraft paper Self-published work Brown paper Paper rolls papel para
+    hacer milde
+  width: 602
+  score: 0.98
+  size:
+  - 436
+  - 464
+  match: 0.975
+- label: Twine
+  query: twine
+  provider: commons
+  id: '146620593'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Twine_03.jpg/960px-Twine_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Twine_03.jpg/960px-Twine_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Twine_03.jpg
+  creator: Shams948
+  title: Twine 03
+  keywords: Twine 03 CC-Zero Twine Self-published work Files with coordinates missing SDC location of
+    creation تکه ای از ریسمان که اصالت ایرانی دارد.
+  width: 1800
+  score: 0.824
+  size:
+  - 417
+  - 677
+  match: 0.638
+- label: Wreath
+  query: christmas wreath
+  provider: commons
+  id: '61860656'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Fall_foliage_wreath_on_door_%28Unsplash%29.jpg/960px-Fall_foliage_wreath_on_door_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Fall_foliage_wreath_on_door_%28Unsplash%29.jpg/960px-Fall_foliage_wreath_on_door_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Fall_foliage_wreath_on_door_(Unsplash).jpg
+  creator: Jez Timms jeztimms
+  title: Fall foliage wreath on door (Unsplash)
+  keywords: Fall foliage wreath on door (Unsplash) CC-Zero Images uploaded by Fæ Images from Unsplash
+    Images from Unsplash (review needed) Natural Christmas wreaths Jez Timms 2015
+  width: 1800
+  score: 0.984
+  size:
+  - 673
+  - 934
+  match: 1.0
+- label: Wooden ornaments
+  query: wooden christmas ornaments
+  provider: commons
+  id: '157446288'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/A_little_Christmas_tree_made_of_wood.jpg/960px-A_little_Christmas_tree_made_of_wood.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://upload.wikimedia.org/wikipedia/commons/2/23/A_little_Christmas_tree_made_of_wood.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:A_little_Christmas_tree_made_of_wood.jpg
+  creator: Bim24
+  title: A little Christmas tree made of wood
+  keywords: A little Christmas tree made of wood CC-Zero Christmas in the Philippines Self-published work
+    A little Christmas tree made of wood, carefully crafted with a rustic charm. The tree features small,
+    colorful Christmas balls, adding a festive touch. Its natural wooden texture contrasts beautifully
+    with the vibrant ornaments, creating a simple yet heartwarming holiday decoration. This miniature
+    t
+  width: 1500
+  score: 0.907
+  size:
+  - 1016
+  - 1800
+  match: 0.999
+- label: Candles
+  query: taper candles
+  provider: commons
+  id: '58872878'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Bangkok_Vesak_-_2017-05-07_%28013%29.jpg/960px-Bangkok_Vesak_-_2017-05-07_%28013%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Bangkok_Vesak_-_2017-05-07_%28013%29.jpg/960px-Bangkok_Vesak_-_2017-05-07_%28013%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Bangkok_Vesak_-_2017-05-07_(013).jpg
+  creator: Iudexvivorum
+  title: Bangkok Vesak - 2017-05-07 (013)
+  keywords: Bangkok Vesak - 2017-05-07 (013) CC-Zero Self-published work White candles Yellow candles
+    2 kinds Candles at Buddhist temples in Thailand Tapers (candles) Vesak Day in Bangkok 2017 Annual
+    Vesak Event at Indoor Stadium Huamark in Bangkok , Thailand
+  width: 1800
+  score: 0.849
+  size:
+  - 902
+  - 577
+  match: 0.966
+- label: Mistletoe
+  query: mistletoe berries
+  provider: openverse
+  id: 4fab1882-dc9a-4b62-ba45-c80c109a7e82
+  preview_url: https://api.openverse.org/v1/images/4fab1882-dc9a-4b62-ba45-c80c109a7e82/thumb/
+  full_url: https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIzLTAzL2ZsMTI1MjU3ODgxMjMtaW1hZ2UuanBn.jpg
+  license: cc0
+  source: https://www.rawpixel.com/image/8730571/photo-image-plant-public-domain-nature
+  creator: National Park Service
+  title: Mesquite mistletoe (Phoradendron californicum) berries
+  keywords: Mesquite mistletoe (Phoradendron californicum) berries berry vine fruit joshua tree national
+    park mistletoe nature plant vine wildflower
+  width: 1024
+  score: 0.598
+  size:
+  - 432
+  - 318
+  match: 0.653
+- label: Ribbon
+  query: christmas ribbon bow
+  provider: openverse
+  id: 3c7d6c87-10ab-4dd9-b1de-539c36e1622f
+  preview_url: https://api.openverse.org/v1/images/3c7d6c87-10ab-4dd9-b1de-539c36e1622f/thumb/
+  full_url: https://cdn.stocksnap.io/img-thumbs/960w/GHHEBNEQGL.jpg
+  license: cc0
+  source: https://stocksnap.io/photo/giving-gift-GHHEBNEQGL
+  creator: Travel Photographer
+  title: Giving Gift
+  keywords: Giving Gift bow box celebration christmas closeup cozy gift giving hands holiday person present
+    ribbon seasonal winter
+  width: 1024
+  score: 0.997
+  size:
+  - 736
+  - 890
+  match: 0.999
+- label: Paper stars
+  query: origami star
+  provider: commons
+  id: '88958492'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Origami_236.jpg/960px-Origami_236.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://upload.wikimedia.org/wikipedia/commons/8/85/Origami_236.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Origami_236.jpg
+  creator: praaeew
+  title: Origami 236
+  keywords: Origami 236 CC-Zero Origami Files with coordinates missing SDC location of creation Flickr
+    images reviewed by FlickreviewR 2 Uploads by Killarnee Photographs by Sansanee Termtanasombat Modular
+    Star Kusudama (designed by Tomoko Fuse)
+  width: 1631
+  score: 1.15
+  size:
+  - 1066
+  - 1600
+  match: 0.327
+  modern: 0.301
+- label: Wrapping gifts
+  query: wrapping gifts
+  provider: commons
+  id: '61834922'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Roberto_Nickson_2016_%28Unsplash%29.jpg/960px-Roberto_Nickson_2016_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Roberto_Nickson_2016_%28Unsplash%29.jpg/960px-Roberto_Nickson_2016_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Roberto_Nickson_2016_(Unsplash).jpg
+  creator: Roberto Nickson rpnickson
+  title: Roberto Nickson 2016 (Unsplash)
+  keywords: Roberto Nickson 2016 (Unsplash) CC-Zero Gift-wrapping Images uploaded by Fæ Christmas gift-bringers
+    Images from Unsplash Images from Unsplash (review needed) Roberto Nickson 2016
+  width: 1800
+  score: 0.731
+  size:
+  - 533
+  - 800
+  match: 0.262
+- label: Window lights
+  query: string lights window
+  provider: commons
+  id: '153811380'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Ancient_Lights._-_15913030202.jpg/960px-Ancient_Lights._-_15913030202.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Ancient_Lights._-_15913030202.jpg/960px-Ancient_Lights._-_15913030202.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: Public domain
+  source: https://commons.wikimedia.org/wiki/File:Ancient_Lights._-_15913030202.jpg
+  creator: maggie jones.
+  title: Ancient Lights. - 15913030202
+  keywords: Ancient Lights. - 15913030202 Windows in London Flickr images reviewed by FlickreviewR 2 PD-author-FlickrPDM
+    Files from Maggie Jones Flickr stream Flickr images missing SDC published in Rupert Court, Soho.
+  width: 1800
+  score: 0.661
+  size:
+  - 533
+  - 800
+  match: 0.254
+  modern: 0.382
+- label: By the fire
+  query: cozy christmas living room
+  provider: openverse
+  id: 618fbc85-6937-49dc-b5f9-d6a59d0f991d
+  preview_url: https://api.openverse.org/v1/images/618fbc85-6937-49dc-b5f9-d6a59d0f991d/thumb/
+  full_url: https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvZnJsaXZpbmdfcm9vbV9jaGFpcl9zb2ZhLWltYWdlLWt5Y2dieDN4LmpwZw.jpg
+  license: cc0
+  source: https://www.rawpixel.com/image/6056824/free-public-domain-cc0-photo
+  creator: ''
+  title: ''
+  keywords: ' christmas christmas home christmas room cozy christmas cozy living living room christmas
+    winter cozy interior winter living room'
+  width: 1024
+  score: 0.746
+  size:
+  - 1024
+  - 681
+  match: 0.265
+  modern: 0.283
+- label: Wool blanket
+  query: wool blanket
+  provider: commons
+  id: '98386345'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Navajo_Saddle_Blanket_01.jpg/960px-Navajo_Saddle_Blanket_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://upload.wikimedia.org/wikipedia/commons/f/f8/Navajo_Saddle_Blanket_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  license: Public domain
+  source: https://commons.wikimedia.org/wiki/File:Navajo_Saddle_Blanket_01.jpg
+  creator: Navajo artist
+  title: Navajo Saddle Blanket 01
+  keywords: 'Navajo Saddle Blanket 01 Saddle blankets PD-Art (PD-old-70) Unknown date CC-PD-Mark PD-Art
+    missing SDC copyright status PD-old missing SDC copyright status Navajo blankets twill-woven in handspun
+    wool, in numerous aniline colors, with concentric zigzags. 53 in. by 31 in. Exhibited Saint Louis
+    Art Museum: “Navajo Weavings from the Andy Williams Collection,” October 26, 1997 – January 4, 1998
+    Literature Ann Lane Hedlund, Navajo Weavings from the Andy Williams Collection'
+  width: 1201
+  score: 0.814
+  size:
+  - 1015
+  - 1732
+  match: 0.949
+- label: Christmas stockings
+  query: red christmas stocking
+  provider: commons
+  id: '157760233'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Red_Cross_hands_out_care_packages_to_MKAB_service_members_%285987848%29.jpg/960px-Red_Cross_hands_out_care_packages_to_MKAB_service_members_%285987848%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Red_Cross_hands_out_care_packages_to_MKAB_service_members_%285987848%29.jpg/960px-Red_Cross_hands_out_care_packages_to_MKAB_service_members_%285987848%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: Public domain
+  source: https://commons.wikimedia.org/wiki/File:Red_Cross_hands_out_care_packages_to_MKAB_service_members_(5987848).jpg
+  creator: U.S. Army photo by Pfc. Michael Ybarra
+  title: Red Cross hands out care packages to MKAB service members (5987848)
+  keywords: Red Cross hands out care packages to MKAB service members (5987848) PD US Army International
+    Red Cross and Red Crescent Movement Files created by the United States Army with known IDs Romania
+    photographs taken on 2019-12-17 DVIDS files uploaded by OptimusPrimeBot Milimedia files, Romania (review
+    needed) Volunteers with the American Red Cross place stockings filled with free hygiene items, candies
+    and snacks under a Christmas tree before handing them out to service members stationed on Mihail Kogalniceanu
+    Air Base, Romania, Dec. 17, 2019. The White House donated the care packages for the MKAB servic
+  width: 1800
+  score: 0.602
+  size:
+  - 409
+  - 388
+  match: 0.911
+- label: Board games
+  query: board game
+  provider: commons
+  id: '99767598'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Castles_of_Burgundy_%28Board_Game%29.jpg/960px-Castles_of_Burgundy_%28Board_Game%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Castles_of_Burgundy_%28Board_Game%29.jpg/960px-Castles_of_Burgundy_%28Board_Game%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Castles_of_Burgundy_(Board_Game).jpg
+  creator: Mshuang2
+  title: Castles of Burgundy (Board Game)
+  keywords: Castles of Burgundy (Board Game) CC-Zero Board games Self-published work Files with coordinates
+    missing SDC location of creation Games Inductees of the BoardGameGeek Hall of Fame Castles of Burgundy
+    board game, focused on personal player's mat with two blue dice in top right corner, showing tiles
+    placed in the foreground and the general mat in the background.
+  width: 1800
+  score: 0.933
+  size:
+  - 817
+  - 371
+  match: 0.99
+- label: Books
+  query: books
+  provider: commons
+  id: '62295544'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Leather_bound_books_%28Unsplash%29.jpg/960px-Leather_bound_books_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Leather_bound_books_%28Unsplash%29.jpg/960px-Leather_bound_books_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Leather_bound_books_(Unsplash).jpg
+  creator: Chris Lawton chrislawton
+  title: Leather bound books (Unsplash)
+  keywords: Leather bound books (Unsplash) CC-Zero Images uploaded by Fæ Images from Unsplash Images from
+    Unsplash (review needed) Stacks of books Stock photographs Chris Lawton 2017-04-10
+  width: 1800
+  score: 0.99
+  size:
+  - 581
+  - 573
+  match: 0.976
+- label: Slippers
+  query: slippers
+  provider: commons
+  id: '59663499'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Slippers_MET_32.473.11a-b_CP4.jpg/960px-Slippers_MET_32.473.11a-b_CP4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Slippers_MET_32.473.11a-b_CP4.jpg/960px-Slippers_MET_32.473.11a-b_CP4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Slippers_MET_32.473.11a-b_CP4.jpg
+  creator: ''
+  title: Slippers MET 32.473.11a-b CP4
+  keywords: Slippers MET 32.473.11a-b CP4 CC-Zero Files with no machine-readable author Artworks without
+    Wikidata item Artworks with known accession number Images from Metropolitan Museum of Art GWToolset
+    Batch Upload Red leather shoes Pairs of red shoes Leather shoes in museums Brooklyn Museum Costume
+    Collection at The Metropolitan Museum of Art Gift of the Brooklyn Museum 19th-century footwear in
+    the Metropolitan Museum of Art American; Slippers;
+  width: 1800
+  score: 0.996
+  size:
+  - 789
+  - 376
+  match: 0.988
+- label: Tea
+  query: cup of tea
+  provider: commons
+  id: '61716263'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kremlin_cup_of_tea_with_candy._%28Unsplash%29.jpg/960px-Kremlin_cup_of_tea_with_candy._%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kremlin_cup_of_tea_with_candy._%28Unsplash%29.jpg/960px-Kremlin_cup_of_tea_with_candy._%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Kremlin_cup_of_tea_with_candy._(Unsplash).jpg
+  creator: Sergei Maslennikov idefix
+  title: Kremlin cup of tea with candy. (Unsplash)
+  keywords: Kremlin cup of tea with candy. (Unsplash) CC-Zero Images uploaded by Fæ Images from Unsplash
+    Images from Unsplash (review needed) Tea and biscuits Sergei Maslennikov 2017
+  width: 1800
+  score: 0.989
+  size:
+  - 688
+  - 482
+  match: 0.993
+- label: Milk and cookies
+  query: milk and cookies
+  provider: commons
+  id: '143112167'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Milk_and_chocolate_chip_cookies_%286858180551%29.jpg/960px-Milk_and_chocolate_chip_cookies_%286858180551%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Milk_and_chocolate_chip_cookies_%286858180551%29.jpg/960px-Milk_and_chocolate_chip_cookies_%286858180551%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Milk_and_chocolate_chip_cookies_(6858180551).jpg
+  creator: Picdrome Public Domain Pictures
+  title: Milk and chocolate chip cookies (6858180551)
+  keywords: Milk and chocolate chip cookies (6858180551) CC-Zero Chocolate chip cookies Flickr images
+    reviewed by FlickreviewR 2 Public Domain photo found on &lt;a href=" http://www.picdrome.com/picture/Milk_and_chocolate_chip_cookies/category/Food_and_drinks_pictures
+    " rel="noreferrer nofollow"&gt;www.picdrome.com/picture/Milk_and_chocolate_chip_cookies/...&lt;/a&gt;
+  width: 1800
+  score: 0.989
+  size:
+  - 779
+  - 412
+  match: 0.988
+- label: Pajamas
+  query: pajamas
+  provider: commons
+  id: '116820381'
+  preview_url: https://upload.wikimedia.org/wikipedia/commons/5/58/Jessie_Franklin_Turner_lounging_pajamas_1934-5_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  full_url: https://upload.wikimedia.org/wikipedia/commons/5/58/Jessie_Franklin_Turner_lounging_pajamas_1934-5_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Jessie_Franklin_Turner_lounging_pajamas_1934-5_2.jpg
+  creator: Photographer commissioned by Rhode Island School of Design
+  title: Jessie Franklin Turner lounging pajamas 1934-5 2
+  keywords: Jessie Franklin Turner lounging pajamas 1934-5 2 CC-Zero Pyjamas Loungewear 1930s clothing
+    1930s women's undress Fashion in the Rhode Island School of Design - Museum of Art Clothing designed
+    by Jessie Franklin Turner Green satin Jessie Franklin Turner lounging pajamas
+  width: 900
+  score: 0.788
+  size:
+  - 854
+  - 900
+  match: 0.717
+- label: Record player
+  query: record player
+  provider: commons
+  id: '154823033'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Record_Player_33RPM.jpg/960px-Record_Player_33RPM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Record_Player_33RPM.jpg/960px-Record_Player_33RPM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Record_Player_33RPM.jpg
+  creator: The People's Internet
+  title: Record Player 33RPM
+  keywords: Record Player 33RPM CC-Zero Record players Self-published work A record player spinning at
+    33RPM while playing a record
+  width: 1800
+  score: 0.789
+  size:
+  - 758
+  - 277
+  match: 0.987
+- label: Carols at home
+  query: family singing
+  provider: commons
+  id: '146616475'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Amherst_College_Route_9_-_2019_Family_Weekend.jpg/960px-Amherst_College_Route_9_-_2019_Family_Weekend.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Amherst_College_Route_9_-_2019_Family_Weekend.jpg/960px-Amherst_College_Route_9_-_2019_Family_Weekend.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Amherst_College_Route_9_-_2019_Family_Weekend.jpg
+  creator: Hmath729
+  title: Amherst College Route 9 - 2019 Family Weekend
+  keywords: Amherst College Route 9 - 2019 Family Weekend CC-Zero Collegiate a cappella groups Self-published
+    work A cappella music groups Amherst, known as the Singing College, holds an annual concert featuring
+    all six of its a cappella groups at Family Weekend. This particular group, Route 9, was founded in
+    2000.
+  width: 1800
+  score: 0.731
+  size:
+  - 800
+  - 533
+  match: 0.263
+  modern: 0.386
+- label: Snow outside
+  query: snow falling window
+  provider: commons
+  id: '65229877'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Snow_falling_on_cedars_4.jpg/960px-Snow_falling_on_cedars_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Snow_falling_on_cedars_4.jpg/960px-Snow_falling_on_cedars_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Snow_falling_on_cedars_4.jpg
+  creator: W.carter
+  title: Snow falling on cedars 4
+  keywords: Snow falling on cedars 4 CC-Zero Self-published work Trees in snow in Sweden Snowing in Sweden
+    Images by W.carter Files with coordinates missing SDC location of creation Thuja occidentalis (cultivated)
+    in Sweden Gåseberg, Lysekil Municipality Snow in Lysekil Municipality Snow falling on white cedar
+    ( Thuja occidentalis ) in Gåseberg, Lysekil Municipality, Sweden. Scene photographed through the slush
+    on a window pane.
+  width: 1800
+  score: 0.913
+  size:
+  - 800
+  - 533
+  match: 0.292
+  modern: 0.461
+- label: Snowy path
+  query: snowy path
+  provider: commons
+  id: '61866872'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Ska%C5%86%C4%81kalna_dabas_parks%2C_Mazsalaca%2C_Latvia_%28Unsplash%29.jpg/960px-Ska%C5%86%C4%81kalna_dabas_parks%2C_Mazsalaca%2C_Latvia_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Ska%C5%86%C4%81kalna_dabas_parks%2C_Mazsalaca%2C_Latvia_%28Unsplash%29.jpg/960px-Ska%C5%86%C4%81kalna_dabas_parks%2C_Mazsalaca%2C_Latvia_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Ska%C5%86%C4%81kalna_dabas_parks,_Mazsalaca,_Latvia_(Unsplash).jpg
+  creator: Klavs Anson ak96
+  title: Skaņākalna dabas parks, Mazsalaca, Latvia (Unsplash)
+  keywords: Skaņākalna dabas parks, Mazsalaca, Latvia (Unsplash) CC-Zero Images uploaded by Fæ Images
+    from Unsplash Snowy roads in Latvia Images from Unsplash (review needed) Latvia photographs taken
+    on 2017-01-21 Forests in Latvia in winter Forest paths in Latvia Files with coordinates missing SDC
+    location of creation Nature of Mazsalaca Skaņākalna dabas parks, Mazsalaca, Latvia
+  width: 1800
+  score: 0.962
+  size:
+  - 533
+  - 800
+  match: 0.296
+- label: Wool hat
+  query: knitted beanie
+  provider: openverse
+  id: 69dabf3f-a41a-44ad-866a-2ea26d2c89d2
+  preview_url: https://api.openverse.org/v1/images/69dabf3f-a41a-44ad-866a-2ea26d2c89d2/thumb/
+  full_url: https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvZmw4NDg5NDkwNTAzLWltYWdlLWt5YmVoc3VhLmpwZw.jpg
+  license: cc0
+  source: https://www.rawpixel.com/image/6042659/photo-image-public-domain-free
+  creator: ''
+  title: Cream knit hat pom pom
+  keywords: Cream knit hat pom pom beanie beanie hat cap hat knit hat scarf sweater
+  width: 1024
+  score: 0.948
+  size:
+  - 853
+  - 870
+  match: 0.999
+- label: Mittens
+  query: wool mittens
+  provider: commons
+  id: '97441138'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Estonian_traditional_mittens.jpg/960px-Estonian_traditional_mittens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Estonian_traditional_mittens.jpg/960px-Estonian_traditional_mittens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Estonian_traditional_mittens.jpg
+  creator: Liilia Moroz
+  title: Estonian traditional mittens
+  keywords: Estonian traditional mittens Textiles of Estonia CC-Zero Traditional clothing of Estonia Self-published
+    work Wool mittens Estonian traditional wool mittens (example of a pattern)
+  width: 1800
+  score: 0.902
+  size:
+  - 917
+  - 851
+  match: 0.884
+- label: Thermos
+  query: thermos
+  provider: commons
+  id: '53228266'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Thermos_flask%2C_Model_3750%2C_designed_by_Raymond_Loewy%2C_American_Thermos_Bottle_Corporation%2C_1937%2C_chrome-plated_brass%2C_aluminum%2C_bakelite_-_Museum_f%C3%BCr_Angewandte_Kunst_K%C3%B6ln_-_Cologne%2C_Germany_-_DSC09512.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Thermos_flask%2C_Model_3750%2C_designed_by_Raymond_Loewy%2C_American_Thermos_Bottle_Corporation%2C_1937%2C_chrome-plated_brass%2C_aluminum%2C_bakelite_-_Museum_f%C3%BCr_Angewandte_Kunst_K%C3%B6ln_-_Cologne%2C_Germany_-_DSC09512.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Thermos_flask,_Model_3750,_designed_by_Raymond_Loewy,_American_Thermos_Bottle_Corporation,_1937,_chrome-plated_brass,_aluminum,_bakelite_-_Museum_f%C3%BCr_Angewandte_Kunst_K%C3%B6ln_-_Cologne,_Germany_-_DSC09512.jpg
+  creator: Daderot
+  title: Thermos flask, Model 3750, designed by Raymond Loewy, American Thermos Bottle Corporation, 1937,
+    chrome-plated brass, aluminum, bakelite - Museum für Angewandte Kunst Köln - Cologne, Germany - DSC09512
+  keywords: Thermos flask, Model 3750, designed by Raymond Loewy, American Thermos Bottle Corporation,
+    1937, chrome-plated brass, aluminum, bakelite - Museum für Angewandte Kunst Köln - Cologne, Germany
+    - DSC09512 Raymond Loewy CC-Zero Thermos (brand) Self-published work Files uploaded by Daderot Collections
+    of the Museum für Angewandte Kunst Köln Vacuum flasks (beverage containers) Exhibit in the Museum
+    für Angewandte Kunst Köln - Cologne, Germany. As a utilitarian object, this work is NOT subject to
+    US copyright laws. Instead, it is covered by a U.S. design patent, which covers the ornamental aspects
+    of utilitarian objects, and lasts fifteen years from the date of grant if fi
+  width: 1800
+  score: 0.766
+  size:
+  - 841
+  - 858
+  match: 0.917
+- label: Scarf
+  query: wool scarf
+  provider: commons
+  id: '11945501'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/LuciesMoebius.JPG/960px-LuciesMoebius.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/LuciesMoebius.JPG/960px-LuciesMoebius.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:LuciesMoebius.JPG
+  creator: Scoopygogo
+  title: LuciesMoebius
+  keywords: LuciesMoebius Taken with Kodak EasyShare DX7630 CC-Zero Knitwear Self-published work Neckscarves
+    Wool scarves Moebius strip in art Infinity scarves Lucinda Waters Moebius scarf.
+  width: 1800
+  score: 0.96
+  size:
+  - 518
+  - 461
+  match: 1.0
+- label: Winter boots
+  query: winter boots
+  provider: commons
+  id: '61845153'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Boots_in_snow_%28Unsplash%29.jpg/960px-Boots_in_snow_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Boots_in_snow_%28Unsplash%29.jpg/960px-Boots_in_snow_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Boots_in_snow_(Unsplash).jpg
+  creator: freestocks.org freestocks
+  title: Boots in snow (Unsplash)
+  keywords: Boots in snow (Unsplash) CC-Zero Images uploaded by Fæ Images from Unsplash Winter in Olsztyn
+    Files with coordinates missing SDC location of creation Olsztyn, Poland
+  width: 1800
+  score: 0.643
+  size:
+  - 579
+  - 571
+  match: 0.998
+- label: Sled
+  query: wooden sled
+  provider: commons
+  id: '173138829'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Red_and_Black_Wooden_Runner_Sled_-_DPLA_-_e065fb171f62e5f236449b9c1d530fb1_%28page_3%29.jpg/960px-Red_and_Black_Wooden_Runner_Sled_-_DPLA_-_e065fb171f62e5f236449b9c1d530fb1_%28page_3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Red_and_Black_Wooden_Runner_Sled_-_DPLA_-_e065fb171f62e5f236449b9c1d530fb1_%28page_3%29.jpg/960px-Red_and_Black_Wooden_Runner_Sled_-_DPLA_-_e065fb171f62e5f236449b9c1d530fb1_%28page_3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: Public domain
+  source: https://commons.wikimedia.org/wiki/File:Red_and_Black_Wooden_Runner_Sled_-_DPLA_-_e065fb171f62e5f236449b9c1d530fb1_(page_3).jpg
+  creator: ''
+  title: Red and Black Wooden Runner Sled - DPLA - e065fb171f62e5f236449b9c1d530fb1 (page 3)
+  keywords: Red and Black Wooden Runner Sled - DPLA - e065fb171f62e5f236449b9c1d530fb1 (page 3) PD US
+    Files with no machine-readable author Media contributed by the Digital Public Library of America Artworks
+    without Wikidata item Digital Public Library of America files missing required SDC statements Digital
+    Public Library of America files missing creator Media contributed by Heartland Hub Media contributed
+    by Missouri Historical Society Wood sled painted red and black with metal rod on bottom of the runners.
+    Children?s sleds date back to the 1840s, when individual craftsmen made them with great detail. The
+    earliest manufacturers came from the New England states, where the demand for the winter sport was
+    greatest.
+  width: 1800
+  score: 0.926
+  size:
+  - 876
+  - 249
+  match: 0.945
+- label: Roasted nuts
+  query: nuts
+  provider: commons
+  id: '61801741'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Nuts_and_Fruit_%28Unsplash%29.jpg/960px-Nuts_and_Fruit_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Nuts_and_Fruit_%28Unsplash%29.jpg/960px-Nuts_and_Fruit_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Nuts_and_Fruit_(Unsplash).jpg
+  creator: Roberta Sorge robertina
+  title: Nuts and Fruit (Unsplash)
+  keywords: Nuts and Fruit (Unsplash) Almonds CC-Zero Nuts Images uploaded by Fæ Images from Unsplash
+    Images from Unsplash (review needed) Roberta Sorge 2016-09-29
+  width: 1800
+  score: 0.845
+  size:
+  - 541
+  - 602
+  match: 0.902
+- label: Lantern
+  query: lantern
+  provider: commons
+  id: '61769876'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Child_with_a_lantern_%28Unsplash%29.jpg/960px-Child_with_a_lantern_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Child_with_a_lantern_%28Unsplash%29.jpg/960px-Child_with_a_lantern_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Child_with_a_lantern_(Unsplash).jpg
+  creator: Daiga Ellaby daiga_ellaby
+  title: Child with a lantern (Unsplash)
+  keywords: Child with a lantern (Unsplash) CC-Zero Sigulda Images uploaded by Fæ Girls of Latvia Images
+    from Unsplash Images from Unsplash (review needed) Files with coordinates missing SDC location of
+    creation Latvia photographs taken on 2016-10-26 Burning candles in Latvia Sigulda, Latvia
+  width: 1800
+  score: 0.805
+  size:
+  - 199
+  - 477
+  match: 0.756
+- label: Christmas market
+  query: christmas market
+  provider: commons
+  id: '61757114'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Vienna%2C_Austria_%28Unsplash_p6glN5iNFMI%29.jpg/960px-Vienna%2C_Austria_%28Unsplash_p6glN5iNFMI%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Vienna%2C_Austria_%28Unsplash_p6glN5iNFMI%29.jpg/960px-Vienna%2C_Austria_%28Unsplash_p6glN5iNFMI%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Vienna,_Austria_(Unsplash_p6glN5iNFMI).jpg
+  creator: Alisa Anton alisaanton
+  title: Vienna, Austria (Unsplash p6glN5iNFMI)
+  keywords: Vienna, Austria (Unsplash p6glN5iNFMI) CC-Zero Images uploaded by Fæ Images from Unsplash
+    Files with coordinates missing SDC location of creation Christmas market at Rathausplatz, Vienna Vienna,
+    Austria
+  width: 1800
+  score: 0.795
+  size:
+  - 800
+  - 533
+  match: 0.273
+- label: Ice skating
+  query: ice skating outdoor
+  provider: commons
+  id: '163919986'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Ice_rink_at_Place_D%E2%80%99Youville%2C_Quebec_City.jpg/960px-Ice_rink_at_Place_D%E2%80%99Youville%2C_Quebec_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Ice_rink_at_Place_D%E2%80%99Youville%2C_Quebec_City.jpg/960px-Ice_rink_at_Place_D%E2%80%99Youville%2C_Quebec_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Ice_rink_at_Place_D%E2%80%99Youville,_Quebec_City.jpg
+  creator: Wilfredor
+  title: Ice rink at Place D’Youville, Quebec City
+  keywords: Ice rink at Place D’Youville, Quebec City CC-Zero Self-published work December 2024 in Quebec
+    City Media created with Nikon Z7ii provided by the Quebec WikiClub Ice skating in Quebec City Place
+    D'Youville Ice rink, Quebec City Living city by Wilfredor Photographs of Quebec City by Wilfredor
+    Skaters on the outdoor rink of the Place D’Youville, with the wooden chalets of the German Christmas
+    market behind, in December 2024. Quebec City, Quebec, Canada.
+  width: 1800
+  score: 0.56
+  size:
+  - 800
+  - 533
+  match: 0.239
+  modern: 0.352
+- label: Building a snowman
+  query: snowman
+  provider: commons
+  id: '62181994'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Chinda_Sam_2017-01-05_%28Unsplash%29.jpg/960px-Chinda_Sam_2017-01-05_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Chinda_Sam_2017-01-05_%28Unsplash%29.jpg/960px-Chinda_Sam_2017-01-05_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Chinda_Sam_2017-01-05_(Unsplash).jpg
+  creator: Chinda Sam afortunatefate
+  title: Chinda Sam 2017-01-05 (Unsplash)
+  keywords: Chinda Sam 2017-01-05 (Unsplash) CC-Zero Images uploaded by Fæ Images from Unsplash Images
+    from Unsplash (review needed) Snowmen in art Chinda Sam 2017-01-05
+  width: 1800
+  score: 0.654
+  size:
+  - 800
+  - 532
+  match: 0.253
+- label: Sunset over snow
+  query: winter sunset snow
+  provider: commons
+  id: '142440264'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Winter_Sunset_Near_Crater_Lake.jpg/960px-Winter_Sunset_Near_Crater_Lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://upload.wikimedia.org/wikipedia/commons/5/54/Winter_Sunset_Near_Crater_Lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Winter_Sunset_Near_Crater_Lake.jpg
+  creator: Z3lvs
+  title: Winter Sunset Near Crater Lake
+  keywords: Winter Sunset Near Crater Lake Forests in Oregon CC-Zero Self-published work Sunsets of Oregon
+    Snow in Oregon Winter in Crater Lake National Park Nature of Klamath County, Oregon A sunset photo
+    that I took while hiking down from Crater Lake.
+  width: 1080
+  score: 0.941
+  size:
+  - 1080
+  - 1080
+  match: 0.291
+  modern: 0.34
+media:
+- https://raw.githubusercontent.com/sajmyajtak/organic/main/media/2026-12-01-feed-1-1.jpg?v=b056ae3e
+- https://raw.githubusercontent.com/sajmyajtak/organic/main/media/2026-12-01-feed-1-2.jpg?v=7da5ec61
+- https://raw.githubusercontent.com/sajmyajtak/organic/main/media/2026-12-01-feed-1-3.jpg?v=face1697
+- https://raw.githubusercontent.com/sajmyajtak/organic/main/media/2026-12-01-feed-1-4.jpg?v=be54fac5
+- https://raw.githubusercontent.com/sajmyajtak/organic/main/media/2026-12-01-feed-1-5.jpg?v=aa4a8e11
+- https://raw.githubusercontent.com/sajmyajtak/organic/main/media/2026-12-01-feed-1-6.jpg?v=20889d65
+media_from_slides: true
+music:
+  audio_id: '775990388248999'
+  title: Somewhere in My Memory
+  artist: The City of Prague Philharmonic Orchestra
+  trending: true
+  moods:
+  - winter
+  - cozy
+  alternatives:
+  - audio_id: '767943276737913'
+    title: Snow (Hey Oh)
+    artist: Red Hot Chili Peppers
+    trending: true
+  - audio_id: '1731272001910374'
+    title: Christmas Market
+    artist: Eoneun
+    trending: true
+  - audio_id: '2485832454814184'
+    title: Let It Snow! Let It Snow! Let It Snow! (Remastered)
+    artist: Dean Martin
+    trending: true

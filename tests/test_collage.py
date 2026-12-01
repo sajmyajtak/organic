@@ -314,3 +314,31 @@ def test_then_and_now_pair_is_four_photos_edge_to_edge(tmp_path):
         {"title": "C", "items": [{"label": "c", "queries": ["c"]}] * 3},
         {"title": "Follow", "body": "Save"}]}
     assert any("4 fotky" in p for p in content.validate(item))
+
+
+def test_unsafe_photos_never_reach_a_slide(tmp_path, monkeypatch):
+    from igbot import relevance
+    good = photos.Candidate("commons", "1", "u1", "u1", "cc0", "", "", "Family dinner (Unsplash)", "family dinner unsplash")
+    bad = photos.Candidate("commons", "2", "u2", "u2", "cc0", "", "", "Family with rifles (Unsplash)", "family unsplash")
+    monkeypatch.setattr(photos, "search", lambda q, limit=8, providers=None: [bad, good])
+    monkeypatch.setattr(photos, "rejected", lambda: set())
+    imgs = {"u1": Image.new("RGB", (800, 600), (200, 150, 90)), "u2": Image.new("RGB", (800, 600), (30, 30, 30))}
+    monkeypatch.setattr(photos, "download", lambda url, max_side=1400: imgs[url])
+    monkeypatch.setattr(relevance, "is_unsafe", lambda img, limit=0.7: "a photo of people holding guns"
+                        if img.getpixel((1, 1)) == (30, 30, 30) else None)
+    monkeypatch.setattr(relevance, "similarity", lambda img, what: 0.3)
+    monkeypatch.setattr(relevance, "modern_photo", lambda img: 0.9)
+    found = cutout.find_photo("family dinner", cache=tmp_path)
+    assert found["id"] == "1"
+
+
+def test_a_missing_pair_photo_never_shifts_the_others(tmp_path):
+    then_ = ("Then", _photo(tmp_path / "t.jpg", color=(200, 60, 40)), {"photo": True})
+    now1 = ("Now 1", _photo(tmp_path / "n1.jpg", color=(40, 90, 200)), {"photo": True})
+    now2 = ("Now 2", _photo(tmp_path / "n2.jpg", color=(40, 160, 70)), {"photo": True})
+    out = collage.render_slide("Keeping warm then", [then_, None, now1, now2], tmp_path / "p.jpg",
+                               body="Keeping warm now", layout="pair", vintage=False)
+    img = Image.open(out).convert("RGB")
+    W, H = collage.SIZE
+    assert img.getpixel((W - 10, 10))[0] > 150          # the lone "then" photo spans the whole top row
+    assert img.getpixel((10, H - 10))[2] > 150 and img.getpixel((W - 10, H - 10))[1] > 120   # "now" stays below

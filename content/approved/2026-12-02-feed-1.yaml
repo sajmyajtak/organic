@@ -1,0 +1,1448 @@
+id: 2026-12-02-feed-1
+lang: en
+sponsored: false
+inspired_by: '@organic__101_ country carousel (structure and technique)'
+ai_generated: true
+format: moodboard
+kind: carousel
+pillar: The art of ___ living (moodboards)
+caption: 'Four countries, four kinds of cozy 🎄
+
+  Whose Christmas would you steal?'
+hashtags:
+- christmasaroundtheworld
+- slowliving
+alt_text: 'Christmas around the world: Germany, Italy, Finland and Mexico, each with its food, traditions
+  and places.'
+music_moods:
+- winter
+- cozy
+- nostalgic
+slides:
+- title: Christmas around the world
+  items:
+  - label: Christmas market
+    queries:
+    - christmas market germany
+    - christmas market
+    photo: true
+  - label: Snowy cabin
+    queries:
+    - snowy cabin
+    - cabin in snow
+    photo: true
+  - label: Lapland
+    queries:
+    - lapland
+    - finland snow
+    photo: true
+  - label: Italian town
+    queries: &id001
+    - tuscany village
+    - italian hill town
+    photo: true
+  - label: Poinsettias
+    queries:
+    - poinsettia
+    - poinsettias
+    photo: true
+  - label: Snowy forest
+    queries:
+    - snowy forest
+    - winter forest
+    photo: true
+  - label: Festive street
+    queries:
+    - christmas street lights
+    - christmas street
+    photo: true
+  - label: Candlelit window
+    queries:
+    - candles window
+    - candlelight window
+    photo: true
+  - label: Pine cones
+    queries:
+    - pine cones
+    - pine cone
+  - label: Red ornament
+    queries:
+    - red christmas ornament
+    - christmas bauble
+  - label: Star anise
+    queries:
+    - star anise
+    - anise
+  - label: Clementines
+    queries:
+    - clementines
+    - tangerines
+- title: The German Christmas
+  items:
+  - label: Christmas market
+    queries:
+    - christmas market germany
+    - christmas market
+    hero: true
+    photo: true
+  - label: Stollen
+    queries:
+    - christmas stollen sliced
+    - stollen bread
+  - label: Gingerbread hearts
+    queries:
+    - gingerbread heart
+    - lebkuchen
+  - label: Mulled wine
+    queries:
+    - mulled wine
+    - gluhwein
+  - label: Pretzels
+    queries:
+    - pretzel
+    - pretzels
+  - label: Advent calendar
+    queries:
+    - advent calendar
+    - advent
+  - label: Nutcracker
+    queries:
+    - wooden nutcracker
+    - nutcracker christmas
+  - label: Advent wreath
+    queries:
+    - advent wreath
+    - advent candles
+  - label: Roasted almonds
+    queries:
+    - roasted almonds
+    - almonds
+  - label: Wooden toys
+    queries:
+    - wooden toys
+    - wooden toy
+  - label: Market stalls
+    queries:
+    - christmas market stalls
+    - market stall lights
+    photo: true
+  - label: Snowy old town
+    queries:
+    - snowy old town
+    - old town winter
+    photo: true
+  - label: Choirs
+    queries:
+    - choir singing
+    - people singing
+    photo: true
+- title: The Italian Christmas
+  items:
+  - label: Italian town
+    queries: *id001
+    hero: true
+    photo: true
+  - label: Panettone
+    queries:
+    - panettone
+    - sweet bread
+  - label: Espresso
+    queries:
+    - espresso cup
+    - espresso
+  - label: Fresh pasta
+    queries:
+    - fresh pasta
+    - tagliatelle
+  - label: Seafood
+    queries:
+    - seafood platter
+    - fish dinner
+  - label: Torrone
+    queries:
+    - nougat
+    - torrone
+  - label: Lemons
+    queries:
+    - lemons
+    - fresh lemons
+  - label: Olive oil
+    queries:
+    - olive oil bottle
+    - olive oil
+  - label: Parmesan
+    queries:
+    - parmesan cheese
+    - parmigiano
+  - label: Red wine
+    queries:
+    - red wine glass
+    - glass of red wine
+  - label: Long dinners
+    queries:
+    - italian family dinner
+    - family dinner
+    photo: true
+  - label: Lit piazzas
+    queries:
+    - piazza night
+    - christmas lights square
+    photo: true
+  - label: Midnight walks
+    queries:
+    - city at night christmas
+    - street lights night
+    photo: true
+- title: The Finnish Christmas
+  items:
+  - label: Lapland
+    queries:
+    - lapland
+    - snowy forest finland
+    hero: true
+    photo: true
+  - label: Rice porridge
+    queries:
+    - rice porridge
+    - porridge
+  - label: Gingerbread
+    queries:
+    - gingerbread cookies
+    - gingerbread
+  - label: Candles
+    queries:
+    - candles
+    - lit candles
+  - label: Wool socks
+    queries:
+    - wool socks
+    - knitted socks
+  - label: Reindeer
+    queries:
+    - reindeer
+    - reindeer snow
+  - label: Lingonberries
+    queries:
+    - lingonberries
+    - red berries
+  - label: Rye bread
+    queries:
+    - rye bread
+    - dark bread
+  - label: Prune tarts
+    queries:
+    - star shaped pastry
+    - christmas pastry
+  - label: Hot coffee
+    queries:
+    - coffee cup
+    - cup of coffee
+  - label: Christmas sauna
+    queries:
+    - sauna
+    - wooden sauna
+    photo: true
+  - label: Northern lights
+    queries:
+    - northern lights
+    - aurora borealis
+    photo: true
+  - label: Snowy cabins
+    queries:
+    - snowy cabin
+    - cabin in snow
+    photo: true
+- title: The Mexican Christmas
+  items:
+  - label: Poinsettias
+    queries:
+    - poinsettia
+    - poinsettias
+    hero: true
+    photo: true
+  - label: Tamales
+    queries:
+    - tamales
+    - tamale
+  - label: Hot chocolate
+    queries:
+    - mexican hot chocolate
+    - hot chocolate cup
+  - label: Piñata
+    queries:
+    - pinata
+    - piñata
+  - label: Churros
+    queries:
+    - churros
+    - churro
+  - label: Guavas
+    queries:
+    - guava
+    - guavas
+  - label: Cinnamon
+    queries:
+    - cinnamon sticks
+    - cinnamon
+  - label: Paper lanterns
+    queries:
+    - paper lanterns
+    - lanterns
+  - label: Sugar cane
+    queries:
+    - sugar cane
+    - sugarcane
+  - label: Clay mugs
+    queries:
+    - terracotta cup
+    - clay mug
+  - label: Street processions
+    queries:
+    - candle procession
+    - candlelight procession
+    photo: true
+  - label: Family feasts
+    queries:
+    - mexican family dinner
+    - family dinner
+    photo: true
+  - label: Colorful lights
+    queries:
+    - colorful christmas lights
+    - string lights
+    photo: true
+- title: Follow for more slow living
+  body: Whose Christmas would you steal?
+photo_credits:
+- label: Christmas market
+  query: christmas market germany
+  provider: commons
+  id: '61852255'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Lost_in_the_Christmas_Market_%28Unsplash%29.jpg/960px-Lost_in_the_Christmas_Market_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Lost_in_the_Christmas_Market_%28Unsplash%29.jpg/960px-Lost_in_the_Christmas_Market_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Lost_in_the_Christmas_Market_(Unsplash).jpg
+  creator: Roman Kraft romankraft
+  title: Lost in the Christmas Market (Unsplash)
+  keywords: Lost in the Christmas Market (Unsplash) Christmas markets in Berlin CC-Zero Images uploaded
+    by Fæ Images from Unsplash Images from Unsplash (review needed) Berlin, Germany
+  width: 1800
+  score: 0.687
+  size:
+  - 800
+  - 534
+  match: 0.259
+- label: Snowy cabin
+  query: snowy cabin
+  provider: commons
+  id: '61725902'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/A_wood_cabin_in_the_snow_%28Unsplash%29.jpg/960px-A_wood_cabin_in_the_snow_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/A_wood_cabin_in_the_snow_%28Unsplash%29.jpg/960px-A_wood_cabin_in_the_snow_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:A_wood_cabin_in_the_snow_(Unsplash).jpg
+  creator: Patrick Tomasso impatrickt
+  title: A wood cabin in the snow (Unsplash)
+  keywords: A wood cabin in the snow (Unsplash) CC-Zero Buildings in Ontario Muskoka Lakes, Ontario Images
+    uploaded by Fæ Images from Unsplash Files with coordinates missing SDC location of creation November
+    2015 in Ontario Cabins in Canada Snow-covered roofs in Ontario Muskoka, Canada
+  width: 1800
+  score: 0.984
+  size:
+  - 800
+  - 600
+  match: 0.301
+- label: Lapland
+  query: lapland
+  provider: commons
+  id: '58833995'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Lapland%2C_Finland_%28Unsplash%29.jpg/960px-Lapland%2C_Finland_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Lapland%2C_Finland_%28Unsplash%29.jpg/960px-Lapland%2C_Finland_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Lapland,_Finland_(Unsplash).jpg
+  creator: Vincent Guth vingtcent
+  title: Lapland, Finland (Unsplash)
+  keywords: Lapland, Finland (Unsplash) CC-Zero Images uploaded by Fæ Nature of Sodankylä Images from
+    Unsplash Images from Unsplash (review needed) Files with coordinates missing SDC location of creation
+    Lapland, Finland
+  width: 1800
+  score: 0.89
+  size:
+  - 800
+  - 534
+  match: 0.289
+- label: Italian town
+  query: tuscany village
+  provider: openverse
+  id: afd0901d-10dd-4eaf-b66a-48b4f67e00ac
+  preview_url: https://api.openverse.org/v1/images/afd0901d-10dd-4eaf-b66a-48b4f67e00ac/thumb/
+  full_url: https://cdn.stocksnap.io/img-thumbs/960w/TVWU42848H.jpg
+  license: cc0
+  source: https://stocksnap.io/photo/italian-street-TVWU42848H
+  creator: World Travel Adventures
+  title: Italian Street
+  keywords: Italian Street alley architecture building clouds cobblestone day exterior italian narrow
+    old scene sky street town tuscany village walking walkway weathered
+  width: 1024
+  score: 0.895
+  size:
+  - 960
+  - 1440
+  match: 0.284
+  modern: 0.366
+- label: Poinsettias
+  query: poinsettia
+  provider: openverse
+  id: 7e492d07-a46d-4c69-9287-f9e0074780d5
+  preview_url: https://api.openverse.org/v1/images/7e492d07-a46d-4c69-9287-f9e0074780d5/thumb/
+  full_url: https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvZmwxNTc1MjE2NTkyOC1pbWFnZS1reWNqd3V4dy5qcGc.jpg
+  license: cc0
+  source: https://www.rawpixel.com/image/6083196/poinsettia
+  creator: ''
+  title: Poinsettia & Me
+  keywords: Poinsettia & Me dahlia euphorbia pulcherrima fleur flores poinsettia poinsettia flower ponsètia
+  width: 1024
+  score: 0.966
+  size:
+  - 1024
+  - 683
+  match: 0.295
+  modern: 0.469
+- label: Snowy forest
+  query: snowy forest
+  provider: commons
+  id: '61891056'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Path_into_the_snowy_forest_%28Unsplash%29.jpg/960px-Path_into_the_snowy_forest_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Path_into_the_snowy_forest_%28Unsplash%29.jpg/960px-Path_into_the_snowy_forest_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Path_into_the_snowy_forest_(Unsplash).jpg
+  creator: Artem Kulikov kul_art
+  title: Path into the snowy forest (Unsplash)
+  keywords: Path into the snowy forest (Unsplash) Taken with Lenovo Vibe X CC-Zero Images uploaded by
+    Fæ Trees in snow Images from Unsplash Images from Unsplash (review needed) Artem Kulikov 2017
+  width: 1800
+  score: 0.952
+  size:
+  - 800
+  - 450
+  match: 0.298
+  modern: 0.212
+- label: Festive street
+  query: christmas street lights
+  provider: commons
+  id: '61766718'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Festive_Christmas_lights_create_bokeh_%28Unsplash%29.jpg/960px-Festive_Christmas_lights_create_bokeh_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Festive_Christmas_lights_create_bokeh_%28Unsplash%29.jpg/960px-Festive_Christmas_lights_create_bokeh_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Festive_Christmas_lights_create_bokeh_(Unsplash).jpg
+  creator: Charlotte Coneybeer she_sees
+  title: Festive Christmas lights create bokeh (Unsplash)
+  keywords: Festive Christmas lights create bokeh (Unsplash) CC-Zero Images uploaded by Fæ Nicon House
+    Images from Unsplash Images from Unsplash (review needed) Files with coordinates missing SDC location
+    of creation (51° N, 1° W) Enfield, United Kingdom
+  width: 1800
+  score: 0.96
+  size:
+  - 533
+  - 800
+  match: 0.301
+- label: Candlelit window
+  query: candles window
+  provider: commons
+  id: '74891412'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Electric_candles_with_star_effect.jpg/960px-Electric_candles_with_star_effect.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Electric_candles_with_star_effect.jpg/960px-Electric_candles_with_star_effect.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Electric_candles_with_star_effect.jpg
+  creator: W.carter
+  title: Electric candles with star effect
+  keywords: Electric candles with star effect Taken with Panasonic Lumix DMC-FZ1000 CC-Zero Advent candles
+    Self-published work Images by W.carter Files with coordinates missing SDC location of creation Photographs
+    with star filters Gåseberg, Lysekil Municipality Window lamps Electric candles photographed with an
+    in-camera star filter. The candles are part of an advent candle candelabra with electric lights in
+    a window in Gåseberg, Lysekil Municipality, Sweden.
+  width: 1800
+  score: 1.043
+  size:
+  - 800
+  - 450
+  match: 0.313
+  modern: 0.365
+- label: Pine cones
+  query: pine cones
+  provider: commons
+  id: '61898419'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Pine_cone_in_winter_%28Unsplash%29.jpg/960px-Pine_cone_in_winter_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Pine_cone_in_winter_%28Unsplash%29.jpg/960px-Pine_cone_in_winter_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Pine_cone_in_winter_(Unsplash).jpg
+  creator: Jeremiah Brashaw bradshawjg
+  title: Pine cone in winter (Unsplash)
+  keywords: Pine cone in winter (Unsplash) CC-Zero Images uploaded by Fæ Images from Unsplash Images from
+    Unsplash (review needed) Files with coordinates missing SDC location of creation Nature of Boone,
+    North Carolina Boone, United States
+  width: 1800
+  score: 0.768
+  size:
+  - 190
+  - 239
+  match: 0.921
+- label: Red ornament
+  query: red christmas ornament
+  provider: commons
+  id: '17766140'
+  preview_url: https://upload.wikimedia.org/wikipedia/commons/e/e3/Christmas-bauble-on-gold-11289575412UeK.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  full_url: https://upload.wikimedia.org/wikipedia/commons/e/e3/Christmas-bauble-on-gold-11289575412UeK.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Christmas-bauble-on-gold-11289575412UeK.jpg
+  creator: Petr Kratochvil
+  title: Christmas-bauble-on-gold-11289575412UeK
+  keywords: Christmas-bauble-on-gold-11289575412UeK CC-Zero Christmas baubles Spiral ornaments Files from
+    external sources with reviewed licenses Red and gold Bokeh with blur disks Bokeh photographs of objects
+    Red Christmas bauble on blurred golden background
+  width: 853
+  score: 0.931
+  size:
+  - 584
+  - 1165
+  match: 1.0
+- label: Clementines
+  query: tangerines
+  provider: commons
+  id: '62051969'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Jonathan_Pielmayer_2016-12-17_%28Unsplash%29.jpg/960px-Jonathan_Pielmayer_2016-12-17_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Jonathan_Pielmayer_2016-12-17_%28Unsplash%29.jpg/960px-Jonathan_Pielmayer_2016-12-17_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Jonathan_Pielmayer_2016-12-17_(Unsplash).jpg
+  creator: Jonathan Pielmayer jonathanpielmayer
+  title: Jonathan Pielmayer 2016-12-17 (Unsplash)
+  keywords: Jonathan Pielmayer 2016-12-17 (Unsplash) Tangerines CC-Zero Images uploaded by Fæ Images from
+    Unsplash Images from Unsplash (review needed) Jonathan Pielmayer 2016-12-17
+  width: 1800
+  score: 0.878
+  size:
+  - 749
+  - 577
+  match: 0.667
+- label: Christmas market
+  query: christmas market germany
+  provider: commons
+  id: '53623802'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Christmas_market%2C_2015_-_Heidelberg%2C_Germany_-_DSC01521.jpg/960px-Christmas_market%2C_2015_-_Heidelberg%2C_Germany_-_DSC01521.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Christmas_market%2C_2015_-_Heidelberg%2C_Germany_-_DSC01521.jpg/960px-Christmas_market%2C_2015_-_Heidelberg%2C_Germany_-_DSC01521.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Christmas_market,_2015_-_Heidelberg,_Germany_-_DSC01521.jpg
+  creator: Daderot
+  title: Christmas market, 2015 - Heidelberg, Germany - DSC01521
+  keywords: Christmas market, 2015 - Heidelberg, Germany - DSC01521 CC-Zero Self-published work FoP-Germany
+    Files uploaded by Daderot Heidelberger Weihnachtsmarkt in 2015 Christmas market booths in Heidelberg
+    Christmas market, 2015 - Heidelberg, Germany.
+  width: 1800
+  score: 1.109
+  size:
+  - 800
+  - 533
+  match: 0.326
+  modern: 0.484
+- label: Stollen
+  query: christmas stollen sliced
+  provider: openverse
+  id: d309c1f7-016d-420a-8acc-7a0f1dcb7209
+  preview_url: https://api.openverse.org/v1/images/d309c1f7-016d-420a-8acc-7a0f1dcb7209/thumb/
+  full_url: https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvaXMxMDUwNi1pbWFnZS1rd3Z3djYxbS5qcGc.jpg
+  license: cc0
+  source: https://www.rawpixel.com/image/5917500/image-xmas-public-domain-fruit
+  creator: ''
+  title: Free slice Christmas blueberry stollen
+  keywords: Free slice Christmas blueberry stollen bread christmas christmas bread christmas cookie christmas
+    raisin bread sweet bread sweets
+  width: 1024
+  score: 0.86
+  size:
+  - 635
+  - 374
+  match: 0.684
+- label: Gingerbread hearts
+  query: gingerbread heart
+  provider: commons
+  id: '31975314'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Wiesn-Herz.JPG/960px-Wiesn-Herz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Wiesn-Herz.JPG/960px-Wiesn-Herz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Wiesn-Herz.JPG
+  creator: Lesekreis
+  title: Wiesn-Herz
+  keywords: Wiesn-Herz Gingerbread of Germany Taken with Canon EOS 550D CC-Zero Self-published work Gingerbread
+    hearts Oktoberfest 2013 Photo challenge/2014 - April - Food and drinks worldwide Gingerbread Hearts
+    from Oktoberfest in Munich
+  width: 1800
+  score: 0.804
+  size:
+  - 924
+  - 683
+  match: 0.993
+- label: Mulled wine
+  query: mulled wine
+  provider: commons
+  id: '179189921'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/%D0%93%D1%80%D0%B5%D0%B5%D0%BD%D0%BE_%D0%B2%D0%B8%D0%BD%D0%BE.jpg/960px-%D0%93%D1%80%D0%B5%D0%B5%D0%BD%D0%BE_%D0%B2%D0%B8%D0%BD%D0%BE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/%D0%93%D1%80%D0%B5%D0%B5%D0%BD%D0%BE_%D0%B2%D0%B8%D0%BD%D0%BE.jpg/960px-%D0%93%D1%80%D0%B5%D0%B5%D0%BD%D0%BE_%D0%B2%D0%B8%D0%BD%D0%BE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:%D0%93%D1%80%D0%B5%D0%B5%D0%BD%D0%BE_%D0%B2%D0%B8%D0%BD%D0%BE.jpg
+  creator: Gordana Adzieva
+  title: Греено вино
+  keywords: Греено вино CC-Zero Wine Self-published work Files with coordinates missing SDC location of
+    creation Images from Wiki Loves Food 2025 in Macedonia Mulled wine
+  width: 1800
+  score: 0.944
+  size:
+  - 772
+  - 528
+  match: 0.999
+- label: Pretzels
+  query: pretzels
+  provider: commons
+  id: '183348607'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Mini_salted_pretzels_in_a_white_paper_tray.jpg/960px-Mini_salted_pretzels_in_a_white_paper_tray.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Mini_salted_pretzels_in_a_white_paper_tray.jpg/960px-Mini_salted_pretzels_in_a_white_paper_tray.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Mini_salted_pretzels_in_a_white_paper_tray.jpg
+  creator: Lilangela
+  title: Mini salted pretzels in a white paper tray
+  keywords: Mini salted pretzels in a white paper tray Pretzels CC-Zero Self-published work Files with
+    coordinates missing SDC location of creation Mini salted pretzels in a white paper food tray.
+  width: 1800
+  score: 0.848
+  size:
+  - 425
+  - 320
+  match: 0.752
+- label: Advent calendar
+  query: advent
+  provider: commons
+  id: '142246938'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/3_S%C3%B6nd_i_Advent_002.jpg/960px-3_S%C3%B6nd_i_Advent_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/3_S%C3%B6nd_i_Advent_002.jpg/960px-3_S%C3%B6nd_i_Advent_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:3_S%C3%B6nd_i_Advent_002.jpg
+  creator: Bernt Fransson
+  title: 3 Sönd i Advent 002
+  keywords: 3 Sönd i Advent 002 Taken with Canon EOS 750D CC-Zero Advent Advent candles Self-published
+    work Advent in Sweden Photographs by Bernt Fransson 3 Söndagen i Advent
+  width: 1800
+  score: 0.881
+  size:
+  - 513
+  - 551
+  match: 0.775
+- label: Nutcracker
+  query: nutcracker christmas
+  provider: commons
+  id: '141343245'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/02023_Christmas_Nutcracker.jpg/960px-02023_Christmas_Nutcracker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/02023_Christmas_Nutcracker.jpg/960px-02023_Christmas_Nutcracker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:02023_Christmas_Nutcracker.jpg
+  creator: Silar
+  title: 02023 Christmas Nutcracker
+  keywords: 02023 Christmas Nutcracker CC-Zero Nutcracker dolls Self-published work Christmas 2023 in
+    Poland Christmas nutcracker doll
+  width: 1800
+  score: 0.81
+  size:
+  - 385
+  - 939
+  match: 0.822
+- label: Advent wreath
+  query: advent wreath
+  provider: commons
+  id: '64791155'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Advent-wreath-80114.jpg/960px-Advent-wreath-80114.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Advent-wreath-80114.jpg/960px-Advent-wreath-80114.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Advent-wreath-80114.jpg
+  creator: Hans
+  title: Advent-wreath-80114
+  keywords: Advent-wreath-80114 Taken with Canon PowerShot SX50 HS CC-Zero Gaudete Sunday Advent wreaths
+    ISO speed rating 800 F-number f/5.6 Exposure time 1/40 sec Photographs taken on 2012-12-24 Images
+    from Pixabay Burning candles on black background Lens focal length 35.8 mm Three lit candles on an
+    Advent wreath
+  width: 1800
+  score: 0.757
+  size:
+  - 828
+  - 413
+  match: 0.991
+- label: Roasted almonds
+  query: roasted almonds
+  provider: commons
+  id: '98092249'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Ger%C3%B6stete_Mandeln.jpg/960px-Ger%C3%B6stete_Mandeln.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Ger%C3%B6stete_Mandeln.jpg/960px-Ger%C3%B6stete_Mandeln.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Ger%C3%B6stete_Mandeln.jpg
+  creator: Tetzemann
+  title: Geröstete Mandeln
+  keywords: Geröstete Mandeln Almonds CC-Zero Self-published work Roasted food Frying pans with food Herstellung
+    von gerösteten Mandeln in gußeisener Pfanne
+  width: 1800
+  score: 0.589
+  size:
+  - 949
+  - 531
+  match: 0.612
+- label: Wooden toys
+  query: wooden toys
+  provider: commons
+  id: '154091441'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Wooden_Toys_For_Children.jpg/960px-Wooden_Toys_For_Children.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://upload.wikimedia.org/wikipedia/commons/3/33/Wooden_Toys_For_Children.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Wooden_Toys_For_Children.jpg
+  creator: LakshanaRamasamy
+  title: Wooden Toys For Children
+  keywords: Wooden Toys For Children CC-Zero Self-published work All media needing categories as of 2024
+    Media needing categories as of 20 October 2024 These are the wooden toys used by children of different
+    age groups. Since there are made of wood these are highly safe and secure and free from plastics.
+  width: 1600
+  score: 0.873
+  size:
+  - 587
+  - 272
+  match: 0.863
+- label: Market stalls
+  query: christmas market stalls
+  provider: commons
+  id: '53296651'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Stalls_-_Cologne_Christmas_markets_-_DSC09721.jpg/960px-Stalls_-_Cologne_Christmas_markets_-_DSC09721.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Stalls_-_Cologne_Christmas_markets_-_DSC09721.jpg/960px-Stalls_-_Cologne_Christmas_markets_-_DSC09721.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Stalls_-_Cologne_Christmas_markets_-_DSC09721.jpg
+  creator: Daderot
+  title: Stalls - Cologne Christmas markets - DSC09721
+  keywords: Stalls - Cologne Christmas markets - DSC09721 CC-Zero Self-published work Files uploaded by
+    Daderot Cologne Christmas markets Christmas market - Cologne, Germany.
+  width: 1800
+  score: 0.963
+  size:
+  - 800
+  - 533
+  match: 0.298
+  modern: 0.444
+- label: Snowy old town
+  query: snowy old town
+  provider: commons
+  id: '61896017'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Snowy_Dolomite_town_%28Unsplash_UDbwmPZvKd8%29.jpg/960px-Snowy_Dolomite_town_%28Unsplash_UDbwmPZvKd8%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Snowy_Dolomite_town_%28Unsplash_UDbwmPZvKd8%29.jpg/960px-Snowy_Dolomite_town_%28Unsplash_UDbwmPZvKd8%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Snowy_Dolomite_town_(Unsplash_UDbwmPZvKd8).jpg
+  creator: Mira Bozhko miroslava
+  title: Snowy Dolomite town (Unsplash UDbwmPZvKd8)
+  keywords: Snowy Dolomite town (Unsplash UDbwmPZvKd8) Mountains of Italy Dolomites CC-Zero Images uploaded
+    by Fæ Images from Unsplash Images from Unsplash (review needed) Files with coordinates missing SDC
+    location of creation Dolomite Mountains, Italy
+  width: 1800
+  score: 0.776
+  size:
+  - 800
+  - 533
+  match: 0.271
+- label: Choirs
+  query: choir singing
+  provider: commons
+  id: '88096736'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/The_Singing_Angels_%26_the_Gardiner_Choir_%2829143776372%29.jpg/960px-The_Singing_Angels_%26_the_Gardiner_Choir_%2829143776372%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/The_Singing_Angels_%26_the_Gardiner_Choir_%2829143776372%29.jpg/960px-The_Singing_Angels_%26_the_Gardiner_Choir_%2829143776372%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: Public domain
+  source: https://commons.wikimedia.org/wiki/File:The_Singing_Angels_%26_the_Gardiner_Choir_(29143776372).jpg
+  creator: Yellowstone National Park
+  title: The Singing Angels & the Gardiner Choir (29143776372)
+  keywords: 'The Singing Angels & the Gardiner Choir (29143776372) Yellowstone National Park Choirs from
+    the United States PD US NPS Files from Yellowstone NPS Flickr stream Flickr images reviewed by FlickreviewR
+    2 The singing angels and the Gardiner Choir; Neal Herbert; August 25, 2016; Catalog #20741d; Original
+    #ndh-yell-1152'
+  width: 1800
+  score: 0.901
+  size:
+  - 800
+  - 533
+  match: 0.291
+  modern: 0.647
+- label: Italian town
+  query: tuscany village
+  provider: openverse
+  id: 43578276-3b97-4668-829c-ff12dd38e5ae
+  preview_url: https://api.openverse.org/v1/images/43578276-3b97-4668-829c-ff12dd38e5ae/thumb/
+  full_url: https://cdn.stocksnap.io/img-thumbs/960w/1U9AFCUWL2.jpg
+  license: cc0
+  source: https://stocksnap.io/photo/italian-street-1U9AFCUWL2
+  creator: World Travel Adventures
+  title: Italian Street
+  keywords: Italian Street alley architecture building cobblestone dark illuminated italian narrow night
+    old person scene street town tuscany village walking walkway woman
+  width: 1024
+  score: 0.872
+  size:
+  - 960
+  - 1280
+  match: 0.286
+  modern: 0.409
+- label: Panettone
+  query: panettone
+  provider: commons
+  id: '142017129'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Panettone_Glassato_con_Mandorle.jpg/960px-Panettone_Glassato_con_Mandorle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://upload.wikimedia.org/wikipedia/commons/e/ee/Panettone_Glassato_con_Mandorle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Panettone_Glassato_con_Mandorle.jpg
+  creator: DinaBenedettoFerrandina
+  title: Panettone Glassato con Mandorle
+  keywords: Panettone Glassato con Mandorle CC-Zero Panettone Self-published work Panettone Glassato con
+    Mandorle
+  width: 1068
+  score: 0.877
+  size:
+  - 881
+  - 649
+  match: 0.703
+- label: Espresso
+  query: espresso cup
+  provider: commons
+  id: '99398571'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Close-up_of_espresso_machine_with_two_brown_coffee_cups.jpg/960px-Close-up_of_espresso_machine_with_two_brown_coffee_cups.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Close-up_of_espresso_machine_with_two_brown_coffee_cups.jpg/960px-Close-up_of_espresso_machine_with_two_brown_coffee_cups.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Close-up_of_espresso_machine_with_two_brown_coffee_cups.jpg
+  creator: Chevanon Photography
+  title: Close-up of espresso machine with two brown coffee cups
+  keywords: Close-up of espresso machine with two brown coffee cups CC-Zero Files from external sources
+    with reviewed licenses Files from Pexels Brown coffee cups Close-up of Coffee Cups under an espresso
+    machine
+  width: 1800
+  score: 0.928
+  size:
+  - 404
+  - 561
+  match: 0.993
+- label: Seafood
+  query: seafood platter
+  provider: commons
+  id: '184915069'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Puerto_Esp%C3%ADndola%2C_La_Palma%2C_seafood_platter.jpg/960px-Puerto_Esp%C3%ADndola%2C_La_Palma%2C_seafood_platter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Puerto_Esp%C3%ADndola%2C_La_Palma%2C_seafood_platter.jpg/960px-Puerto_Esp%C3%ADndola%2C_La_Palma%2C_seafood_platter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Puerto_Esp%C3%ADndola,_La_Palma,_seafood_platter.jpg
+  creator: Gerda Arendt
+  title: Puerto Espíndola, La Palma, seafood platter
+  keywords: Puerto Espíndola, La Palma, seafood platter CC-Zero Papas arrugadas Mojo sauce Puerto Espíndola
+    Self-published work Seafood platters Puerto Espíndola, La Palma, seafood platter
+  width: 1800
+  score: 0.904
+  size:
+  - 955
+  - 678
+  match: 0.999
+- label: Torrone
+  query: nougat
+  provider: commons
+  id: '161916729'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Nougat_caramel_A.jpg/960px-Nougat_caramel_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Nougat_caramel_A.jpg/960px-Nougat_caramel_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Nougat_caramel_A.jpg
+  creator: Renhour48
+  title: Nougat caramel A
+  keywords: Nougat caramel A CC-Zero Self-published work Nougat from France Nougat
+  width: 1800
+  score: 0.221
+  size:
+  - 837
+  - 598
+  match: 0.599
+- label: Olive oil
+  query: olive oil bottle
+  provider: commons
+  id: '69576638'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Bottle_of_olive_oil.jpg/960px-Bottle_of_olive_oil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Bottle_of_olive_oil.jpg/960px-Bottle_of_olive_oil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Bottle_of_olive_oil.jpg
+  creator: margenauer from Pixabay
+  title: Bottle of olive oil
+  keywords: Bottle of olive oil CC-Zero Olive oil bottles Images from Pixabay Photos transferred by User:Jeff
+    G. from Pixabay A glass bottle of olive oil
+  width: 1800
+  score: 0.916
+  size:
+  - 497
+  - 742
+  match: 0.999
+- label: Parmesan
+  query: parmesan cheese
+  provider: commons
+  id: '79703782'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Close_up_of_parmesan_cheese.jpg/960px-Close_up_of_parmesan_cheese.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Close_up_of_parmesan_cheese.jpg/960px-Close_up_of_parmesan_cheese.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Close_up_of_parmesan_cheese.jpg
+  creator: Monika Grabkowska
+  title: Close up of parmesan cheese
+  keywords: Close up of parmesan cheese CC-Zero Parmesan cheese A close up on permesan cheese
+  width: 1800
+  score: 0.892
+  size:
+  - 500
+  - 648
+  match: 0.999
+- label: Red wine
+  query: red wine glass
+  provider: commons
+  id: '70142949'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Bottle_and_glass_of_red_wine.jpg/960px-Bottle_and_glass_of_red_wine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Bottle_and_glass_of_red_wine.jpg/960px-Bottle_and_glass_of_red_wine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Bottle_and_glass_of_red_wine.jpg
+  creator: congerdesign
+  title: Bottle and glass of red wine
+  keywords: Bottle and glass of red wine CC-Zero Images from Pixabay Glasses of red wine wine vins
+  width: 1800
+  score: 0.904
+  size:
+  - 303
+  - 448
+  match: 0.996
+- label: Long dinners
+  query: family dinner
+  provider: commons
+  id: '24036618'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Family_eating_meal.jpg/960px-Family_eating_meal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Family_eating_meal.jpg/960px-Family_eating_meal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: Public domain
+  source: https://commons.wikimedia.org/wiki/File:Family_eating_meal.jpg
+  creator: National Cancer Institute
+  title: Family eating meal
+  keywords: Family eating meal National Institutes of Health images Dining tables Images uploaded by Fæ
+    PD US NIH CC-PD-Mark Media from National Cancer Institute Visuals Online Mexican American history
+    of 1995 People eating together Media from National Cancer Institute Visuals Online with known IDs
+    People eating dinner Families eating in the United States Title Family Eating Meal Description A Hispanic
+    family (male adult, two female adults, female child, and male child) enjoy a meal at the dinner table.
+    Topics/Categories Food and Drink People -- Adult People -- Child People -- Family/Friends Type Color,
+    Photo Source National Cancer Institute
+  width: 1800
+  score: 0.97
+  size:
+  - 800
+  - 533
+  match: 0.294
+  modern: 0.483
+- label: Lit piazzas
+  query: piazza night
+  provider: commons
+  id: '155227548'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Piazza_De_Ferrari_at_night.%D7%A4%D7%99%D7%90%D7%A6%D7%94_%D7%93%D7%94_%D7%A4%D7%A8%D7%90%D7%A8%D7%99_%D7%92%27%D7%A0%D7%95%D7%91%D7%94_%D7%91%D7%9C%D7%99%D7%9C%D7%94.jpg/960px-Piazza_De_Ferrari_at_night.%D7%A4%D7%99%D7%90%D7%A6%D7%94_%D7%93%D7%94_%D7%A4%D7%A8%D7%90%D7%A8%D7%99_%D7%92%27%D7%A0%D7%95%D7%91%D7%94_%D7%91%D7%9C%D7%99%D7%9C%D7%94.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Piazza_De_Ferrari_at_night.%D7%A4%D7%99%D7%90%D7%A6%D7%94_%D7%93%D7%94_%D7%A4%D7%A8%D7%90%D7%A8%D7%99_%D7%92%27%D7%A0%D7%95%D7%91%D7%94_%D7%91%D7%9C%D7%99%D7%9C%D7%94.jpg/960px-Piazza_De_Ferrari_at_night.%D7%A4%D7%99%D7%90%D7%A6%D7%94_%D7%93%D7%94_%D7%A4%D7%A8%D7%90%D7%A8%D7%99_%D7%92%27%D7%A0%D7%95%D7%91%D7%94_%D7%91%D7%9C%D7%99%D7%9C%D7%94.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Piazza_De_Ferrari_at_night.%D7%A4%D7%99%D7%90%D7%A6%D7%94_%D7%93%D7%94_%D7%A4%D7%A8%D7%90%D7%A8%D7%99_%D7%92%27%D7%A0%D7%95%D7%91%D7%94_%D7%91%D7%9C%D7%99%D7%9C%D7%94.jpg
+  creator: Avisadehh
+  title: Piazza De Ferrari at night.פיאצה דה פרארי ג'נובה בלילה
+  keywords: Piazza De Ferrari at night.פיאצה דה פרארי ג'נובה בלילה CC-Zero Self-published work Fountain
+    in Piazza De Ferrari (Genoa) at night Piazza Ferrari
+  width: 1800
+  score: 0.708
+  size:
+  - 800
+  - 533
+  match: 0.259
+  modern: 0.155
+- label: Midnight walks
+  query: city at night christmas
+  provider: commons
+  id: '71856719'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/City_At_Christmas_Night_Portugal_%28182975731%29.jpeg/960px-City_At_Christmas_Night_Portugal_%28182975731%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://upload.wikimedia.org/wikipedia/commons/5/53/City_At_Christmas_Night_Portugal_%28182975731%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:City_At_Christmas_Night_Portugal_(182975731).jpeg
+  creator: Wol Dkiei
+  title: City At Christmas Night Portugal (182975731)
+  keywords: 'City At Christmas Night Portugal (182975731) CC-Zero Files with coordinates missing SDC location
+    of creation Photos imported with import-500px Giant Christmas tree in Lisbon Alcântara (Lisbon) 500px
+    provided description: Portugal City, Lisbon [#Light ,#Night ,#City ,#Portugal ,#Christams ,#Magic
+    ,#Epic]'
+  width: 1366
+  score: 0.877
+  size:
+  - 1366
+  - 768
+  match: 0.288
+  modern: 0.559
+- label: Lapland
+  query: lapland
+  provider: commons
+  id: '61885101'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Lapland%2C_Finland_%28Unsplash_XrwVIFy6rTw%29.jpg/960px-Lapland%2C_Finland_%28Unsplash_XrwVIFy6rTw%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Lapland%2C_Finland_%28Unsplash_XrwVIFy6rTw%29.jpg/960px-Lapland%2C_Finland_%28Unsplash_XrwVIFy6rTw%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Lapland,_Finland_(Unsplash_XrwVIFy6rTw).jpg
+  creator: Vincent Guth vingtcent
+  title: Lapland, Finland (Unsplash XrwVIFy6rTw)
+  keywords: Lapland, Finland (Unsplash XrwVIFy6rTw) CC-Zero Images uploaded by Fæ Nature of Sodankylä
+    Images from Unsplash Images from Unsplash (review needed) Files with coordinates missing SDC location
+    of creation Lapland, Finland
+  width: 1800
+  score: 0.922
+  size:
+  - 800
+  - 534
+  match: 0.294
+- label: Rice porridge
+  query: rice porridge
+  provider: commons
+  id: '111555865'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Rice_soup_with_tomato%2C_chicken%2C_sausage%2C_and_vegetables_-_Massachusetts.jpg/960px-Rice_soup_with_tomato%2C_chicken%2C_sausage%2C_and_vegetables_-_Massachusetts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Rice_soup_with_tomato%2C_chicken%2C_sausage%2C_and_vegetables_-_Massachusetts.jpg/960px-Rice_soup_with_tomato%2C_chicken%2C_sausage%2C_and_vegetables_-_Massachusetts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Rice_soup_with_tomato,_chicken,_sausage,_and_vegetables_-_Massachusetts.jpg
+  creator: Daderot
+  title: Rice soup with tomato, chicken, sausage, and vegetables - Massachusetts
+  keywords: Rice soup with tomato, chicken, sausage, and vegetables - Massachusetts CC-Zero Self-published
+    work Uploaded with Mobile/Android Rice porridges and soups United States photographs taken on 2021-10-23
+    Soups and stews of Massachusetts Square photos of food in the United States Rice soup with tomato,
+    chicken, sausage, and vegetables - Massachusetts, USA.
+  width: 1800
+  score: 0.874
+  size:
+  - 903
+  - 900
+  match: 0.979
+- label: Gingerbread
+  query: gingerbread cookies
+  provider: commons
+  id: '131377200'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Gingerbread_cookies_and_milk_%2831502263902%29.jpg/960px-Gingerbread_cookies_and_milk_%2831502263902%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Gingerbread_cookies_and_milk_%2831502263902%29.jpg/960px-Gingerbread_cookies_and_milk_%2831502263902%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Gingerbread_cookies_and_milk_(31502263902).jpg
+  creator: freestocks.org from Olsztyn, Poland
+  title: Gingerbread cookies and milk (31502263902)
+  keywords: Gingerbread cookies and milk (31502263902) CC-Zero Flickr images reviewed by FlickreviewR
+    2 Stock photographs Gingerbread cookies and milk (31502263902).jpg
+  width: 1800
+  score: 0.889
+  size:
+  - 589
+  - 281
+  match: 0.85
+- label: Candles
+  query: lit candles
+  provider: commons
+  id: '61803961'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Hands_%28Unsplash%29.jpg/960px-Hands_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Hands_%28Unsplash%29.jpg/960px-Hands_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Hands_(Unsplash).jpg
+  creator: Daiga Ellaby daiga_ellaby
+  title: Hands (Unsplash)
+  keywords: Hands (Unsplash) CC-Zero People of Riga Women of Latvia Nail art Images uploaded by Fæ Images
+    from Unsplash Images from Unsplash (review needed) Human hands holding objects Files with coordinates
+    missing SDC location of creation Latvia photographs taken on 2017-04-04 Burning candles in Latvia
+    Riga, Latvia
+  width: 1800
+  score: 0.885
+  size:
+  - 661
+  - 443
+  match: 0.999
+- label: Wool socks
+  query: wool socks
+  provider: openverse
+  id: 2be373f1-e26f-466f-9ab3-2ea5a8d61115
+  preview_url: https://api.openverse.org/v1/images/2be373f1-e26f-466f-9ab3-2ea5a8d61115/thumb/
+  full_url: https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIzLTExL2xyL21ldDE1ODM1MS1pbWFnZS5qcGc.jpg
+  license: cc0
+  source: https://www.rawpixel.com/image/12850627/stockings
+  creator: themet
+  title: Stockings
+  keywords: Stockings american indian pattern art hungarian pattern philosophy wool socks
+  width: 1024
+  score: 0.84
+  size:
+  - 652
+  - 879
+  match: 1.0
+- label: Reindeer
+  query: reindeer
+  provider: commons
+  id: '49865'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Rentier_fws_1.jpg/960px-Rentier_fws_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://upload.wikimedia.org/wikipedia/commons/e/e0/Rentier_fws_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  license: Public domain
+  source: https://commons.wikimedia.org/wiki/File:Rentier_fws_1.jpg
+  creator: Jon Nickles
+  title: Rentier fws 1
+  keywords: Rentier fws 1 PD US FWS Images from the United States Fish and Wildlife Service Rangifer tarandus
+    heads Rangifer tarandus (male) Rangifer tarandus in Alaska Caribou, Reindeer in Alaska
+  width: 1684
+  score: 0.695
+  size:
+  - 1177
+  - 1781
+  match: 1.0
+- label: Lingonberries
+  query: lingonberries
+  provider: commons
+  id: '62439439'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Kaalilaatikko_with_lingonberries.jpg/960px-Kaalilaatikko_with_lingonberries.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Kaalilaatikko_with_lingonberries.jpg/960px-Kaalilaatikko_with_lingonberries.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Kaalilaatikko_with_lingonberries.jpg
+  creator: Kotivalo
+  title: Kaalilaatikko with lingonberries
+  keywords: Kaalilaatikko with lingonberries CC-Zero Cuisine of Finland Cabbage-based food Lingonberry
+    jam Self-published work Food of Finland Plates with food in Finland Kaalilaatikko (casserole made
+    with cabbage) with lingonberries
+  width: 1800
+  score: 0.882
+  size:
+  - 631
+  - 602
+  match: 0.68
+- label: Rye bread
+  query: rye bread
+  provider: commons
+  id: '161307951'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Cut_rye_bread_Kartoffelkruste_2025-02-20_02.jpg/960px-Cut_rye_bread_Kartoffelkruste_2025-02-20_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Cut_rye_bread_Kartoffelkruste_2025-02-20_02.jpg/960px-Cut_rye_bread_Kartoffelkruste_2025-02-20_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Cut_rye_bread_Kartoffelkruste_2025-02-20_02.jpg
+  creator: Leonhard Lenz
+  title: Cut rye bread Kartoffelkruste 2025-02-20 02
+  keywords: Cut rye bread Kartoffelkruste 2025-02-20 02 CC-Zero Self-published work Photographs by Leonhard
+    Lenz Images from Wiki Loves Folklore 2025 Images from Wiki Loves Folklore 2025 in Germany Rye bread
+    of Germany Cut rye bread in the variation Kartoffelkruste produced by the Ufa bakery in Berlin.
+  width: 1800
+  score: 0.968
+  size:
+  - 620
+  - 383
+  match: 0.998
+- label: Prune tarts
+  query: christmas pastry
+  provider: commons
+  id: '65070437'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Piccillatti.JPG/960px-Piccillatti.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Piccillatti.JPG/960px-Piccillatti.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Piccillatti.JPG
+  creator: Shifegu
+  title: Piccillatti
+  keywords: Piccillatti CC-Zero Fondachelli-Fantina Cuisine of Messina Self-published work Hazelnuts as
+    food Pastries of Sicily the "Piccillatti" typical biscuits with hazelnuts prepared above all for Christmas
+    at Fondachelli-Fantina, Sicily
+  width: 1800
+  score: 0.77
+  size:
+  - 773
+  - 718
+  match: 0.979
+- label: Hot coffee
+  query: coffee cup
+  provider: commons
+  id: '61715684'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Black_coffee_cup_%28Unsplash%29.jpg/960px-Black_coffee_cup_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Black_coffee_cup_%28Unsplash%29.jpg/960px-Black_coffee_cup_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Black_coffee_cup_(Unsplash).jpg
+  creator: Ross Parmly rparmly
+  title: Black coffee cup (Unsplash)
+  keywords: Black coffee cup (Unsplash) CC-Zero Cups of coffee Images uploaded by Fæ Images from Unsplash
+    Black coffee cups Ross Parmly 2015
+  width: 1800
+  score: 0.991
+  size:
+  - 574
+  - 459
+  match: 0.994
+- label: Christmas sauna
+  query: sauna
+  provider: commons
+  id: '162796287'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Tuttisauna.jpg/960px-Tuttisauna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Tuttisauna.jpg/960px-Tuttisauna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Tuttisauna.jpg
+  creator: Ville-Matias Parkkonen
+  title: Tuttisauna
+  keywords: Tuttisauna CC-Zero Self-published work Trailers in Finland Student culture in Finland Sauna
+    buildings in Finland Finland photographs taken on 2024-08-30 Movable saunas Red wooden buildings in
+    Finland Tutti ry:n peräkärrysauna VYY:n kampusrallissa elokuussa 2024
+  width: 1800
+  score: 0.614
+  size:
+  - 800
+  - 800
+  match: 0.243
+  modern: 0.439
+- label: Northern lights
+  query: northern lights
+  provider: commons
+  id: '58797534'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Northern_lights_over_a_lake_%28Unsplash%29.jpg/960px-Northern_lights_over_a_lake_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Northern_lights_over_a_lake_%28Unsplash%29.jpg/960px-Northern_lights_over_a_lake_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Northern_lights_over_a_lake_(Unsplash).jpg
+  creator: I'm Priscilla artographybyp
+  title: Northern lights over a lake (Unsplash)
+  keywords: Northern lights over a lake (Unsplash) CC-Zero Jasper, Alberta Images uploaded by Fæ Images
+    from Unsplash Images from Unsplash (review needed) Files with coordinates missing SDC location of
+    creation Jasper National Park, Jasper, Canada
+  width: 1800
+  score: 0.928
+  size:
+  - 800
+  - 532
+  match: 0.296
+  modern: 0.533
+- label: Snowy cabins
+  query: snowy cabin
+  provider: commons
+  id: '58798324'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Paul_itkin_2015_%28Unsplash%29.jpg/960px-Paul_itkin_2015_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Paul_itkin_2015_%28Unsplash%29.jpg/960px-Paul_itkin_2015_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Paul_itkin_2015_(Unsplash).jpg
+  creator: paul itkin itkin
+  title: Paul itkin 2015 (Unsplash)
+  keywords: Paul itkin 2015 (Unsplash) CC-Zero Night sky Log cabins Forest edges Images uploaded by Fæ
+    Images from Unsplash Images from Unsplash (review needed) Snowy landscapes in unidentified locations
+    paul itkin 2015
+  width: 1800
+  score: 0.995
+  size:
+  - 800
+  - 533
+  match: 0.305
+- label: Poinsettias
+  query: poinsettia
+  provider: openverse
+  id: 8756068f-f343-4e05-9a73-de5a4fc4e20c
+  preview_url: https://api.openverse.org/v1/images/8756068f-f343-4e05-9a73-de5a4fc4e20c/thumb/
+  full_url: https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvcHgxMTA1ODMzLWltYWdlLWt3dndhdml4LmpwZw.jpg
+  license: cc0
+  source: https://www.rawpixel.com/image/5913705/image-background-christmas-flower
+  creator: ''
+  title: Free red poinsettia image
+  keywords: Free red poinsettia image christmas christmas flower christmas flowers photos poinsettia poinsettia
+    christmas poinsettia flower
+  width: 1024
+  score: 0.936
+  size:
+  - 1024
+  - 678
+  match: 0.289
+  modern: 0.7
+- label: Tamales
+  query: tamales
+  provider: commons
+  id: '36888928'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Tamales_Salvadore%C3%B1os_2.jpg/960px-Tamales_Salvadore%C3%B1os_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Tamales_Salvadore%C3%B1os_2.jpg/960px-Tamales_Salvadore%C3%B1os_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Tamales_Salvadore%C3%B1os_2.jpg
+  creator: Ll1324
+  title: Tamales Salvadoreños 2
+  keywords: Tamales Salvadoreños 2 CC-Zero Self-published work Tamales of El Salvador Tamales salvadoreños,
+    uno abierto, otro cerrado
+  width: 1800
+  score: 0.822
+  size:
+  - 766
+  - 632
+  match: 0.6
+- label: Hot chocolate
+  query: mexican hot chocolate
+  provider: commons
+  id: '183455864'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Cronut_at_Sweet_Pea_Bake_Shop_-_Feburary_2026_-_Sarah_Stierch.jpg/960px-Cronut_at_Sweet_Pea_Bake_Shop_-_Feburary_2026_-_Sarah_Stierch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Cronut_at_Sweet_Pea_Bake_Shop_-_Feburary_2026_-_Sarah_Stierch.jpg/960px-Cronut_at_Sweet_Pea_Bake_Shop_-_Feburary_2026_-_Sarah_Stierch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Cronut_at_Sweet_Pea_Bake_Shop_-_Feburary_2026_-_Sarah_Stierch.jpg
+  creator: Missvain
+  title: Cronut at Sweet Pea Bake Shop - Feburary 2026 - Sarah Stierch
+  keywords: Cronut at Sweet Pea Bake Shop - Feburary 2026 - Sarah Stierch Cronut CC-Zero Coffee with milk
+    Coffee in California Desserts in California Self-published work Taken on missing SDC inception Files
+    with coordinates missing SDC location of creation United States photographs taken on 2026-02-01 February
+    2026 in California Beverage photos by Sarah Stierch Food photos by Sarah Stierch 2026 in Sonoma, California
+    Sweet Pea Bake Shop Food in the United States photographed in 2026 Mexican hot chocolate cronut and
+    cold brew coffee with milk at Sweet Pea Bake Shop in Sonoma, California.
+  width: 1800
+  score: 0.929
+  size:
+  - 481
+  - 575
+  match: 0.929
+- label: Piñata
+  query: pinata
+  provider: commons
+  id: '107655570'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Dinosaur_Pinata.jpg/960px-Dinosaur_Pinata.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://upload.wikimedia.org/wikipedia/commons/a/af/Dinosaur_Pinata.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Dinosaur_Pinata.jpg
+  creator: Klaus-Dieter Keller
+  title: Dinosaur Pinata
+  keywords: Dinosaur Pinata CC-Zero Piñatas Dinosaurs in popular culture Toy dinosaurs Self-published
+    work Tyrannosaurus in art Dinosaur Pinata
+  width: 1200
+  score: 0.232
+  size:
+  - 1074
+  - 1112
+  match: 0.525
+- label: Churros
+  query: churros
+  provider: commons
+  id: '135172314'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Churros_bought_from_food_truck_at_Churchill_Square_2023-07-28.jpg/960px-Churros_bought_from_food_truck_at_Churchill_Square_2023-07-28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Churros_bought_from_food_truck_at_Churchill_Square_2023-07-28.jpg/960px-Churros_bought_from_food_truck_at_Churchill_Square_2023-07-28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Churros_bought_from_food_truck_at_Churchill_Square_2023-07-28.jpg
+  creator: Andy Li
+  title: Churros bought from food truck at Churchill Square 2023-07-28
+  keywords: Churros bought from food truck at Churchill Square 2023-07-28 CC-Zero Churros Churchill Square,
+    Brighton Self-published work Files with coordinates missing SDC location of creation (50° N, 1° W)
+    With sugar and cinnamon.
+  width: 1800
+  score: 0.812
+  size:
+  - 616
+  - 806
+  match: 0.999
+- label: Cinnamon
+  query: cinnamon
+  provider: commons
+  id: '173594973'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Cinnamon_bark.jpg/960px-Cinnamon_bark.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Cinnamon_bark.jpg/960px-Cinnamon_bark.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Cinnamon_bark.jpg
+  creator: Prof Ranga Sai
+  title: Cinnamon bark
+  keywords: Cinnamon bark Spices of India CC-Zero Self-published work Inner bark of cinnamon tree. Cinnamon
+    is a spice commonly used in cooking and medicine in Asia. Refː https://en.wikipedia.org/wiki/Cinnamomum
+  width: 1800
+  score: 0.825
+  size:
+  - 650
+  - 463
+  match: 0.63
+- label: Clay mugs
+  query: terracotta cup
+  provider: commons
+  id: '60415433'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Terracotta_cup_MET_DP117137.jpg/960px-Terracotta_cup_MET_DP117137.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Terracotta_cup_MET_DP117137.jpg/960px-Terracotta_cup_MET_DP117137.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Terracotta_cup_MET_DP117137.jpg
+  creator: ''
+  title: Terracotta cup MET DP117137
+  keywords: Terracotta cup MET DP117137 CC-Zero Files with no machine-readable author Artworks without
+    Wikidata item Artworks with known accession number Images from Metropolitan Museum of Art GWToolset
+    Batch Upload Rogers Fund - Ceramics Roman pottery at the Department of Greek and Roman Art, Metropolitan
+    Museum of Art Roman; Cup; Vases
+  width: 1800
+  score: 0.961
+  size:
+  - 640
+  - 511
+  match: 0.997
+- label: Street processions
+  query: candle procession
+  provider: commons
+  id: '188980714'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Easter_Vigil_candle_Mass_05.jpg/960px-Easter_Vigil_candle_Mass_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://upload.wikimedia.org/wikipedia/commons/d/dd/Easter_Vigil_candle_Mass_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Easter_Vigil_candle_Mass_05.jpg
+  creator: Bigcee007
+  title: Easter Vigil candle Mass 05
+  keywords: Easter Vigil candle Mass 05 CC-Zero Self-published work Files with coordinates missing SDC
+    location of creation Images from Wiki Loves Africa 2026 Images from Wiki Loves Africa 2026 in the
+    Igbo Community Wiki loves Easter This is the procession of baptism during Easter Vigil
+  width: 1080
+  score: 0.771
+  size:
+  - 900
+  - 1600
+  match: 0.27
+  modern: 0.38
+- label: Family feasts
+  query: mexican family dinner
+  provider: commons
+  id: '98185977'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Deb_Haaland_and_Steven_Dillingham_hosting_working_dinner._02.jpg/960px-Deb_Haaland_and_Steven_Dillingham_hosting_working_dinner._02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Deb_Haaland_and_Steven_Dillingham_hosting_working_dinner._02.jpg/960px-Deb_Haaland_and_Steven_Dillingham_hosting_working_dinner._02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: Public domain
+  source: https://commons.wikimedia.org/wiki/File:Deb_Haaland_and_Steven_Dillingham_hosting_working_dinner._02.jpg
+  creator: Deb Haaland
+  title: Deb Haaland and Steven Dillingham hosting working dinner. 02
+  keywords: 'Deb Haaland and Steven Dillingham hosting working dinner. 02 Personality rights warning PD
+    US Congress Photographs taken on 2019-05-29 2020 United States Census of New Mexico Deb Haaland in
+    2019 Deb Haaland in New Mexico Deb Haaland sitting Deb Haaland wearing necklaces Deb Haaland facing
+    right Deb Haaland wearing blazers Steven Dillingham and Deb Haaland The Census is really important
+    to ensure we can work for the families in our state. At our working dinner with the Census Director
+    we talked about how we can make sure New Mexico is accurately represented. #Census2020'
+  width: 1800
+  score: 0.653
+  size:
+  - 800
+  - 600
+  match: 0.252
+  modern: 0.595
+- label: Colorful lights
+  query: colorful christmas lights
+  provider: commons
+  id: '61798368'
+  preview_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Christmas_lights_and_lamps_%28Unsplash%29.jpg/960px-Christmas_lights_and_lamps_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  full_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Christmas_lights_and_lamps_%28Unsplash%29.jpg/960px-Christmas_lights_and_lamps_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  license: CC0
+  source: https://commons.wikimedia.org/wiki/File:Christmas_lights_and_lamps_(Unsplash).jpg
+  creator: Jez Timms jeztimms
+  title: Christmas lights and lamps (Unsplash)
+  keywords: Christmas lights and lamps (Unsplash) CC-Zero Images uploaded by Fæ Images from Unsplash Files
+    with coordinates missing SDC location of creation Christmas markets in Innsbruck Innsbruck, Austria
+  width: 1800
+  score: 0.816
+  size:
+  - 800
+  - 534
+  match: 0.279
+media:
+- https://raw.githubusercontent.com/sajmyajtak/organic/main/media/2026-12-02-feed-1-1.jpg?v=a3778ff7
+- https://raw.githubusercontent.com/sajmyajtak/organic/main/media/2026-12-02-feed-1-2.jpg?v=5db9dd15
+- https://raw.githubusercontent.com/sajmyajtak/organic/main/media/2026-12-02-feed-1-3.jpg?v=87e29929
+- https://raw.githubusercontent.com/sajmyajtak/organic/main/media/2026-12-02-feed-1-4.jpg?v=852f1ae3
+- https://raw.githubusercontent.com/sajmyajtak/organic/main/media/2026-12-02-feed-1-5.jpg?v=bd3f41d2
+- https://raw.githubusercontent.com/sajmyajtak/organic/main/media/2026-12-02-feed-1-6.jpg?v=220572cb
+media_from_slides: true
+music:
+  audio_id: '2485832454814184'
+  title: Let It Snow! Let It Snow! Let It Snow! (Remastered)
+  artist: Dean Martin
+  trending: true
+  moods:
+  - winter
+  - cozy
+  - nostalgic
+  alternatives:
+  - audio_id: '1731272001910374'
+    title: Christmas Market
+    artist: Eoneun
+    trending: true
+  - audio_id: '767943276737913'
+    title: Snow (Hey Oh)
+    artist: Red Hot Chili Peppers
+    trending: true
+  - audio_id: '1302843157949715'
+    title: Autumn Days
+    artist: Morunas
+    trending: false

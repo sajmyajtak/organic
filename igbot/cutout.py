@@ -140,6 +140,12 @@ def find_cutout(query: str, cache: Path | None = None, candidates: int = 5,
         m = relevance.match(img, query)
         if m is not None and m < MIN_MATCH:
             continue  # the photo isn't of the thing (a person, a scene, a painting...)
+        # Judged on the whole photo (a lone cut-out on paper confuses CLIP), and only the
+        # blatant cases: product shots of plain objects score higher than scenes do.
+        why = relevance.is_unsafe(img, limit=0.85)
+        if why:
+            print(f"  vyřazeno ({why}): {cand.title[:60]}")
+            continue
         pool.append((m, cand, img))
     if pool and pool[0][0] is not None:
         pool.sort(key=lambda p: -p[0])
@@ -204,13 +210,15 @@ def find_photo(query: str, cache: Path | None = None, candidates: int = 8,
     if jpg.exists() and meta_path.exists():
         meta = json.loads(meta_path.read_text(encoding="utf-8"))
         if (not exclude or meta.get("id") not in exclude) and photos.key(meta) not in bad:
-            if meta.get("modern", 1.0) >= MODERN_MIN:
+            if meta.get("modern", 1.0) >= MODERN_MIN and not relevance.is_unsafe(Image.open(jpg)):
                 return {**meta, "path": jpg}
     best = None
     # Modern stock (Pexels, Unsplash) first and alone if it has anything: the
     # archives answer "cafe terrace" with Van Gogh and "slow tea" with a 1900s print.
-    found = (photos.search(query, limit=candidates, providers=("pexels", "unsplash"))
-             or photos.search(query, limit=candidates))
+    modern_stock = photos.search(query, limit=candidates, providers=("pexels", "unsplash"))
+    usable = [c for c in modern_stock if not (exclude and c.id in exclude) and photos.key(c) not in bad]
+    # Only if the modern stock has nothing usable (all rejected, say) do the archives get a turn.
+    found = usable or photos.search(query, limit=candidates)
     for cand in found:
         if (exclude and cand.id in exclude) or photos.key(cand) in bad:
             continue
@@ -223,6 +231,10 @@ def find_photo(query: str, cache: Path | None = None, candidates: int = 8,
         modern = None if trusted else relevance.modern_photo(img)
         if modern is not None and modern < MODERN_MIN:
             continue  # a painting, an old print, a sign...
+        why = relevance.is_unsafe(img)
+        if why:
+            print(f"  vyřazeno ({why}): {cand.title[:60]}")
+            continue
         cand.modern = modern
         sim = relevance.similarity(img, query)
         s = 0.5 if sim is None else max(0.0, min(1.0, (sim - 0.17) / 0.15))
