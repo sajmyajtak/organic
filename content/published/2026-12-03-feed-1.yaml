@@ -525,10 +525,6 @@ music:
   - winter
   - nostalgic
   alternatives:
-  - audio_id: '767943276737913'
-    title: Snow (Hey Oh)
-    artist: Red Hot Chili Peppers
-    trending: true
   - audio_id: '504545510323499'
     title: What A Wonderful World
     artist: Louis Armstrong
@@ -537,6 +533,14 @@ music:
     title: Somewhere in My Memory
     artist: The City of Prague Philharmonic Orchestra
     trending: true
+  - audio_id: '1302843157949715'
+    title: Autumn Days
+    artist: Morunas
+    trending: false
 klapka:
   record: recpBhbMardigR0ji
-  sent: a120219970f374fe
+  sent: cbdd2ded15a7ab1d
+media_ids:
+- '17915377239575826'
+published_at: 2026-12-01T13:51-05:00
+permalink: https://www.instagram.com/p/DgaqruFEvnv/
