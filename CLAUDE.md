@@ -20,8 +20,8 @@ s cílem růstu a monetizace. Uživatel chce postupovat společně a schvalovat 
   **Hudba se přidává ručně po zveřejnění** (10. 11. 2026, Simon ověřil, že v aplikaci jde
   ke zveřejněnému karuselu přidat hudbu přes Upravit): automat při publikaci vybere
   populární písničku z trendů (`publish.after_publish`, `music.pick`), uloží odkaz na post
-  (`permalink`) a obojí pošle do KLAPKY (pole Hudba, Odkaz na post). Simon písničku přidá
-  a zaškrtne „Hudba přidána“ (lidské pole, sync ho nepřepisuje). API nepozná, jestli
+  (`permalink`) a obojí pošle do KLAPKY (`music`, `link` v `content/klapka-fronta.json`).
+  Simon písničku přidá v aplikaci; igbot o zaškrtnutí „Hudba přidána“ neví. API nepozná, jestli
   karusel hudbu má (`media_audio_type` u karuselů nevrací nic).
 - Účet: dedikovaný účet tvůrce **@naturizz** (IG user id `17841466729247229`,
   propojený s FB stránkou `1464286703432419`). **Nikdy nepublikovat na
@@ -82,10 +82,10 @@ Závislosti: `requirements.txt` (jádro, publikační workflow), `requirements-r
 | `music.py` | Hudba k Reelu: hity jdou přes API najít jen v trendech (`GET /ig_audio` bez dotazu), hledání vrací jen knihovnu. Výběr z `data/music.yaml` (kurátorované trendy pro niku s náladami; rozšiřuj při přípravě postů) + aktuální trendy, které názvem sedí k nice; nálada postu podle formátu a nadpisu (`music_moods` ručně), bez opakování v posledních postech; záloha knihovna. Publikace zkusí písničku, alternativy, pak karusel. |
 | `render.py` | Starší textové slidy (Pillow). |
 | `publish.py`, `content.py`, `hosting.py` | Fronta `content/{drafts,approved,published,failed}`, validace, upload na S3/R2, publikace. |
-| `klapka.py` | Sync fronty do KLAPKY (Airtable base `appGpk4fkNBGoMyBN`, tabulka SM Obsah) a rozhodnutí schválit/zamítnout zpět. Paměť syncu v YAML položky (`klapka:`), jen změny, rozpočet ~150 volání/měsíc. Tep automatu = technický řádek `__automat__` (`recKqXpfurb4jkWmD`, KLAPKA ho čte pro pruh „Automat běží“, sync ho nikdy nemaže). Volá se po generate/approve/publish, ručně `python -m igbot klapka-sync`. Token `AIRTABLE_TOKEN` v `.env`. |
+| `klapka.py` | Most do KLAPKY **bez Airtable** (od 18. 12. 2026): fronta jde do `content/klapka-fronta.json` (píše jen igbot; posty, `automat.note/error/plan`, `at` = tep pro pruh „Automat běží“), rozhodnutí schválit/zamítnout chodí v `content/klapka-rozhodnuti.json` (píše jen KLAPKA přes GitHub API, igbot ho jen čte, nikdy nemění). Rozhodnutí se provede jednou (`klapka: decided_at` v YAML položky). Soubor fronty se přepíše jen při změně, po 6 h kvůli tepu nebo po cli/generate/approve, ať automat necommituje každý běh. Souběžné zápisy fronty git sjednotí (`.gitattributes` merge=union), další sync ji přepíše. Volá se po generate/approve/publish, ručně `python -m igbot klapka-sync` (`--dry-run` nic nezapíše). Tvar souboru v docstringu modulu. |
 | `discover.py`, `insights.py` | Sledování podobných účtů, statistiky do `data/`. |
 
-Testy: `.venv/bin/python -m pytest -q` (106 prochází). GitHub Actions v `.github/workflows/`
+Testy: `.venv/bin/python -m pytest -q` (116 prochází). GitHub Actions v `.github/workflows/`
 (publikace každých 30 min, týdenní plán jako PR, statistiky) zatím nemají secrets.
 Dokumenty: `docs/PLAN.md` (strategie, monetizace, právo), `docs/NASTAVENI.md` (setup API).
 
@@ -101,8 +101,9 @@ které do ní zapisují stav fronty, takže před pushem vždy `git pull --rebas
    repo je veřejné) + `media_from_slides: true` (alt texty zůstávají ze slidů).
    Náhled pro kontrolu: `build/prepare/<id>.jpg`. **Každou koláž zkontroluj
    očima** (vision) a špatné předměty vyměň/vyhoď, pak `prepare <id> --force`.
-3. Commit + push `media/` a `content/`, pak `klapka-sync` → koncept je v KLAPCE
-   (SM Automation → Obsah) i s náhledem, Simon schválí/zamítne.
+3. Commit + push `media/` a `content/`, pak `klapka-sync` a znovu commit + push `content/`
+   (`klapka-fronta.json`) → koncept je v KLAPCE (SM Automation → Obsah) i s náhledem,
+   Simon schválí/zamítne.
 4. **Schválené posty jsou zásoba bez data** (od 8. 11., Simon: „plánuj aktivně na základě
    statů, postuj z galerie schválených jak se ti zachce“). `igbot/scheduler.py` při každém
    běhu `publish.yml` rozhodne, jestli je chvíle a který post: 3 denně (≥6 v zásobě), jinak
@@ -110,16 +111,16 @@ které do ní zapisují stav fronty, takže před pushem vždy `git pull --rebas
    hodiny (`data/insights.csv`, workflow Statistiky), jedno okno denně zkouší méně ověřenou
    hodinu; formát podle výkonu, nikdy dvakrát za sebou stejný. `python -m igbot plan`
    ukáže denní plán (dnes a zítra: čas → post → proč, `scheduler.day_plan`); stejný plán
-   jde jako JSON do pole „Denní plán“ technického řádku v KLAPCE (přehled ho ukazuje).
+   jde do KLAPKY jako `automat.plan` v `content/klapka-fronta.json` (přehled ho ukazuje).
    Stories/reels mají dál pevný čas (`content.TIMED`).
    GitHub ve skutečnosti pouští workflow jen jednou za 4–8 h, proto běh čeká
    (`publish --wait 330`, `publish.run_until`): publikuje přesně v oknech, každý post
    hned pushne (`gitstate`), každých 30 min si stáhne novinky a přečte KLAPKU; když další
    dnešní okno připadne až za konec běhu, spustí další běh (`gh workflow run`, řetěz přes
    den, v noci končí). Od 10. 11. 2026, předtím posty chodily o hodiny pozdě.
-   KLAPKA dostává všechny slidy v Náhledu a žádný Plán; sync se řídí uplynulým časem
-   (stav `content/.automat.json`, zapisuje jen automat): změny a tep po novém postu
-   nebo chybě, jinak ≤1× za 8 h, rozhodnutí ≤1× za 2 h (jen když jsou koncepty). Rozbor a strategie:
+   KLAPKA dostává všechny slidy v náhledech (až když jsou online) a žádné datum postu;
+   rozhodnutí z KLAPKY se čtou při každém syncu (nic nestojí), frontu automat přepíše
+   při změně, jinak ≤1× za 6 h kvůli tepu. Rozbor a strategie:
    `reports/naturizz/2026-11-08.md`.
 
 Pozor na cache: `build/cache/cutouts` a `build/cache/photos` jsou klíčované dotazem.

@@ -62,8 +62,9 @@ def main() -> None:
     ins.add_argument("--note", help="vlastní poznámka k odkazu (co se ve videu děje, čísla…)")
     ins.add_argument("--raw", action="store_true", help="jen vypiš stažená data, bez rozboru Claudem")
 
-    ks = sub.add_parser("klapka-sync", help="pošli frontu do KLAPKY (Airtable) a proveď rozhodnutí z ní")
-    ks.add_argument("--dry-run", action="store_true", help="jen ukaž, co by se poslalo (bez volání API)")
+    ks = sub.add_parser("klapka-sync",
+                        help="zapiš frontu pro KLAPKU (content/klapka-fronta.json) a proveď rozhodnutí z ní")
+    ks.add_argument("--dry-run", action="store_true", help="jen ukaž, co by se stalo (nic nezapíše)")
 
     sub.add_parser("quota", help="ukaž využití denního limitu publikací")
     sub.add_parser("refresh-token", help="prodluž long-lived token (Instagram Login)")
@@ -232,7 +233,7 @@ def prepare_media(cfg: dict, args) -> None:
     The files only become reachable after they are pushed, so commit and push
     media/ and content/ before `klapka-sync` (KLAPKA shows every slide) and
     before the publishing slot. Each URL carries a hash of the file (?v=...):
-    a re-render keeps the file name, and without it KLAPKA, Airtable and the
+    a re-render keeps the file name, and without it KLAPKA and the
     raw.githubusercontent cache would keep showing the old slide."""
     import hashlib
 

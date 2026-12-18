@@ -1,0 +1,4 @@
+# Fronta pro KLAPKU píše automat na GitHubu i ruční běh na Macu. Souběžné zápisy
+# git sjednotí místo konfliktu při rebase (ten by zasekl publikaci); příští sync
+# soubor celý přepíše (igbot/klapka.py).
+content/klapka-fronta.json merge=union

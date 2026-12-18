@@ -11,7 +11,7 @@ value() {  # hodnota z .env přes stejný načítač jako igbot (umí komentář
 }
 
 missing=0
-for key in IG_ACCESS_TOKEN AIRTABLE_TOKEN; do
+for key in IG_ACCESS_TOKEN; do
   v="$(value "$key")"
   if [ -z "$v" ]; then
     echo "✗ $key v .env chybí"

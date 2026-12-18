@@ -1,203 +1,140 @@
-"""Most do KLAPKY: fronta obsahu (content/*) → Airtable tabulka „SM Obsah“.
+"""Most do KLAPKY: fronta obsahu (content/*) ↔ dva JSON soubory v repu.
 
 KLAPKA (~/Projects/firststep) ukazuje v SM Automation → Obsah frontu z tohoto
-automatu a Simon v ní schvaluje koncepty. Tohle je jediné místo v igbotu, které
-o KLAPCE ví:
+automatu a Simon v ní schvaluje koncepty. Od 18. 12. 2026 to jde bez Airtable
+(free limit volání byl vyčerpaný), přes git:
 
-    igbot  ──fronta──▶   KLAPKA   (koncepty, plán, publikováno, chyby)
-    igbot  ◀─rozhodnutí─ KLAPKA   (schválit / zamítnout koncept)
+    igbot  ──content/klapka-fronta.json──▶      KLAPKA  (koncepty, zásoba, publikováno, chyby, plán)
+    igbot  ◀──content/klapka-rozhodnuti.json──  KLAPKA  (schválit / zamítnout koncept)
 
 Pravidla:
 
-1. **Sync sahá jen na své řádky**, poznává je podle PostId (= id položky)
-   a účtu. Co v tabulce vznikne jinak, zůstane nedotčené.
-2. **Rozhodnutí patří člověku.** Sync ho jen čte; po provedení ho vymaže,
-   jinak na něj nesahá.
-3. **Co Simon v KLAPCE smaže, se nevrátí.** Když řádek zmizí, položka dostane
-   značku `gone` a už se nikdy neposílá.
-4. **Posílají se jen změny.** Každá položka si v YAML pamatuje (`klapka:`),
-   jaký řádek jí patří a co se naposled odeslalo. Ta paměť cestuje se souborem
-   mezi složkami i přes git, takže lokální běh a GitHub Actions nepotřebují
-   společný stavový soubor (a nehádají se o něj při rebase).
-5. **Tep automatu.** Technický řádek s PostId `__automat__` (založila ho
-   KLAPKA) dostává při každém odeslání čas běhu, větu o stavu fronty a poslední
-   chybu. Podle něj KLAPKA ukazuje „Automat Naturizz běží“ (okno 26 h), i když
-   se ve frontě nic nemění. Sync ho jinak ignoruje: nemaže ho, nedává mu `gone`.
-6. **Rozpočet volání.** Airtable free má ~1 000 volání měsíčně pro celý
-   workspace (sdílené s leady a autoclippingem). GitHub pouští publikaci jen
-   jednou za pár hodin, takže automat se řídí uplynulým časem (stav v
-   content/.automat.json): změny a tep posílá po novém postu nebo chybě, jinak
-   nanejvýš jednou za 8 h; rozhodnutí čte nanejvýš jednou za 2 h a jen když
-   existují koncepty; z publikovaných drží v tabulce posledních 30.
-   Cíl: do ~150 volání měsíčně.
-7. **Hudba ke karuselu se přidává v aplikaci.** API ji ke karuselu nedá (jen k Reelu),
-   ale v aplikaci jde přidat ke zveřejněnému postu (Upravit → hudba). Pole Hudba nese
-   navrženou populární písničku (vybranou při zveřejnění z trendů), Odkaz na post
-   permalink; „Hudba přidána“ zaškrtává Simon a sync ho nikdy nepřepisuje.
-7b. **Žádné datum u postů.** Schválené posty jsou zásoba a kdy který půjde,
-   rozhoduje plánovač (scheduler.py). Náhled nese všechny slidy.
-8. **Denní plán** (časy dnes a zítra + post, který na ně připadá, a proč) jede
-   jako JSON v poli „Denní plán“ technického řádku. Nezávisí na aktuální minutě,
-   takže se mění jen se skutečnými změnami (post, schválení, statistiky, nový
-   den); změna plánu je důvod k odeslání tepu. KLAPKA (karta „Denní plán“, v3.14)
-   čte tz, pool, left_after, days[].date/per_day/slots[].at/status/post_id/
-   title/format/why: nová pole nevadí, přejmenování kartu schová.
+1. **klapka-fronta.json píše jen igbot** (tenhle modul). Tvar (v1):
+
+       {"v": 1, "at": "<čas běhu, UTC …Z>", "account": "naturizz",
+        "automat": {"note": "<věta o frontě>", "error": "<chyba nebo "">", "plan": <scheduler.day_plan nebo null>},
+        "posts": [{"postId", "title", "state", "format", "caption", "slides", "publishedAt", "mediaId",
+                   "error", "music", "link", "video", "previews", "decidedAt", "changedAt"}, …]}
+
+   Chybějící text = "", číslo = 0, náhledy = []. Posty: všechno mimo publikované
+   + posledních 30 publikovaných, seřazené podle changedAt (nejnovější první).
+   `changedAt` = kdy se obsah záznamu (vše kromě changedAt) naposled změnil; přenáší
+   se z předchozího souboru, takže stojí, dokud se post nezmění. `decidedAt` = `at`
+   posledního rozhodnutí, které automat pro post zpracoval ("" když žádné); KLAPKA
+   ukazuje rozhodnutí jako čekající, dokud je jeho `at` novější.
+2. **Tep automatu.** `at` je čas běhu; KLAPKA podle něj ukazuje „Automat běží“
+   (okno 26 h). Aby každý běh nedělal commit, soubor se přepíše jen když se změnilo
+   něco jiného než `at`, když je `at` starší než 6 h, nebo po cli/generate/approve.
+   Selhaný sync zapíše aspoň `automat.error` („sync selhal: …“).
+3. **klapka-rozhodnuti.json píše jen KLAPKA** (GitHub API ze Simonova Macu).
+   igbot ho jen čte a nikdy ho nezapíše, nepřejmenuje ani nesmaže, takže
+   `git pull --rebase` ve workflow na něm nemá konflikt. Tvar:
+   {"v": 1, "rozhodnuti": {"<postId>": {"rozhodnuti": "schválit"|"zamítnout", "at": "<UTC …Z>"}}}.
+   Chybí-li soubor nebo není platný JSON, žádná rozhodnutí nejsou.
+4. **Rozhodnutí se provede jednou.** Při každém syncu se provede rozhodnutí
+   s `at` novějším, než si položka pamatuje v YAML (`klapka: decided_at`).
+   „schválit“ u konceptu = validace → schváleno (nebo zůstane v konceptech
+   s `problems`), „zamítnout“ u konceptu = soubor konceptu se smaže. U ne-konceptu
+   se rozhodnutí jen označí jako viděné, neznámé postId se ignoruje.
+5. **Staré rozhodnutí neplatí pro nový koncept se stejným id.** Zamítnutý koncept
+   zmizí a jeho id se může použít znovu (generate bere první volné). Rozhodnutí
+   pro koncept, který předchozí fronta neukazovala (KLAPKA ho tedy nemohla
+   ukázat), patří jeho smazanému jmenovci: jen se označí jako viděné.
+6. **Souběžné zápisy fronty** (automat na GitHubu a ruční běh na Macu) git
+   nespojuje konfliktem, ale sjednocením (`.gitattributes`: merge=union). Takový
+   soubor nemusí být platný JSON; příští sync ho celý přepíše.
+7. **Hudba ke karuselu se přidává v aplikaci.** API ji ke karuselu nedá (jen k Reelu).
+   `music` nese navrženou písničku, `link` permalink zveřejněného postu.
+8. **Žádné datum u postů.** Schválené posty jsou zásoba a kdy který půjde,
+   rozhoduje plánovač (scheduler.py). Denní plán jede v `automat.plan` tak, jak
+   ho vrací `scheduler.day_plan` (tz, pool, left_after, days[].date/per_day/
+   slots[].at/status/post_id/title/format/why). Náhled nese všechny slidy, ale
+   až když jsou všechny online (pushnuté).
+
+Workflow publish.yml celou složku content/ commitne a pushne (krok „Uložit stav
+fronty“ a gitstate.save) a během čekání ji gitstate.refresh stahuje, takže
+rozhodnutí z KLAPKY dorazí do běžícího automatu nejpozději za půl hodiny.
 """
 
 from __future__ import annotations
 
-import hashlib
 import json
-import time
-from dataclasses import dataclass
+import re
+import unicodedata
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from typing import Callable
 
 import requests
 
 from . import content, music
-from .config import env, load_config
+from .config import load_config
 
-API = "https://api.airtable.com/v0"
-BASE = "appGpk4fkNBGoMyBN"
-TABLE = "tblTI4L89U3s9ek48"  # SM Obsah
-
-F_POST_ID = "fldyYc1YdatWWT4sj"
-F_TITLE = "fldV8Sf6NX41Qj7V1"
-F_ACCOUNT = "fld6JBUBpbsIWUEVD"
-F_STATE = "fldVfqODpnXmDzo8k"
-F_KIND = "fldkmKazBLzL14Ydp"
-F_CAPTION = "fldBE0JPrHRxhO1ZV"
-F_SLIDES = "fldVwFnZIe7il6WtB"
-F_PLANNED = "fldKOO3mUu2TL7YjE"
-F_PUBLISHED = "fldhCjNXBLiF0cE5S"
-F_MEDIA_IDS = "fldMWAi1JRO4mC8fh"
-F_ERROR = "fldyUPw5nNcMhMw9u"
-F_CHANGED = "fldXluE8c6Oz8OlDp"
-F_PREVIEW = "fldKg2cDaYiqZlBv9"
-F_DECISION = "fldwwq94Hgty34Frw"  # lidské pole, jen čteme a po provedení mažeme
-F_DAY_PLAN = "fldxEWfA8KfeInd3U"  # JSON denního plánu, jen v technickém řádku
-F_MUSIC = "fldFCLGScbAI7N79w"     # „Název – Interpret“ písničky k Reelu
-F_VIDEO = "fldPWd31Jj5BEd4yJ"     # veřejná adresa videa Reelu (bez hudby)
-F_LINK = "fld2WEtkCMhl7KSjw"      # odkaz na zveřejněný post
-F_MUSIC_DONE = "fldSvMzj69ywdFaId"  # lidské pole: Simon zaškrtne, až hudbu v aplikaci přidá
+FRONTA = "klapka-fronta.json"          # píše jen igbot
+ROZHODNUTI = "klapka-rozhodnuti.json"  # píše jen KLAPKA; igbot jen čte
+VERSION = 1
 
 STATE_NAMES = {"drafts": "koncept", "approved": "schváleno", "published": "publikováno", "failed": "chyba"}
 KIND_NAMES = {"carousel": "karusel", "image": "obrázek", "story": "story", "reel": "reel"}
+APPROVE, REJECT = "schválit", "zamítnout"
 
-BATCH = 10               # Airtable bere max 10 záznamů na request
 KEEP_PUBLISHED = 30
-# GitHub runs the "every 30 minutes" publish job only every few hours in practice,
-# so the automatic run paces itself by elapsed time, not by clock windows.
-PUSH_EVERY = timedelta(hours=8)   # changes and heartbeat; a new post or error goes right away
-READ_EVERY = timedelta(hours=2)   # decisions, only while drafts exist (a waiting run polls)
-KEY = "klapka"           # paměť syncu v YAML položky
-HEARTBEAT_POST_ID = "__automat__"
-HEARTBEAT_RECORD = "recKqXpfurb4jkWmD"  # založila KLAPKA; když zmizí, založíme nový
-CZ_DAYS = ("po", "út", "st", "čt", "pá", "so", "ne")
+HEARTBEAT_EVERY = timedelta(hours=6)          # nejdéle tak starý smí být `at`
+FORCE_WRITE = ("cli", "generate", "approve")  # člověk čeká: zapsat hned
+KEY = "klapka"                                # paměť syncu v YAML položky
 
 
-class KlapkaError(RuntimeError):
-    def __init__(self, message: str, status: int = 0, kind: str = ""):
-        super().__init__(message)
-        self.status, self.kind = status, kind
-
-    @property
-    def missing_row(self) -> bool:
-        """The record no longer exists (deleted in KLAPKA), not a bad request."""
-        return self.status == 404 or self.kind in ("ROW_DOES_NOT_EXIST", "NOT_FOUND", "MODEL_ID_NOT_FOUND")
+def fronta_path() -> Path:
+    return content.CONTENT_DIR / FRONTA
 
 
-class Airtable:
-    """Minimal Airtable REST client that counts its calls."""
-
-    def __init__(self, token: str, base: str = BASE, table: str = TABLE):
-        self.url = f"{API}/{base}/{table}"
-        self.headers = {"Authorization": f"Bearer {token}"}
-        self.calls = 0
-
-    def _request(self, method: str, params=None, body=None) -> tuple[int, dict]:
-        time.sleep(0.22)  # 5 požadavků/s na base
-        resp = requests.request(method, self.url, headers=self.headers, params=params, json=body, timeout=45)
-        try:
-            data = resp.json() if resp.content else {}
-        except ValueError:
-            data = {"error": resp.text[:300]}
-        return resp.status_code, data
-
-    def call(self, method: str, params=None, body=None) -> dict:
-        self.calls += 1
-        status, data = self._request(method, params, body)
-        if status >= 400:
-            err = data.get("error")
-            kind = err.get("type", "") if isinstance(err, dict) else str(err or "")
-            raise KlapkaError(f"Airtable {method} {status}: {err}", status, kind)
-        return data
-
-    def rows(self, fields: list[str]) -> list[dict]:
-        out, offset = [], None
-        while True:
-            params = {"returnFieldsByFieldId": "true", "pageSize": 100, "fields[]": fields}
-            if offset:
-                params["offset"] = offset
-            page = self.call("GET", params=params)
-            out += page.get("records", [])
-            offset = page.get("offset")
-            if not offset:
-                return out
-
-    def create(self, records: list[dict]) -> list[dict]:
-        body = {"records": [{"fields": f} for f in records], "returnFieldsByFieldId": True}
-        return self.call("POST", body=body).get("records", [])
-
-    def update(self, records: list[dict]) -> list[dict]:
-        body = {"records": records, "returnFieldsByFieldId": True}
-        return self.call("PATCH", body=body).get("records", [])
-
-    def delete(self, ids: list[str]) -> None:
-        self.call("DELETE", params={"records[]": ids})
+def rozhodnuti_path() -> Path:
+    return content.CONTENT_DIR / ROZHODNUTI
 
 
-def _chunks(seq: list, n: int = BATCH):
-    for i in range(0, len(seq), n):
-        yield seq[i:i + n]
+# --- čas ------------------------------------------------------------------------
 
-
-def _state_file() -> Path:
-    # In content/, which the publish workflow commits. Only the automatic run
-    # writes it, so local runs never conflict with it on rebase.
-    return content.CONTENT_DIR / ".automat.json"
-
-
-def _state() -> dict:
+def _parse_time(value) -> datetime | None:
+    if not value:
+        return None
     try:
-        return json.loads(_state_file().read_text(encoding="utf-8"))
-    except (OSError, ValueError):
-        return {}
+        parsed = datetime.fromisoformat(str(value).strip().replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    return parsed if parsed.tzinfo else parsed.replace(tzinfo=timezone.utc)
 
 
-def _since(state: dict, key: str, now: datetime) -> timedelta:
+def _utc(moment: datetime) -> str:
+    return moment.astimezone(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
+
+
+def _iso(value) -> str:
+    if not value:
+        return ""
     try:
-        return now - datetime.fromisoformat(state[key])
-    except (KeyError, ValueError, TypeError):
-        return timedelta.max
+        return datetime.fromisoformat(str(value)).isoformat(timespec="seconds")
+    except ValueError:
+        return str(value)
 
 
-_reachable: dict[str, bool] = {}
+# --- náhledy --------------------------------------------------------------------
+
+_reachable: dict[str, bool] = {}   # jen ověřené adresy (True); co ještě není online, se zkusí příště znovu
+_known_public: set[str] = set()    # adresy, které už předchozí fronta ukazovala (soubory v gitu nemizí)
 
 
 def _is_public(url: str) -> bool:
-    """Airtable downloads an attachment URL once; a 404 then stays an empty
-    preview for good, because the fingerprint says it was sent. So a preview
-    goes out only when the file is really online (pushed); until then the
-    field is left out and the next sync sends it."""
-    if url not in _reachable:
-        try:
-            _reachable[url] = requests.head(url, timeout=10, allow_redirects=True).status_code == 200
-        except requests.RequestException:
-            _reachable[url] = False
-    return _reachable[url]
+    """A preview or video goes out only when the file is really online (pushed),
+    so KLAPKA never shows a broken image. A URL the previous queue already showed
+    is online for good, so it costs no request (and can't flap on a network blip)."""
+    if url in _known_public or _reachable.get(url):
+        return True
+    try:
+        ok = requests.head(url, timeout=10, allow_redirects=True).status_code == 200
+    except requests.RequestException:
+        ok = False
+    if ok:
+        _reachable[url] = True
+    return ok
 
 
 def _preview_urls(item: dict) -> list[str]:
@@ -207,79 +144,50 @@ def _preview_urls(item: dict) -> list[str]:
     return urls if urls and all(_is_public(u) for u in urls) else []
 
 
-def fields_for(item: dict, state: str, tz: str, account: str) -> dict:
-    """Row fields for one queue item (without F_CHANGED, which is set on send)."""
+# --- záznam postu -----------------------------------------------------------------
+
+def post_entry(item: dict, state: str) -> dict:
+    """One post for KLAPKA, without changedAt (`document` adds it)."""
     slides = item.get("slides") or []
     title = ((slides[0].get("title") if slides else "") or (item.get("script") or {}).get("hook_on_screen")
              or item["id"])
-    error = item.get("error") or ("; ".join(item["problems"]) if item.get("problems") else None)
+    error = item.get("error") or ("; ".join(item["problems"]) if item.get("problems") else "")
     # A carousel that goes (or went) out as a Reel with music shows as a reel.
     video = (item.get("reel") or {}).get("video")
     as_reel = item.get("published_as") == "reel" or (state != "published" and bool(video))
-    fields = {
-        F_POST_ID: item["id"],
-        F_TITLE: str(title)[:250],
-        F_ACCOUNT: account,
-        F_STATE: STATE_NAMES[state],
-        F_KIND: KIND_NAMES.get("reel" if as_reel else item.get("kind")),
-        F_CAPTION: content.full_caption(item) or None,
-        F_SLIDES: len(item.get("media") or slides),
-        F_PLANNED: None,  # no fixed date: the scheduler picks the moment from the approved pool
-        F_PUBLISHED: _iso(item.get("published_at")),
-        F_MEDIA_IDS: ",".join(str(m) for m in item.get("media_ids") or []) or None,
-        F_ERROR: error,
+    decided = _parse_time((item.get(KEY) or {}).get("decided_at"))
+    return {
+        "postId": item["id"],
+        "title": str(title)[:250],
+        "state": STATE_NAMES.get(state, state),
+        "format": KIND_NAMES.get("reel" if as_reel else item.get("kind")) or "",
+        "caption": content.full_caption(item) or "",
+        "slides": len(item.get("media") or slides),
+        # No planned date: the scheduler picks the moment from the approved pool.
+        "publishedAt": _iso(item.get("published_at")),
+        "mediaId": ",".join(str(m) for m in item.get("media_ids") or []),
+        "error": str(error),
         # The song: a Reel gets it from Instagram; a carousel needs it added in the app
         # (Edit -> music), the API can't. Either way KLAPKA shows which one.
-        F_MUSIC: music.label(item.get("music")) if item.get("kind") in ("carousel", "image", "reel") else None,
-        F_LINK: item.get("permalink"),
-        F_VIDEO: video if as_reel and video and _is_public(video) else None,
+        "music": (music.label(item.get("music")) or "") if item.get("kind") in ("carousel", "image", "reel") else "",
+        "link": item.get("permalink") or "",
+        "video": video if as_reel and video and _is_public(video) else "",
+        "previews": _preview_urls(item),
+        "decidedAt": _utc(decided) if decided else "",
     }
-    previews = _preview_urls(item)
-    if previews:
-        fields[F_PREVIEW] = [{"url": u} for u in previews]
-    return fields
-
-
-def _iso(value) -> str | None:
-    if not value:
-        return None
-    try:
-        return datetime.fromisoformat(str(value)).isoformat(timespec="seconds")
-    except ValueError:
-        return str(value)
-
-
-def _fingerprint(fields: dict) -> str:
-    return hashlib.sha1(json.dumps(fields, sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:16]
 
 
 def _local() -> dict[str, tuple[str, dict]]:
     return {item["id"]: (state, item) for state in content.STATES for item in content.items(state)}
 
 
-def _remember(item: dict, state: str, **memory) -> None:
-    item[KEY] = {k: v for k, v in memory.items() if v is not None}
-    content.save(item, state)
+def _remember(item: dict, **memory) -> None:
+    """Add to the item's sync memory (older keys like record/sent/gone stay, unused)."""
+    item[KEY] = {**(item.get(KEY) or {}), **memory}
 
 
-# --- tep automatu --------------------------------------------------------------
-
-def _heartbeat_file() -> Path:
-    # Lives in content/, which the publish workflow commits, so a recreated row
-    # survives between runs. Normally it doesn't exist and the constant is used.
-    return content.CONTENT_DIR / ".klapka-automat"
-
-
-def _heartbeat_id() -> str:
-    path = _heartbeat_file()
-    return (path.read_text(encoding="utf-8").strip() if path.exists() else "") or HEARTBEAT_RECORD
-
-
-def _set_heartbeat_id(record: str) -> None:
-    if record != _heartbeat_id():
-        path = _heartbeat_file()
-        path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(record + "\n", encoding="utf-8")
+def _published_key(item: dict) -> datetime:
+    return _parse_time(item.get("published_at")) or datetime.min.replace(tzinfo=timezone.utc)
 
 
 def _plural(n: int, one: str, few: str, many: str) -> str:
@@ -316,250 +224,220 @@ def status(local: dict[str, tuple[str, dict]], tz: str, now: datetime | None = N
     return line[:1].upper() + line[1:], error
 
 
-def day_plan(tz: str, now: datetime) -> tuple[str | None, str | None]:
-    """The scheduler's day plan as JSON for KLAPKA, and its fingerprint."""
+def day_plan(tz: str, now: datetime) -> dict | None:
+    """The scheduler's day plan as-is for KLAPKA, or None if it failed."""
     from . import scheduler
 
     try:
-        data = scheduler.day_plan(now, tz)
+        return scheduler.day_plan(now, tz)
     except Exception as exc:  # a broken plan must not stop the queue sync
         print(f"KLAPKA: denní plán selhal ({exc})")
-        return None, None
-    text = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
-    return text, _fingerprint(data)
+        return None
 
 
-def _recreate_heartbeat(at: "Airtable", fields: dict, account: str) -> None:
-    """The row is gone (deleted in KLAPKA): find another one with our PostId, else make it."""
-    found = [r for r in at.rows([F_POST_ID]) if r["fields"].get(F_POST_ID) == HEARTBEAT_POST_ID]
-    if found:
-        record = found[0]["id"]
-        at.update([{"id": record, "fields": fields}])
-    else:
-        record = at.create([{F_POST_ID: HEARTBEAT_POST_ID, F_ACCOUNT: account,
-                             F_TITLE: "Automat Naturizz (technický řádek)",
-                             **{k: v for k, v in fields.items() if v is not None}}])[0]["id"]
-    _set_heartbeat_id(record)
+# --- předchozí fronta -------------------------------------------------------------
+
+_POST_ID = re.compile(r'"postId"\s*:\s*"((?:[^"\\]|\\.)*)"')
 
 
-def report_error(exc: Exception, now: datetime | None = None) -> None:
-    """Best effort: show a failed sync as a red bar in KLAPKA."""
-    token = env("AIRTABLE_TOKEN")
-    if not token:
-        return
-    stamp = (now or datetime.now(timezone.utc)).isoformat(timespec="seconds").replace("+00:00", "Z")
-    Airtable(token).update([{"id": _heartbeat_id(),
-                             "fields": {F_CHANGED: stamp, F_ERROR: f"sync selhal: {exc}"[:500]}}])
-
-
-@dataclass
-class _Op:
-    record: str
-    fields: dict
-    done: Callable[[], None]
-    missing: Callable[[], None]
-
-
-def sync(trigger: str = "cli", now: datetime | None = None, dry_run: bool = False,
-         client: Airtable | None = None, published: int = 0) -> dict:
-    """Push queue changes to KLAPKA and apply its decisions. Returns a summary.
-
-    trigger: "cli" (everything now), "generate"/"approve" (push now, a person is
-    waiting for it), "publish" (automatic run: push after a new post or error,
-    otherwise at most every PUSH_EVERY; read decisions every READ_EVERY while
-    drafts exist). `published` = posts this run just published.
-    """
-    token = env("AIRTABLE_TOKEN")
-    if not token and client is None:
-        return {"skipped": "chybí AIRTABLE_TOKEN"}
-    now = now or datetime.now(timezone.utc)
-    cfg = load_config()
-    tz = cfg["account"]["timezone"]
-    account = cfg["account"].get("handle") or "naturizz"
-    at = client or Airtable(token)
-    start = at.calls
-    summary = {"created": 0, "updated": 0, "deleted": 0, "approved": 0, "rejected": 0, "gone": 0}
-
-    automatic = trigger == "publish"
-    local = _local()
-    has_drafts = any(state == "drafts" for state, _ in local.values())
-    # Right after generate/approve nobody has decided anything yet, so only the
-    # CLI and the automatic run read decisions.
-    pace = _state() if automatic else {}
-    read = not dry_run and (trigger == "cli" or
-                            (automatic and has_drafts and _since(pace, "last_read", now) >= READ_EVERY))
-    plan_text, plan_fp = day_plan(tz, now)
-    plan_changed = automatic and plan_fp is not None and pace.get("plan") != plan_fp
-    push_due = automatic and (published > 0 or plan_changed or _since(pace, "last_push", now) >= PUSH_EVERY)
-    clear_decision: set[str] = set()   # record ids whose decision we acted on
-    to_delete: list[str] = []
-
-    if read:
-        listed = at.rows([F_POST_ID, F_ACCOUNT, F_DECISION])
-        beats = [r["id"] for r in listed if r["fields"].get(F_POST_ID) == HEARTBEAT_POST_ID]
-        if beats and _heartbeat_id() not in beats:
-            _set_heartbeat_id(beats[0])
-        # The heartbeat row is not a queue item: never adopted, deleted or decided on.
-        rows = [r for r in listed if r["fields"].get(F_ACCOUNT) == account
-                and r["fields"].get(F_POST_ID) not in (None, "", HEARTBEAT_POST_ID)]
-        by_post: dict[str, list[dict]] = {}
-        for r in rows:
-            by_post.setdefault(r["fields"][F_POST_ID], []).append(r)
-        record_ids = {r["id"] for r in rows}
-        for post_id, (state, item) in local.items():
-            memory = item.get(KEY) or {}
-            if memory.get("gone"):
-                continue
-            if memory.get("record") and memory["record"] not in record_ids:
-                _remember(item, state, gone="smazáno v KLAPCE")  # never send it again
-                summary["gone"] += 1
-            elif not memory.get("record") and post_id in by_post:
-                _remember(item, state, record=by_post[post_id][0]["id"])  # adopt an existing row
-        for post_id, dupes in by_post.items():  # extra rows for one PostId (e.g. lost memory)
-            keep = (local.get(post_id, (None, {}))[1].get(KEY) or {}).get("record") or dupes[0]["id"]
-            to_delete += [r["id"] for r in dupes if r["id"] != keep]
-
-        for r in rows:
-            decision = r["fields"].get(F_DECISION)
-            decision = (decision.get("name") if isinstance(decision, dict) else decision or "").strip().lower()
-            if not decision or r["id"] in to_delete:
-                continue
-            found = local.get(r["fields"][F_POST_ID])
-            if not found:
-                continue  # the item lives in another checkout; leave the decision for it
-            state, item = found
-            if decision == "schválit":
-                if state == "drafts":
-                    problems = content.validate(item)
-                    if problems:
-                        item["problems"] = problems
-                        content.save(item, "drafts")
-                    else:
-                        item.pop("problems", None)
-                        content.save(item, "approved")
-                        summary["approved"] += 1
-                clear_decision.add(r["id"])
-            elif decision == "zamítnout":
-                if state == "drafts":
-                    Path(item["_path"]).unlink(missing_ok=True)
-                    to_delete.append(r["id"])
-                    summary["rejected"] += 1
-                else:
-                    clear_decision.add(r["id"])  # only drafts can be rejected; drop the request
-        local = _local()
-
-    # Published: keep only the newest KEEP_PUBLISHED rows.
-    published = sorted((item for state, item in local.values() if state == "published"),
-                       key=lambda i: i.get("published_at") or "", reverse=True)
-    retire = [i for i in published[KEEP_PUBLISHED:] if not (i.get(KEY) or {}).get("gone")]
-    retire_set = {i["id"] for i in retire}
-    for item in [i for i in retire if not (i.get(KEY) or {}).get("record")]:
-        _remember(item, "published", gone="starší publikované")  # never sent, never will be
-    retire = [i for i in retire if (i.get(KEY) or {}).get("record")]
-    # Deleting costs a call per 10 rows, so old rows wait for a full batch.
-    if not (read or trigger == "cli" or len(retire) >= BATCH):
-        retire = []
-    to_delete += [i[KEY]["record"] for i in retire]
-
-    creates: list[tuple[str, dict, dict, str]] = []
-    updates: list[tuple[str, dict, dict, str, str]] = []
-    for post_id, (state, item) in local.items():
-        memory = item.get(KEY) or {}
-        if memory.get("gone") or post_id in retire_set:
-            continue
-        fields = fields_for(item, state, tz, account)
-        fp = _fingerprint(fields)
-        record = memory.get("record")
-        if not record:
-            creates.append((state, item, fields, fp))
-        elif fp != memory.get("sent") or record in clear_decision:
-            updates.append((state, item, fields, fp, record))
-
-    pending = bool(creates or updates or to_delete)
-    urgent = any(state == "failed" for state, *_ in creates + updates)
-    if automatic and pending and not (read or urgent or push_due):
-        summary["waiting"] = len(creates) + len(updates) + len(to_delete)
-        summary["calls"] = at.calls - start
-        return summary
-    if dry_run:
-        summary.update(created=len(creates), updated=len(updates), deleted=len(to_delete), dry_run=True)
-        return summary
-
-    stamp = now.astimezone(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
-    for chunk in _chunks(creates):
-        made = at.create([{**{k: v for k, v in f.items() if v is not None}, F_CHANGED: stamp}
-                          for _, _, f, _ in chunk])
-        for (state, item, _, fp), rec in zip(chunk, made):
-            _remember(item, state, record=rec["id"], sent=fp)
-            summary["created"] += 1
-
-    ops: list[_Op] = []
-    for state, item, fields, fp, rec in updates:
-        clear = {F_DECISION: None} if rec in clear_decision else {}
-
-        def done(state=state, item=item, fp=fp, rec=rec):
-            _remember(item, state, record=rec, sent=fp)
-            summary["updated"] += 1
-
-        def missing(state=state, item=item):
-            _remember(item, state, gone="smazáno v KLAPCE")
-            summary["gone"] += 1
-
-        ops.append(_Op(rec, {**fields, F_CHANGED: stamp, **clear}, done, missing))
-
-    # The heartbeat rides along in a PATCH: always in the push slots, for the CLI
-    # and with a new error; otherwise only when it fits into a batch for free.
-    beat_required = trigger == "cli" or (automatic and (urgent or push_due or read))
-    if beat_required or (ops and len(ops) % BATCH):
-        line, error = status(local, tz, now)
-        beat = {F_CHANGED: stamp, F_CAPTION: line, F_ERROR: error}
-        if plan_text is not None:
-            beat[F_DAY_PLAN] = plan_text
-
-        def beat_done():
-            summary["heartbeat"] = True
-
-        def beat_missing():
-            _recreate_heartbeat(at, beat, account)
-            summary["heartbeat"] = True
-
-        ops.append(_Op(_heartbeat_id(), beat, beat_done, beat_missing))
-
-    for chunk in _chunks(ops):
+def _previous() -> tuple[dict | None, set[str]]:
+    """The last written queue (None if missing or not valid JSON) and the postIds it
+    listed. The ids are read from the raw text too, so a file garbled by a union
+    merge still says which posts KLAPKA could have shown."""
+    try:
+        text = fronta_path().read_text(encoding="utf-8")
+    except OSError:
+        return None, set()
+    listed = set()
+    for raw in _POST_ID.findall(text):
         try:
-            at.update([{"id": op.record, "fields": op.fields} for op in chunk])
-            done_ops = chunk
-        except KlapkaError:
-            # One row deleted in KLAPKA fails the whole batch; find it one by one.
-            done_ops = []
-            for op in chunk:
-                try:
-                    at.update([{"id": op.record, "fields": op.fields}])
-                    done_ops.append(op)
-                except KlapkaError as exc:
-                    if not exc.missing_row:
-                        raise
-                    op.missing()
-        for op in done_ops:
-            op.done()
+            listed.add(json.loads(f'"{raw}"'))
+        except ValueError:
+            pass
+    try:
+        doc = json.loads(text)
+    except ValueError:
+        return None, listed
+    if not isinstance(doc, dict) or not isinstance(doc.get("posts"), list):
+        return None, listed
+    return doc, listed
 
-    for chunk in _chunks(list(dict.fromkeys(to_delete))):
-        at.delete(chunk)
-        summary["deleted"] += len(chunk)
-    for item in retire:
-        _remember(item, "published", gone="starší publikované")
-    summary["calls"] = at.calls - start
-    if automatic and summary["calls"]:
-        stamp_iso = now.astimezone(timezone.utc).isoformat(timespec="seconds")
-        if read:
-            pace["last_read"] = stamp_iso
-        if summary["calls"] > int(read):  # something was written, not only read
-            pace["last_push"] = stamp_iso
-        if summary.get("heartbeat") and plan_fp:
-            pace["plan"] = plan_fp
-        _state_file().parent.mkdir(parents=True, exist_ok=True)
-        _state_file().write_text(json.dumps(pace, indent=1) + "\n", encoding="utf-8")
+
+def _without(doc, key: str):
+    return {k: v for k, v in doc.items() if k != key} if isinstance(doc, dict) else None
+
+
+def _due(previous: dict | None, new: dict, now: datetime, force: bool) -> bool:
+    """Write when forced, when anything but the heartbeat changed, or when the heartbeat is 6 h old."""
+    if force or previous is None or _without(previous, "at") != _without(new, "at"):
+        return True
+    last = _parse_time(previous.get("at"))
+    return last is None or now - last >= HEARTBEAT_EVERY
+
+
+def _dump(doc: dict) -> str:
+    return json.dumps(doc, ensure_ascii=False, indent=1) + "\n"
+
+
+def _write(doc: dict) -> None:
+    path = fronta_path()
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(_dump(doc), encoding="utf-8")
+
+
+def document(local: dict[str, tuple[str, dict]], now: datetime, tz: str, account: str,
+             previous: dict | None = None) -> dict:
+    """The whole klapka-fronta.json for the current queue (as it reads back from JSON)."""
+    old: dict[str, dict] = {}
+    _known_public.clear()
+    for entry in (previous or {}).get("posts") or []:
+        if isinstance(entry, dict) and entry.get("postId"):
+            old[str(entry["postId"])] = entry
+            _known_public.update(u for u in entry.get("previews") or [] if isinstance(u, str))
+            if isinstance(entry.get("video"), str) and entry["video"]:
+                _known_public.add(entry["video"])
+
+    published = sorted((item for state, item in local.values() if state == "published"),
+                       key=_published_key, reverse=True)[:KEEP_PUBLISHED]
+    keep = {item["id"] for item in published}
+    stamp = _utc(now)
+    posts = []
+    for post_id, (state, item) in local.items():
+        if state == "published" and post_id not in keep:
+            continue
+        entry = json.loads(json.dumps(post_entry(item, state), ensure_ascii=False))
+        before = old.get(post_id)
+        same = before is not None and _without(before, "changedAt") == entry
+        entry["changedAt"] = str(before.get("changedAt") or stamp) if same else stamp
+        posts.append(entry)
+    posts.sort(key=lambda e: (e["changedAt"], e["postId"]), reverse=True)
+
+    try:
+        note, error = status(local, tz, now)
+    except Exception as exc:  # the queue still goes out
+        note, error = "", f"stav fronty selhal: {exc}"[:500]
+    doc = {
+        "v": VERSION,
+        "at": stamp,
+        "account": account,
+        "automat": {"note": note, "error": error or "", "plan": day_plan(tz, now)},
+        "posts": posts,
+    }
+    return json.loads(json.dumps(doc, ensure_ascii=False))
+
+
+# --- rozhodnutí z KLAPKY --------------------------------------------------------
+
+def decisions() -> dict[str, tuple[str, datetime]]:
+    """postId -> (decision, at) from klapka-rozhodnuti.json. A missing or bad file
+    means none; a decision without a valid `at` is skipped (it couldn't be applied
+    just once)."""
+    try:
+        data = json.loads(rozhodnuti_path().read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    table = data.get("rozhodnuti") if isinstance(data, dict) else None
+    if not isinstance(table, dict):
+        return {}
+    out = {}
+    for post_id, value in table.items():
+        if not isinstance(value, dict):
+            continue
+        decision = unicodedata.normalize("NFC", str(value.get("rozhodnuti") or "")).strip().lower()
+        when = _parse_time(value.get("at"))
+        if decision in (APPROVE, REJECT) and when:
+            out[str(post_id)] = (decision, when)
+    return out
+
+
+def _apply(local: dict[str, tuple[str, dict]], listed: set[str], dry_run: bool, summary: dict) -> None:
+    """Carry out the decisions not done yet. Never touches klapka-rozhodnuti.json."""
+    for post_id, (decision, when) in decisions().items():
+        found = local.get(post_id)
+        if not found:
+            continue  # unknown here (another checkout, or rejected and gone)
+        state, item = found
+        seen = _parse_time((item.get(KEY) or {}).get("decided_at"))
+        if seen and when <= seen:
+            continue  # done already
+        if state != "drafts" or post_id not in listed:
+            # Only drafts are decided on. A draft the last queue didn't list is a new
+            # one with a reused id: the decision was about its deleted namesake.
+            summary["seen" if state != "drafts" else "stale"] += 1
+            if not dry_run:
+                _remember(item, decided_at=_utc(when))
+                content.save(item, state)
+            continue
+        if decision == REJECT:
+            summary["rejected"] += 1
+            if not dry_run:
+                Path(item["_path"]).unlink(missing_ok=True)
+            continue
+        problems = content.validate(item)
+        summary["problems" if problems else "approved"] += 1
+        if dry_run:
+            continue
+        _remember(item, decided_at=_utc(when))
+        if problems:
+            item["problems"] = problems
+            content.save(item, "drafts")
+        else:
+            item.pop("problems", None)
+            content.save(item, "approved")
+
+
+def _settings() -> tuple[str, str]:
+    cfg = load_config()
+    return cfg["account"]["timezone"], cfg["account"].get("handle") or "naturizz"
+
+
+def sync(trigger: str = "cli", now: datetime | None = None, dry_run: bool = False, published: int = 0) -> dict:
+    """Apply KLAPKA's decisions, then write the queue for it. Returns a summary.
+
+    trigger: "cli", "generate", "approve" (always write: a person waits for it) or
+    "publish" (automatic run: write on a change, else once the heartbeat is 6 h
+    old). `published` (posts this run just published) stays for the callers; a
+    new post changes the queue anyway. dry_run applies and writes nothing."""
+    now = now or datetime.now(timezone.utc)
+    tz, account = _settings()
+    previous, listed = _previous()
+    summary = {"approved": 0, "rejected": 0, "problems": 0, "stale": 0, "seen": 0}
+    local = _local()
+    _apply(local, listed, dry_run, summary)
+    if not dry_run and any(summary.values()):
+        local = _local()
+    doc = document(local, now, tz, account, previous)
+    due = _due(previous, doc, now, trigger in FORCE_WRITE)
+    summary.update(posts=len(doc["posts"]), written=False)
+    if dry_run:
+        summary.update(dry_run=True, would_write=due)
+    elif due:
+        _write(doc)
+        summary["written"] = True
     return summary
+
+
+def _record_error(exc: Exception, now: datetime | None = None) -> bool:
+    """Best effort: show a failed sync as a red bar in KLAPKA. Same 6 h rule, so a
+    run that keeps failing the same way doesn't commit every half hour."""
+    now = now or datetime.now(timezone.utc)
+    previous, _ = _previous()
+    if previous is not None:
+        doc = json.loads(json.dumps(previous))
+    else:
+        try:
+            account = _settings()[1]
+        except Exception:
+            account = "naturizz"
+        doc = {"v": VERSION, "at": "", "account": account, "automat": {}, "posts": []}
+    if not isinstance(doc.get("automat"), dict):
+        doc["automat"] = {}
+    doc["automat"] = {"note": "", "plan": None, **doc["automat"], "error": f"sync selhal: {exc}"[:500]}
+    doc["at"] = _utc(now)
+    if not _due(previous, doc, now, force=False):
+        return False
+    _write(doc)
+    return True
 
 
 def after(trigger: str, published: int = 0) -> None:
@@ -568,27 +446,23 @@ def after(trigger: str, published: int = 0) -> None:
         result = sync(trigger, published=published)
     except Exception as exc:  # KLAPKA is a mirror; the queue in git is the source of truth
         print(f"KLAPKA: sync selhal ({exc})")
-        # Tell KLAPKA, but from the automatic run only in the push slots (budget).
-        if trigger != "publish" or _since(_state(), "last_push", datetime.now(timezone.utc)) >= PUSH_EVERY:
-            try:
-                report_error(exc)
-            except Exception:
-                pass
+        try:
+            _record_error(exc)
+        except Exception:
+            pass
         return
-    if result.get("skipped"):
-        if trigger != "publish":
-            print(f"KLAPKA: přeskočeno ({result['skipped']})")
-        return
-    if result.get("calls"):
+    if result.get("written") or any(result.get(k) for k in ("approved", "rejected", "problems", "stale")):
         print(f"KLAPKA: {describe(result)}")
 
 
 def describe(result: dict) -> str:
-    if result.get("skipped"):
-        return f"přeskočeno ({result['skipped']})"
     parts = [f"{label} {result[key]}" for key, label in
-             (("created", "nové"), ("updated", "změněné"), ("deleted", "smazané"), ("approved", "schválené"),
-              ("rejected", "zamítnuté"), ("gone", "smazané v KLAPCE"), ("waiting", "čeká na odeslání"))
-             if result.get(key)] + (["tep automatu"] if result.get("heartbeat") else [])
-    calls = f"{result.get('calls', 0)} volání API"
-    return (", ".join(parts) or "beze změn") + f" ({'nanečisto' if result.get('dry_run') else calls})"
+             (("approved", "schválené"), ("rejected", "zamítnuté"), ("problems", "neprošlo kontrolou"),
+              ("stale", "stará rozhodnutí přeskočena"), ("seen", "rozhodnutí u ne-konceptů"))
+             if result.get(key)]
+    if result.get("dry_run"):
+        wrote = "fronta by se zapsala" if result.get("would_write") else "fronta beze změny"
+    else:
+        wrote = "fronta zapsána" if result.get("written") else "fronta beze změny"
+    parts.append(f"{wrote} ({result.get('posts', 0)} postů)")
+    return ", ".join(parts) + (" (nanečisto)" if result.get("dry_run") else "")
