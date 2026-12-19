@@ -1,6 +1,6 @@
 {
  "v": 1,
- "at": "2026-12-18T21:10:23Z",
+ "at": "2026-12-19T05:41:18Z",
  "account": "naturizz",
  "automat": {
   "note": "Zásoba schválených je prázdná",
@@ -10,12 +10,12 @@
    "pool": 0,
    "days": [
     {
-     "date": "2026-12-18",
+     "date": "2026-12-19",
      "per_day": 0,
      "slots": []
     },
     {
-     "date": "2026-12-19",
+     "date": "2026-12-20",
      "per_day": 0,
      "slots": []
     }
